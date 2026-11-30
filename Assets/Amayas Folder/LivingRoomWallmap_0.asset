@@ -10,9 +10,9 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 13312, guid: 0000000000000000e000000000000000, type: 0}
-  m_Name: Valdez_R_Chandelier_0
+  m_Name: LivingRoomWallmap_0
   m_EditorClassIdentifier: UnityEngine.dll::UnityEngine.Tilemaps.Tile
-  m_Sprite: {fileID: -7543352208127986931, guid: eff28fee70d8fbe48b5d7183fdccc066, type: 3}
+  m_Sprite: {fileID: -4993429050499398148, guid: f9d008d3b1d7f0a499ee73a653cb9a33, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Transform:
     e00: 1
