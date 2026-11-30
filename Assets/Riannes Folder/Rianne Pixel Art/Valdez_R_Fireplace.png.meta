@@ -1,5 +1,8 @@
 fileFormatVersion: 2
 <<<<<<< HEAD
+guid: 32ecc776087ab9b48a9ca679257e2877
+=======
+<<<<<<< HEAD
 guid: 225a6f8fb64408e4aa23d98047569ec1
 =======
 <<<<<<< HEAD
@@ -8,11 +11,9 @@ guid: 32ecc776087ab9b48a9ca679257e2877
 guid: cf5544311316442449016ea75176dbc2
 >>>>>>> 7ab9e4657358170c7a409987f99aeab76a1d5897
 >>>>>>> 037516e8d194a4dca696c38ee7af1a73d7dd2751
+>>>>>>> 088c81cffcd0242a57e493e68eca92d8bf3803cd
 TextureImporter:
-  internalIDToNameTable:
-  - first:
-      213: -1709409204206973197
-    second: Valdez_R_Fireplace_0
+  internalIDToNameTable: []
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -46,6 +47,9 @@ TextureImporter:
   textureSettings:
     serializedVersion: 2
 <<<<<<< HEAD
+    filterMode: 0
+=======
+<<<<<<< HEAD
     filterMode: 1
 =======
 <<<<<<< HEAD
@@ -58,11 +62,12 @@ TextureImporter:
 >>>>>>> 7ab9e4657358170c7a409987f99aeab76a1d5897
 >>>>>>> 9eaa5ee2f693c7fd5e5edd25671f23f82dc48509
 >>>>>>> 037516e8d194a4dca696c38ee7af1a73d7dd2751
+>>>>>>> 088c81cffcd0242a57e493e68eca92d8bf3803cd
     aniso: 1
     mipBias: 0
     wrapU: 1
     wrapV: 1
-    wrapW: 1
+    wrapW: 0
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
@@ -72,6 +77,9 @@ TextureImporter:
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
 <<<<<<< HEAD
+  spritePixelsToUnits: 32
+=======
+<<<<<<< HEAD
   spritePixelsToUnits: 100
 =======
 <<<<<<< HEAD
@@ -84,6 +92,7 @@ TextureImporter:
 >>>>>>> 7ab9e4657358170c7a409987f99aeab76a1d5897
 >>>>>>> 9eaa5ee2f693c7fd5e5edd25671f23f82dc48509
 >>>>>>> 037516e8d194a4dca696c38ee7af1a73d7dd2751
+>>>>>>> 088c81cffcd0242a57e493e68eca92d8bf3803cd
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -98,15 +107,18 @@ TextureImporter:
   compressionQualitySet: 0
   textureFormatSet: 0
   ignorePngGamma: 0
-  applyGammaDecoding: 0
+  applyGammaDecoding: 1
   swizzle: 50462976
-  cookieLightType: 0
+  cookieLightType: 2
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
+<<<<<<< HEAD
+    textureCompression: 0
+=======
 <<<<<<< HEAD
     textureCompression: 1
 =======
@@ -120,6 +132,7 @@ TextureImporter:
 >>>>>>> 7ab9e4657358170c7a409987f99aeab76a1d5897
 >>>>>>> 9eaa5ee2f693c7fd5e5edd25671f23f82dc48509
 >>>>>>> 037516e8d194a4dca696c38ee7af1a73d7dd2751
+>>>>>>> 088c81cffcd0242a57e493e68eca92d8bf3803cd
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -132,7 +145,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -145,7 +158,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -158,7 +171,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -168,6 +181,9 @@ TextureImporter:
     forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
+<<<<<<< HEAD
+    sprites: []
+=======
     sprites:
     - serializedVersion: 2
       name: Valdez_R_Fireplace_0
@@ -215,10 +231,14 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
+>>>>>>> 088c81cffcd0242a57e493e68eca92d8bf3803cd
     outline: []
     customData: 
     physicsShape: []
     bones: []
+<<<<<<< HEAD
+    spriteID: 
+=======
 <<<<<<< HEAD
     spriteID: 
 =======
@@ -232,6 +252,7 @@ TextureImporter:
 >>>>>>> 7ab9e4657358170c7a409987f99aeab76a1d5897
 >>>>>>> 9eaa5ee2f693c7fd5e5edd25671f23f82dc48509
 >>>>>>> 037516e8d194a4dca696c38ee7af1a73d7dd2751
+>>>>>>> 088c81cffcd0242a57e493e68eca92d8bf3803cd
     internalID: 0
     vertices: []
     indices: 
@@ -239,6 +260,10 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
+<<<<<<< HEAD
+      entries: []
+    nameFileIdTable: {}
+=======
 <<<<<<< HEAD
       entries: []
 =======
@@ -258,6 +283,7 @@ TextureImporter:
 >>>>>>> 037516e8d194a4dca696c38ee7af1a73d7dd2751
     nameFileIdTable:
       Valdez_R_Fireplace_0: -1709409204206973197
+>>>>>>> 088c81cffcd0242a57e493e68eca92d8bf3803cd
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

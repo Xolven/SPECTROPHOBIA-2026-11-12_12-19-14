@@ -1,5 +1,8 @@
 fileFormatVersion: 2
 <<<<<<< HEAD
+guid: a7895f3cd04111847a70c249f4401e54
+=======
+<<<<<<< HEAD
 guid: f382af43a372f0548bfbdfb2bc16dab1
 =======
 <<<<<<< HEAD
@@ -8,11 +11,9 @@ guid: a7895f3cd04111847a70c249f4401e54
 guid: a05a11c46e3a4c145bbf0f982bbdbc31
 >>>>>>> 7ab9e4657358170c7a409987f99aeab76a1d5897
 >>>>>>> 037516e8d194a4dca696c38ee7af1a73d7dd2751
+>>>>>>> 088c81cffcd0242a57e493e68eca92d8bf3803cd
 TextureImporter:
-  internalIDToNameTable:
-  - first:
-      213: -6286880140315358808
-    second: Valdez_R_SideChair_0
+  internalIDToNameTable: []
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -46,6 +47,9 @@ TextureImporter:
   textureSettings:
     serializedVersion: 2
 <<<<<<< HEAD
+    filterMode: 0
+=======
+<<<<<<< HEAD
     filterMode: 1
 =======
 <<<<<<< HEAD
@@ -54,11 +58,12 @@ TextureImporter:
     filterMode: 1
 >>>>>>> 7ab9e4657358170c7a409987f99aeab76a1d5897
 >>>>>>> 037516e8d194a4dca696c38ee7af1a73d7dd2751
+>>>>>>> 088c81cffcd0242a57e493e68eca92d8bf3803cd
     aniso: 1
     mipBias: 0
     wrapU: 1
     wrapV: 1
-    wrapW: 1
+    wrapW: 0
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
@@ -68,6 +73,9 @@ TextureImporter:
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
 <<<<<<< HEAD
+  spritePixelsToUnits: 32
+=======
+<<<<<<< HEAD
   spritePixelsToUnits: 100
 =======
 <<<<<<< HEAD
@@ -76,6 +84,7 @@ TextureImporter:
   spritePixelsToUnits: 100
 >>>>>>> 7ab9e4657358170c7a409987f99aeab76a1d5897
 >>>>>>> 037516e8d194a4dca696c38ee7af1a73d7dd2751
+>>>>>>> 088c81cffcd0242a57e493e68eca92d8bf3803cd
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -90,15 +99,18 @@ TextureImporter:
   compressionQualitySet: 0
   textureFormatSet: 0
   ignorePngGamma: 0
-  applyGammaDecoding: 0
+  applyGammaDecoding: 1
   swizzle: 50462976
-  cookieLightType: 0
+  cookieLightType: 2
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
+<<<<<<< HEAD
+    textureCompression: 0
+=======
 <<<<<<< HEAD
     textureCompression: 1
 =======
@@ -108,6 +120,7 @@ TextureImporter:
     textureCompression: 1
 >>>>>>> 7ab9e4657358170c7a409987f99aeab76a1d5897
 >>>>>>> 037516e8d194a4dca696c38ee7af1a73d7dd2751
+>>>>>>> 088c81cffcd0242a57e493e68eca92d8bf3803cd
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -120,7 +133,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -133,7 +146,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -146,7 +159,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -161,6 +174,14 @@ TextureImporter:
       name: Valdez_R_SideChair_0
       rect:
         serializedVersion: 2
+<<<<<<< HEAD
+        x: 10
+        y: 5
+        width: 11
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+=======
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
@@ -182,14 +203,15 @@ TextureImporter:
 =======
 >>>>>>> 7ab9e4657358170c7a409987f99aeab76a1d5897
 >>>>>>> 037516e8d194a4dca696c38ee7af1a73d7dd2751
+>>>>>>> 088c81cffcd0242a57e493e68eca92d8bf3803cd
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 8a98b0b52d380c8a0800000000000000
-      internalID: -6286880140315358808
+      spriteID: 763deba791759114792931480e74b862
+      internalID: -1969317463
       vertices: []
       indices: 
       edges: []
@@ -199,6 +221,9 @@ TextureImporter:
     physicsShape: []
     bones: []
 <<<<<<< HEAD
+    spriteID: bb2408dcbf62a10478ac546a4552d631
+=======
+<<<<<<< HEAD
     spriteID: 
 =======
 <<<<<<< HEAD
@@ -207,6 +232,7 @@ TextureImporter:
     spriteID: 
 >>>>>>> 7ab9e4657358170c7a409987f99aeab76a1d5897
 >>>>>>> 037516e8d194a4dca696c38ee7af1a73d7dd2751
+>>>>>>> 088c81cffcd0242a57e493e68eca92d8bf3803cd
     internalID: 0
     vertices: []
     indices: 
@@ -214,6 +240,11 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
+<<<<<<< HEAD
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+=======
 <<<<<<< HEAD
       entries: []
 =======
@@ -225,8 +256,9 @@ TextureImporter:
       entries: []
 >>>>>>> 7ab9e4657358170c7a409987f99aeab76a1d5897
 >>>>>>> 037516e8d194a4dca696c38ee7af1a73d7dd2751
+>>>>>>> 088c81cffcd0242a57e493e68eca92d8bf3803cd
     nameFileIdTable:
-      Valdez_R_SideChair_0: -6286880140315358808
+      Valdez_R_SideChair_0: -1969317463
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
