@@ -1,5 +1,9 @@
 fileFormatVersion: 2
+<<<<<<< HEAD
+guid: 32ecc776087ab9b48a9ca679257e2877
+=======
 guid: cf5544311316442449016ea75176dbc2
+>>>>>>> 7ab9e4657358170c7a409987f99aeab76a1d5897
 TextureImporter:
   internalIDToNameTable:
   - first:
@@ -37,7 +41,15 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
+<<<<<<< HEAD
     filterMode: 0
+=======
+<<<<<<< HEAD
+    filterMode: 0
+=======
+    filterMode: 1
+>>>>>>> 7ab9e4657358170c7a409987f99aeab76a1d5897
+>>>>>>> 9eaa5ee2f693c7fd5e5edd25671f23f82dc48509
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -51,7 +63,15 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
+<<<<<<< HEAD
   spritePixelsToUnits: 32
+=======
+<<<<<<< HEAD
+  spritePixelsToUnits: 32
+=======
+  spritePixelsToUnits: 100
+>>>>>>> 7ab9e4657358170c7a409987f99aeab76a1d5897
+>>>>>>> 9eaa5ee2f693c7fd5e5edd25671f23f82dc48509
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -75,7 +95,15 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
+<<<<<<< HEAD
     textureCompression: 0
+=======
+<<<<<<< HEAD
+    textureCompression: 0
+=======
+    textureCompression: 1
+>>>>>>> 7ab9e4657358170c7a409987f99aeab76a1d5897
+>>>>>>> 9eaa5ee2f693c7fd5e5edd25671f23f82dc48509
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -129,12 +157,30 @@ TextureImporter:
       name: Valdez_R_Fireplace_0
       rect:
         serializedVersion: 2
+<<<<<<< HEAD
         x: 0
         y: 5
         width: 32
         height: 59
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
+=======
+<<<<<<< HEAD
+        x: 0
+        y: 0
+        width: 32
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+=======
+        x: 1
+        y: 4
+        width: 30
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+>>>>>>> 7ab9e4657358170c7a409987f99aeab76a1d5897
+>>>>>>> 9eaa5ee2f693c7fd5e5edd25671f23f82dc48509
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -151,7 +197,15 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
+<<<<<<< HEAD
     spriteID: fadee835b1d28f44d9465ddc31a8d914
+=======
+<<<<<<< HEAD
+    spriteID: 6cb767f15b2d86d4699c877875872158
+=======
+    spriteID: 
+>>>>>>> 7ab9e4657358170c7a409987f99aeab76a1d5897
+>>>>>>> 9eaa5ee2f693c7fd5e5edd25671f23f82dc48509
     internalID: 0
     vertices: []
     indices: 
@@ -159,9 +213,19 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
+<<<<<<< HEAD
       entries:
       - key: SpriteEditor.SliceSettings
         value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":32.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+=======
+<<<<<<< HEAD
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":32.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+=======
+      entries: []
+>>>>>>> 7ab9e4657358170c7a409987f99aeab76a1d5897
+>>>>>>> 9eaa5ee2f693c7fd5e5edd25671f23f82dc48509
     nameFileIdTable:
       Valdez_R_Fireplace_0: -1709409204206973197
   mipmapLimitGroupName: 
