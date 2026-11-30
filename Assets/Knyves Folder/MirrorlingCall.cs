@@ -8,6 +8,7 @@ public class MirrorlingCall : MonoBehaviour
         if (collision.gameObject.CompareTag("Player"))
         {
             FindAnyObjectByType<ReflektionPath>().AI.destination = transform.position;
+            FindAnyObjectByType<ReflektionPath>().CurrentWanderPos = transform.gameObject;
         }
     }
 }

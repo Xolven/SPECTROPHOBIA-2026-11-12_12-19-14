@@ -550,7 +550,7 @@ GameObject:
   - component: {fileID: 287050691}
   m_Layer: 0
   m_Name: Mirrorling_Bob
-  m_TagString: Untagged
+  m_TagString: Mirrorlings
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -702,7 +702,7 @@ GameObject:
   - component: {fileID: 447685387}
   m_Layer: 0
   m_Name: Mirrorling_Samantha
-  m_TagString: Untagged
+  m_TagString: Mirrorlings
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -1112,7 +1112,7 @@ GameObject:
   - component: {fileID: 716254787}
   m_Layer: 0
   m_Name: Mirrorling_Joe
-  m_TagString: Untagged
+  m_TagString: Mirrorlings
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -1679,7 +1679,7 @@ GameObject:
   - component: {fileID: 1056462174}
   m_Layer: 0
   m_Name: Mirrorling_Bob2
-  m_TagString: Untagged
+  m_TagString: Mirrorlings
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -2248,7 +2248,7 @@ GameObject:
   - component: {fileID: 1182240821}
   m_Layer: 0
   m_Name: Mirrorling_Swag
-  m_TagString: Untagged
+  m_TagString: Mirrorlings
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -2536,7 +2536,7 @@ GameObject:
   - component: {fileID: 1241404136}
   - component: {fileID: 1241404135}
   - component: {fileID: 1241404134}
-  m_Layer: 3
+  m_Layer: 0
   m_Name: Square (4)
   m_TagString: obstacle
   m_Icon: {fileID: 0}
@@ -2817,7 +2817,7 @@ GameObject:
   - component: {fileID: 1453318967}
   m_Layer: 0
   m_Name: Mirrorling_Jimmy
-  m_TagString: Untagged
+  m_TagString: Mirrorlings
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -3275,7 +3275,7 @@ GameObject:
   - component: {fileID: 1535215913}
   m_Layer: 0
   m_Name: Mirrorling_Chris
-  m_TagString: Untagged
+  m_TagString: Mirrorlings
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -4282,8 +4282,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: AstarPathfindingProject::Pathfinding.AIPath
   version: 5
-  radius: 0.5
-  height: 2.5
+  radius: 1.25
+  height: 1
   canMove: 0
   maxSpeed: 8
   gravity: {x: 0, y: -9.81, z: 0}
@@ -4304,9 +4304,9 @@ MonoBehaviour:
   targetCompatibility: {fileID: 0}
   maxAcceleration: -2.5
   rotationSpeed: 360
-  slowdownDistance: 0
-  pickNextWaypointDist: 1
-  endReachedDistance: 0
+  slowdownDistance: 3
+  pickNextWaypointDist: 3
+  endReachedDistance: 3
   alwaysDrawGizmos: 1
   slowWhenNotFacingTarget: 1
   whenCloseToDestination: 1
@@ -4352,7 +4352,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ReflektionPath
   Maxdistance: 15
-  distanceToGoal: 3
+  distanceToGoal: 5
   blockinglayer:
     serializedVersion: 2
     m_Bits: 8
@@ -4364,8 +4364,9 @@ MonoBehaviour:
   - {fileID: 447685383}
   - {fileID: 287050687}
   - {fileID: 1056462170}
-  RunSpeed: 10
-  WalkSpeed: 8
+  CurrentWanderPos: {fileID: 0}
+  RunSpeed: 9
+  WalkSpeed: 6
   Intrest: 3
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
