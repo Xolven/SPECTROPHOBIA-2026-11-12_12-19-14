@@ -316,7 +316,7 @@ GameObject:
   - component: {fileID: 735948124}
   - component: {fileID: 735948123}
   - component: {fileID: 735948122}
-  m_Layer: 6
+  m_Layer: 30
   m_Name: wall 1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -455,7 +455,7 @@ GameObject:
   - component: {fileID: 1143497437}
   - component: {fileID: 1143497436}
   - component: {fileID: 1143497438}
-  m_Layer: 7
+  m_Layer: 31
   m_Name: stair
   m_TagString: Stair
   m_Icon: {fileID: 0}
@@ -1367,7 +1367,7 @@ GameObject:
   - component: {fileID: 2047656102}
   - component: {fileID: 2047656101}
   - component: {fileID: 2047656100}
-  m_Layer: 6
+  m_Layer: 30
   m_Name: wall 2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
