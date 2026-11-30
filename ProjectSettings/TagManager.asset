@@ -6,6 +6,9 @@ TagManager:
 <<<<<<< HEAD
   tags: []
 =======
+<<<<<<< HEAD
+  tags: []
+=======
   tags:
 <<<<<<< HEAD
   - obstacle
@@ -26,6 +29,7 @@ TagManager:
 >>>>>>> 888cfa888c8009f1126706cea7a4517f94f8f606
 >>>>>>> f78250df4466ef686ee0a724ba7f28526b12dbac
 >>>>>>> 36fa18c503f2f472462aa425ab6bab5ddd3331a1
+>>>>>>> 5170e94ebff876aa6e6ab49314a965399a0d8c10
   layers:
   - Default
   - TransparentFX
@@ -33,8 +37,12 @@ TagManager:
 <<<<<<< HEAD
   - 
 =======
+<<<<<<< HEAD
+  - 
+=======
   - Ground
 >>>>>>> 36fa18c503f2f472462aa425ab6bab5ddd3331a1
+>>>>>>> 5170e94ebff876aa6e6ab49314a965399a0d8c10
   - Water
   - UI
   - WallJump
