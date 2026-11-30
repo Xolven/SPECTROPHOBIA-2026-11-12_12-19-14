@@ -3,16 +3,26 @@
 --- !u!78 &1
 TagManager:
   serializedVersion: 3
+<<<<<<< HEAD
   tags: []
+=======
+  tags:
+  - Ground
+  - Stair
+>>>>>>> db17b4e5bb65259923cdc39de89c4ba93cd02fc8
   layers:
   - Default
   - TransparentFX
   - Ignore Raycast
+<<<<<<< HEAD
   - 
+=======
+  - Ground
+>>>>>>> db17b4e5bb65259923cdc39de89c4ba93cd02fc8
   - Water
   - UI
-  - 
-  - 
+  - Wall
+  - Stair
   - 
   - 
   - 
