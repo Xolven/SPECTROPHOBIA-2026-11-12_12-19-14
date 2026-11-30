@@ -3,50 +3,16 @@
 --- !u!78 &1
 TagManager:
   serializedVersion: 3
-<<<<<<< HEAD
   tags: []
-=======
-<<<<<<< HEAD
-  tags: []
-=======
-  tags:
-<<<<<<< HEAD
-  - obstacle
-  - enemy
-=======
-  - Ground
-<<<<<<< HEAD
-=======
-=======
-<<<<<<< HEAD
-  tags:
-  - enemy
-  - obstacle
-=======
-  tags: []
->>>>>>> bc10d6fe348f6a81185e9cd5849c7e168ae56d6b
->>>>>>> cb1fd4c20bfd0c27780f06d7718d2c53e4a17cd5
->>>>>>> 888cfa888c8009f1126706cea7a4517f94f8f606
->>>>>>> f78250df4466ef686ee0a724ba7f28526b12dbac
->>>>>>> 36fa18c503f2f472462aa425ab6bab5ddd3331a1
->>>>>>> 5170e94ebff876aa6e6ab49314a965399a0d8c10
   layers:
   - Default
   - TransparentFX
   - Ignore Raycast
-<<<<<<< HEAD
   - 
-=======
-<<<<<<< HEAD
-  - 
-=======
-  - Ground
->>>>>>> 36fa18c503f2f472462aa425ab6bab5ddd3331a1
->>>>>>> 5170e94ebff876aa6e6ab49314a965399a0d8c10
   - Water
   - UI
-  - WallJump
-  - Stairs
+  - 
+  - 
   - 
   - 
   - 
