@@ -17,7 +17,7 @@ public class ReflektionPath : MonoBehaviour
     public float distanceToGoal;
     public LayerMask blockinglayer;
     public GameObject[] wandwe;
-    private GameObject CurrentWanderPos;
+    public GameObject CurrentWanderPos;
     public float RunSpeed;
     public float WalkSpeed;
     public float Intrest;

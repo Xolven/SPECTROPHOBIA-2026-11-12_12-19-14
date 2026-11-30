@@ -1,9 +1,13 @@
 fileFormatVersion: 2
 <<<<<<< HEAD
+guid: d14eebb4c7916e74abaa6b7bac7dc190
+=======
+<<<<<<< HEAD
 guid: 53910f64249a3954ea7d54dc0f1f680c
 =======
 guid: b544aa51433e7e541a674792d6427655
 >>>>>>> 7ab9e4657358170c7a409987f99aeab76a1d5897
+>>>>>>> 037516e8d194a4dca696c38ee7af1a73d7dd2751
 TextureImporter:
   internalIDToNameTable:
   - first:
@@ -42,10 +46,14 @@ TextureImporter:
   textureSettings:
     serializedVersion: 2
 <<<<<<< HEAD
+    filterMode: 1
+=======
+<<<<<<< HEAD
     filterMode: 0
 =======
     filterMode: 1
 >>>>>>> 7ab9e4657358170c7a409987f99aeab76a1d5897
+>>>>>>> 037516e8d194a4dca696c38ee7af1a73d7dd2751
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -60,10 +68,14 @@ TextureImporter:
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
 <<<<<<< HEAD
+  spritePixelsToUnits: 100
+=======
+<<<<<<< HEAD
   spritePixelsToUnits: 32
 =======
   spritePixelsToUnits: 100
 >>>>>>> 7ab9e4657358170c7a409987f99aeab76a1d5897
+>>>>>>> 037516e8d194a4dca696c38ee7af1a73d7dd2751
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -88,10 +100,14 @@ TextureImporter:
     resizeAlgorithm: 0
     textureFormat: -1
 <<<<<<< HEAD
+    textureCompression: 1
+=======
+<<<<<<< HEAD
     textureCompression: 0
 =======
     textureCompression: 1
 >>>>>>> 7ab9e4657358170c7a409987f99aeab76a1d5897
+>>>>>>> 037516e8d194a4dca696c38ee7af1a73d7dd2751
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -146,6 +162,8 @@ TextureImporter:
       rect:
         serializedVersion: 2
 <<<<<<< HEAD
+=======
+<<<<<<< HEAD
         x: 0
         y: 0
         width: 64
@@ -153,13 +171,17 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
 =======
+>>>>>>> 037516e8d194a4dca696c38ee7af1a73d7dd2751
         x: 6
         y: 1
         width: 52
         height: 31
       alignment: 0
       pivot: {x: 0, y: 0}
+<<<<<<< HEAD
+=======
 >>>>>>> 7ab9e4657358170c7a409987f99aeab76a1d5897
+>>>>>>> 037516e8d194a4dca696c38ee7af1a73d7dd2751
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -177,10 +199,14 @@ TextureImporter:
     physicsShape: []
     bones: []
 <<<<<<< HEAD
+    spriteID: 
+=======
+<<<<<<< HEAD
     spriteID: 93656b76c7e27e04091d4091628df4b1
 =======
     spriteID: 
 >>>>>>> 7ab9e4657358170c7a409987f99aeab76a1d5897
+>>>>>>> 037516e8d194a4dca696c38ee7af1a73d7dd2751
     internalID: 0
     vertices: []
     indices: 
@@ -189,12 +215,16 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
 <<<<<<< HEAD
+      entries: []
+=======
+<<<<<<< HEAD
       entries:
       - key: SpriteEditor.SliceSettings
         value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":32.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
 =======
       entries: []
 >>>>>>> 7ab9e4657358170c7a409987f99aeab76a1d5897
+>>>>>>> 037516e8d194a4dca696c38ee7af1a73d7dd2751
     nameFileIdTable:
       Chandelier_0: 1976063245373077020
   mipmapLimitGroupName: 
