@@ -30,6 +30,7 @@ public class PlatformerMovement : MonoBehaviour
        if (collision.gameObject.CompareTag("Stair"))
         {
             rb2d.gravityScale = 0f;
+            Debug.Log("Hapy :)");
         }
     }
     private void OnTriggerExit2D(Collider2D collision)
@@ -39,7 +40,6 @@ public class PlatformerMovement : MonoBehaviour
             Debug.Log("Sad :(");
         }
     }
-
     [SerializeField] private LayerMask jumpableGround;
     [SerializeField] private TrailRenderer trailrenderer;
     [SerializeField] private LayerMask WallLeft;
