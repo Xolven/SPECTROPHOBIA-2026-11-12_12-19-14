@@ -227,7 +227,7 @@ public class PlatformerMovement : MonoBehaviour
         trailrenderer.emitting = true;
         yield return new WaitForSeconds(dashingTime);
         trailrenderer.emitting = false;
-        rb2d.gravityScale = originalGravity;
+        rb2d.gravityScale = 2.5f;
         isDashing = false;
         yield return new WaitForSeconds(dashingCooldown);
         canDash = true;
