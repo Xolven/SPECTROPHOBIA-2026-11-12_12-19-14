@@ -82,6 +82,10 @@ public class ReflektionPath : MonoBehaviour
         {
             interestTimer -= Time.deltaTime;
         }
+        if (interestTimer <= 0)
+        {
+            AI.destination = CurrentWanderPos.transform.position;
+        }
     }
 
     private bool ShouldTrackPlayer()
