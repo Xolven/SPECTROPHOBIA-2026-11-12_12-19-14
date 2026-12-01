@@ -2536,7 +2536,7 @@ GameObject:
   - component: {fileID: 1241404136}
   - component: {fileID: 1241404135}
   - component: {fileID: 1241404134}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Square (4)
   m_TagString: obstacle
   m_Icon: {fileID: 0}
