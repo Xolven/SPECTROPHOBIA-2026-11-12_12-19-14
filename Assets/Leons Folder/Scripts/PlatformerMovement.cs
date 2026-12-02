@@ -1,3 +1,4 @@
+using System;
 using System.Collections;
 using Unity.Mathematics;
 using Unity.VisualScripting;
@@ -97,7 +98,7 @@ public class PlatformerMovement : MonoBehaviour
     //stair walk
     private void OnTriggerEnter2D(Collider2D collision)
     {
-        if (collision.gameObject.CompareTag("Stair"))
+        if (collision.gameObject.layer == LayerMask.NameToLayer("Stairs"))
         {
             rb2d.gravityScale = 0f;
             Staired = true;
@@ -164,7 +165,6 @@ public class PlatformerMovement : MonoBehaviour
     {
         rb2d.linearVelocityY = JumpSHeight;
         JumpS = false;
-        Debug.Log("Double");
     }
     
     //Wall Jump
@@ -172,7 +172,6 @@ public class PlatformerMovement : MonoBehaviour
     {
         if (LeftCling() && WallReadyLeft == true)
         {
-            Debug.Log("Jump?");
             WallJumping = true;
             WallReadyLeft = false;
             WallReadyRight = true;
@@ -183,7 +182,6 @@ public class PlatformerMovement : MonoBehaviour
         }
         else if (RightCling() && WallReadyRight == true)
         {
-            Debug.Log("Jump?");
             WallJumping = true;
             WallReadyLeft = true;
             WallReadyRight = false;
