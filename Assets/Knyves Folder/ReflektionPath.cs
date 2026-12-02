@@ -44,7 +44,7 @@ public class ReflektionPath : MonoBehaviour
         AI.destination = player.transform.position;
     }
 
-    private void Alerted()
+    public void Alerted()
     {
         AI.maxSpeed = AlertSpeed;
     }
