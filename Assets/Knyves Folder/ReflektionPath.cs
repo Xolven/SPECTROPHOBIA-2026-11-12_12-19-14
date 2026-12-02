@@ -20,6 +20,7 @@ public class ReflektionPath : MonoBehaviour
     public GameObject CurrentWanderPos;
     public float RunSpeed;
     public float WalkSpeed;
+    public float AlertSpeed;
     public float Intrest;
     private float interestTimer;
 
@@ -41,6 +42,11 @@ public class ReflektionPath : MonoBehaviour
     {
         AI.maxSpeed = RunSpeed;
         AI.destination = player.transform.position;
+    }
+
+    private void Alerted()
+    {
+        AI.maxSpeed = AlertSpeed;
     }
 
     void Awake()
@@ -66,7 +72,7 @@ public class ReflektionPath : MonoBehaviour
         else if(currentState == State.Chase)
         {
             Chase();
-            Maxdistance = 25;
+            Maxdistance = 20;
         }
 
         if (AI is not null && AI.hasPath)
@@ -81,6 +87,10 @@ public class ReflektionPath : MonoBehaviour
         else if (interestTimer >= 0)
         {
             interestTimer -= Time.deltaTime;
+        }
+        if (interestTimer <= 0)
+        {
+            AI.destination = CurrentWanderPos.transform.position;
         }
     }
 
