@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 13312, guid: 0000000000000000e000000000000000, type: 0}
   m_Name: Valdez_R_Platform2_0
   m_EditorClassIdentifier: UnityEngine.dll::UnityEngine.Tilemaps.Tile
-  m_Sprite: {fileID: 7688876087092920251, guid: 7e7177ba2937b4047a6428d45bab99d0, type: 3}
+  m_Sprite: {fileID: -1898145197, guid: 0766139abcd34b74a973940b067c1452, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Transform:
     e00: 1
