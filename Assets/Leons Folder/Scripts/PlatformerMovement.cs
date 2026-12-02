@@ -27,7 +27,7 @@ public class PlatformerMovement : MonoBehaviour
     public float WallJumpTime;
     public float JumpSHeight;
     public float ShardCount;
-    private bool NOJUMPING;
+    private bool Staired;
     private Vector2 Mover;
 
     [SerializeField] private LayerMask jumpableGround;
@@ -43,12 +43,13 @@ public class PlatformerMovement : MonoBehaviour
     private void Start()
     {
         WallJumping = false;
-        NOJUMPING = false;
+        Staired = false;
     }
     // move
     void Update()
     {
-        if (isDashing == false && WallJumping == false)
+        if (isDashing == true || WallJumping == true || Staired == true)
+            return;
         {
             rb2d.linearVelocityX = _Movement;
         }
@@ -63,7 +64,7 @@ public class PlatformerMovement : MonoBehaviour
     public void Move(InputAction.CallbackContext ctx)
     {
         Mover = ctx.ReadValue<Vector2>();
-        if (NOJUMPING == false)
+        if (Staired == false)
         {
             NormalWalk();
         }
@@ -93,14 +94,16 @@ public class PlatformerMovement : MonoBehaviour
             _Movement = Mover.x * movespeed;
         }
     }
+    //stair walk
     private void OnTriggerEnter2D(Collider2D collision)
     {
         if (collision.gameObject.CompareTag("Stair"))
         {
             rb2d.gravityScale = 0f;
             Debug.Log("Hapy :)");
-            NOJUMPING = true;
+            Staired = true;
             rb2d.linearVelocityY = 0f;
+            _Movement = 0f;
         }
     }
     private void OnTriggerExit2D(Collider2D collision)
@@ -108,7 +111,7 @@ public class PlatformerMovement : MonoBehaviour
         if (collision.gameObject.CompareTag("Stair"))
         {
             Debug.Log("Sad :(");
-            NOJUMPING = false;
+            Staired = false;
             rb2d.gravityScale = 3;
         }
     }
@@ -126,7 +129,7 @@ public class PlatformerMovement : MonoBehaviour
     // Jump
     public void Jump(InputAction.CallbackContext ctx)
     {
-        if (ctx.performed == false || isDashing == true || NOJUMPING == true)
+        if (ctx.performed == false || isDashing == true || Staired == true)
             return;
 
         if (IsGrounded())
