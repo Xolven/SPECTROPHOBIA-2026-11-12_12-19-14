@@ -100,19 +100,17 @@ public class PlatformerMovement : MonoBehaviour
         if (collision.gameObject.CompareTag("Stair"))
         {
             rb2d.gravityScale = 0f;
-            Debug.Log("Hapy :)");
             Staired = true;
             rb2d.linearVelocityY = 0f;
-            _Movement = 0f;
         }
     }
     private void OnTriggerExit2D(Collider2D collision)
     {
         if (collision.gameObject.CompareTag("Stair"))
         {
-            Debug.Log("Sad :(");
             Staired = false;
             rb2d.gravityScale = 3;
+            rb2d.linearVelocityY = 0f;
         }
     }
     private void StairWalk()
@@ -120,10 +118,12 @@ public class PlatformerMovement : MonoBehaviour
       if (ShardCount <= 0)
         {
             rb2d.linearVelocity = Mover * movespeed;
+            _Movement = Mover.x * movespeed / 3;
         }
         else if (ShardCount >= 1)
         {
             rb2d.linearVelocity = Mover * movespeed;
+            _Movement = Mover.x * movespeed;
         }
     }
     // Jump
@@ -230,7 +230,7 @@ public class PlatformerMovement : MonoBehaviour
         trailrenderer.emitting = true;
         yield return new WaitForSeconds(dashingTime);
         trailrenderer.emitting = false;
-        rb2d.gravityScale = 2.5f;
+        rb2d.gravityScale = originalGravity;
         isDashing = false;
         yield return new WaitForSeconds(dashingCooldown);
         canDash = true;
