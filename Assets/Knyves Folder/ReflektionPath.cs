@@ -8,10 +8,10 @@ public class ReflektionPath : MonoBehaviour
 {
     public enum State
     {
-        Wander, Chase
+        Wander, Chase, Alerted
     }
 
-    private State currentState;
+    public State currentState;
     private GameObject player;
     public float Maxdistance;
     public float distanceToGoal;
@@ -44,9 +44,18 @@ public class ReflektionPath : MonoBehaviour
         AI.destination = player.transform.position;
     }
 
-    public void Alerted()
+    private void Alerted()
     {
+        if (Vector2.Distance(transform.position, CurrentWanderPos.transform.position) < distanceToGoal)
+        {
+            CurrentWanderPos = wandwe[Random.Range(0, wandwe.Length)];
+            AI.destination = CurrentWanderPos.transform.position;
+
+            currentState = State.Wander;
+        }
+
         AI.maxSpeed = AlertSpeed;
+        AI.destination = CurrentWanderPos.transform.position;
     }
 
     void Awake()
@@ -64,16 +73,22 @@ public class ReflektionPath : MonoBehaviour
     {
         currentState = GetState();
 
-        if(currentState == State.Wander)
+        if (currentState == State.Wander)
         {
             Wander();
             Maxdistance = 10;
         }
-        else if(currentState == State.Chase)
+        else if (currentState == State.Chase)
         {
             Chase();
             Maxdistance = 20;
         }
+        else if (currentState == State.Alerted)
+        {
+            Alerted();
+            Maxdistance = 15;
+        }
+
 
         if (AI is not null && AI.hasPath)
         {
@@ -104,7 +119,10 @@ public class ReflektionPath : MonoBehaviour
     {
         if (interestTimer <= 0 && !ShouldTrackPlayer())
         {
-            return State.Wander;
+            if (currentState != State.Alerted && Vector2.Distance(transform.position, CurrentWanderPos.transform.position) < distanceToGoal)
+                return State.Wander;
+            else
+                return currentState;
         }
 
         return State.Chase;

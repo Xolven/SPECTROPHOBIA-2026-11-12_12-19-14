@@ -9,6 +9,7 @@ public class MirrorlingCall : MonoBehaviour
         {
             FindAnyObjectByType<ReflektionPath>().AI.destination = transform.position;
             FindAnyObjectByType<ReflektionPath>().CurrentWanderPos = transform.gameObject;
+            FindAnyObjectByType<ReflektionPath>().currentState = ReflektionPath.State.Alerted;
         }
     }
 }
