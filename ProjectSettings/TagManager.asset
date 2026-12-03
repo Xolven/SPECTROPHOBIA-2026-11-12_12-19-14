@@ -35,8 +35,8 @@ TagManager:
   - 
   - 
   - 
-  - 
-  - 
+  - Mirror
+  - Player
   - Wall
   - Stairs
   m_SortingLayers:
