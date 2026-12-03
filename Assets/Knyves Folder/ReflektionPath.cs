@@ -121,6 +121,8 @@ public class ReflektionPath : MonoBehaviour
         {
             if (currentState != State.Alerted && Vector2.Distance(transform.position, CurrentWanderPos.transform.position) < distanceToGoal)
                 return State.Wander;
+            else if (currentState == State.Chase)
+                return State.Wander;
             else
                 return currentState;
         }
