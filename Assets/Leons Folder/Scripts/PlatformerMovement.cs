@@ -4,6 +4,7 @@ using Unity.Mathematics;
 using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.InputSystem;
+
 [RequireComponent(typeof(Rigidbody2D))]
 [RequireComponent(typeof(BoxCollider2D))]
 [RequireComponent(typeof(TrailRenderer))]
@@ -27,7 +28,7 @@ public class PlatformerMovement : MonoBehaviour
     public float WallJumpSpeed;
     public float WallJumpTime;
     public float JumpSHeight;
-    public float ShardCount;
+    private float ShardCount = 4f;
     private bool Staired;
     private Vector2 Mover;
 
@@ -102,7 +103,7 @@ public class PlatformerMovement : MonoBehaviour
         {
             rb2d.gravityScale = 0f;
             Staired = true;
-            rb2d.linearVelocityY = 0f;
+           rb2d.linearVelocityY = 0f;
         }
     }
     private void OnTriggerExit2D(Collider2D collision)
