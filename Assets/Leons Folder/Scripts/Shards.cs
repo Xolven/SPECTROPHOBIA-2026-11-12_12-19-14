@@ -1,16 +1,12 @@
+using System;
 using UnityEngine;
 
 public class Shards : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-        
+    [SerializeField] private GameObject ThisShard;
+    private void destrucion()
+        {
+        Destroy.ThisShard;
     }
 
-    // Update is called once per frame
-    void Update()
-    {
-        
-    }
 }
