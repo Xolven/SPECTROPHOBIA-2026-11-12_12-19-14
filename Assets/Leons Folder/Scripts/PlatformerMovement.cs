@@ -62,6 +62,7 @@ public class PlatformerMovement : MonoBehaviour
             WallReadyRight = true;
         }
     }
+
     //walk
     public void Move(InputAction.CallbackContext ctx)
     {
