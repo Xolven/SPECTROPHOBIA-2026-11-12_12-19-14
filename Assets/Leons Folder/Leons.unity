@@ -768,7 +768,7 @@ GameObject:
   - component: {fileID: 1394218593}
   - component: {fileID: 1394218592}
   - component: {fileID: 1394218598}
-  m_Layer: 0
+  m_Layer: 29
   m_Name: Player
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1065,7 +1065,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 99
   m_MaskInteraction: 0
   m_Sprite: {fileID: -9095717837082945937, guid: 207ee8102dd4143d288186ef0be518ee, type: 3}
   m_Color: {r: 1, g: 0, b: 0, a: 1}
@@ -1222,7 +1222,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1575643179}
   - component: {fileID: 1575643178}
-  m_Layer: 0
+  m_Layer: 28
   m_Name: Circle
   m_TagString: Untagged
   m_Icon: {fileID: 0}
