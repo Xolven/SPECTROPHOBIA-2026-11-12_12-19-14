@@ -14,5 +14,8 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Finns Folder/my tuff title.unity
     guid: 3bfdfae8c4a2e4b47a98c44936a968b5
+  - enabled: 1
+    path: Assets/Finns Folder/artmorelikeFART.unity
+    guid: 8dfda5c8ed7aa5c4992d14bcecd83af7
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
