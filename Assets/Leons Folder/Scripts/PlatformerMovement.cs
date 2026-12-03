@@ -109,7 +109,7 @@ public class PlatformerMovement : MonoBehaviour
     }
     private void OnTriggerExit2D(Collider2D collision)
     {
-        if (collision.gameObject.CompareTag("Stair"))
+        if (collision.gameObject.layer == LayerMask.NameToLayer("Stairs"))
         {
             Staired = false;
             rb2d.gravityScale = 3;
