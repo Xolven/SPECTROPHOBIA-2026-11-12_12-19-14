@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: 60f8513b948bf074caebbe6a21b7515b
+guid: 50889c78a2a07714593510e1ac681d40
 TextureImporter:
   internalIDToNameTable:
   - first:
@@ -144,155 +144,155 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Reflektion_Grab_0
+      name: R_KillPlayer_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
         width: 29
-        height: 59
+        height: 65
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 6e39a10f97f83d540800000000000000
-      internalID: 5031522962585064422
+      spriteID: 771bc8e567c7b75489d6af536fb99bdc
+      internalID: -660201285
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Reflektion_Grab_1
+      name: R_KillPlayer_1
       rect:
         serializedVersion: 2
         x: 29
         y: 0
         width: 29
-        height: 59
+        height: 65
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 2851b4463c2c99a30800000000000000
-      internalID: 4222620270093604226
+      spriteID: c784692ce0e085c4e8a5e01e7dfd0ae7
+      internalID: -215326445
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Reflektion_Grab_2
+      name: R_KillPlayer_2
       rect:
         serializedVersion: 2
         x: 58
         y: 0
         width: 29
-        height: 59
+        height: 65
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 7eeb7d07da6842270800000000000000
-      internalID: 8224846898966019815
+      spriteID: bbc943f1d2121f843a0c5e2d5e610d5c
+      internalID: -1798124528
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Reflektion_Grab_3
+      name: R_KillPlayer_3
       rect:
         serializedVersion: 2
         x: 87
         y: 0
         width: 29
-        height: 59
+        height: 65
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 27959bc28a05053f0800000000000000
-      internalID: -914142041121138318
+      spriteID: 2a8e9356fa5c1a545abb0afb55acac62
+      internalID: -100563087
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Reflektion_Grab_4
+      name: R_KillPlayer_4
       rect:
         serializedVersion: 2
         x: 116
         y: 0
         width: 29
-        height: 59
+        height: 65
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 36e00c1e4b91d4bf0800000000000000
-      internalID: -338586132310651293
+      spriteID: c12f86b101460754a931002742e72cc1
+      internalID: 1432322042
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Reflektion_Grab_5
+      name: R_KillPlayer_5
       rect:
         serializedVersion: 2
         x: 145
         y: 0
         width: 29
-        height: 59
+        height: 65
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: f604b37885f99c980800000000000000
-      internalID: -8518102017619836817
+      spriteID: 4d961430d351e874b806467ee0b24d17
+      internalID: -1967184680
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Reflektion_Grab_6
+      name: R_KillPlayer_6
       rect:
         serializedVersion: 2
         x: 174
         y: 0
         width: 29
-        height: 59
+        height: 65
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: a436356b5e1bc2df0800000000000000
-      internalID: -203592282973969590
+      spriteID: a2ae6b7d3cd38bd4d9eef4cb9fdf7c28
+      internalID: 2109584457
       vertices: []
       indices: 
       edges: []
@@ -301,7 +301,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: b145f2351cad603499746b730c013f06
+    spriteID: da62e2a180823dd4580c152bb5b796ff
     internalID: 0
     vertices: []
     indices: 
@@ -311,15 +311,15 @@ TextureImporter:
     spriteCustomMetadata:
       entries:
       - key: SpriteEditor.SliceSettings
-        value: '{"sliceOnImport":false,"gridCellCount":{"x":7.0,"y":1.0},"gridSpriteSize":{"x":29.0,"y":59.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":7.0,"y":1.0},"gridSpriteSize":{"x":29.0,"y":65.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      Reflektion_Grab_0: 5031522962585064422
-      Reflektion_Grab_1: 4222620270093604226
-      Reflektion_Grab_2: 8224846898966019815
-      Reflektion_Grab_3: -914142041121138318
-      Reflektion_Grab_4: -338586132310651293
-      Reflektion_Grab_5: -8518102017619836817
-      Reflektion_Grab_6: -203592282973969590
+      R_KillPlayer_0: -660201285
+      R_KillPlayer_1: -215326445
+      R_KillPlayer_2: -1798124528
+      R_KillPlayer_3: -100563087
+      R_KillPlayer_4: 1432322042
+      R_KillPlayer_5: -1967184680
+      R_KillPlayer_6: 2109584457
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
