@@ -61,7 +61,13 @@ public class PlatformerMovement : MonoBehaviour
             WallReadyLeft = true;
             WallReadyRight = true;
         }
+        if (_Staireses())
+        {
+            Debug.Log("pls. speed, I need this");
+        }
+
     }
+
     //walk
     public void Move(InputAction.CallbackContext ctx)
     {
@@ -108,12 +114,16 @@ public class PlatformerMovement : MonoBehaviour
     }
     private void OnTriggerExit2D(Collider2D collision)
     {
-        if (collision.gameObject.CompareTag("Stair"))
+        if (collision.gameObject.layer == LayerMask.NameToLayer("Stairs"))
         {
             Staired = false;
             rb2d.gravityScale = 3;
             rb2d.linearVelocityY = 0f;
         }
+    }
+    private void OnTriggerStay2D(Collider2D collision)
+    {
+        
     }
     private void StairWalk()
     {
@@ -210,6 +220,8 @@ public class PlatformerMovement : MonoBehaviour
     {
         return Physics2D.BoxCast(coll.bounds.center, coll.bounds.size, 0f, Vector2.right, .1f, WallLeft);
     }
+
+
     // Dash
 
     public void Dasher(InputAction.CallbackContext ctx)
