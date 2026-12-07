@@ -1,49 +1,41 @@
+using System;
 using System.Collections;
 using Unity.Mathematics;
 using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
+[RequireComponent(typeof(Rigidbody2D))]
+[RequireComponent(typeof(BoxCollider2D))]
+[RequireComponent(typeof(TrailRenderer))]
 public class PlatformerMovement : MonoBehaviour
 {
     private bool JumpS;
-    public float movespeed = 5f;
-    public float jumpHeight;
+    [SerializeField] private float movespeed = 5f;
+    [SerializeField] private float jumpHeight;
     private Rigidbody2D rb2d;
-    public float _Movement;
+    private float _Movement;
     private BoxCollider2D coll;
     private bool canDash = true;
-    public bool isDashing;
-    public float dashingPower;
-    public float dashingTime;
-    public float dashingCooldown;
+    private bool isDashing;
+    [SerializeField] private float dashingPower;
+    [SerializeField] private float dashingTime;
+    [SerializeField] private float dashingCooldown;
     private float direction;
     private bool WallReadyLeft;
     private bool WallReadyRight;
     private bool WallJumping;
-    public float WallJumpSpeed;
-    public float WallJumpTime;
-    public float JumpSHeight;
-    public float ShardCount;
-    private void OnTriggerEnter2D(Collider2D collision)
-    {
-       if (collision.gameObject.CompareTag("Stair"))
-        {
-            rb2d.gravityScale = 0f;
-        }
-    }
-    private void OnTriggerExit2D(Collider2D collision)
-    {
-        if (collision.gameObject.CompareTag("Stair"))
-        {
-            Debug.Log("Sad :(");
-        }
-    }
+    [SerializeField] private float WallJumpSpeed;
+    [SerializeField] private float WallJumpTime;
+    [SerializeField] private float JumpSHeight;
+    [SerializeField] private int ShardCount;
+    private bool Staired;
+    private Vector2 Mover;
 
     [SerializeField] private LayerMask jumpableGround;
     [SerializeField] private TrailRenderer trailrenderer;
     [SerializeField] private LayerMask WallLeft;
-    [SerializeField] private LayerMask Stairs;
+    [SerializeField] private LayerMask TestTest;
     void Awake()
        
     {
@@ -54,11 +46,13 @@ public class PlatformerMovement : MonoBehaviour
     private void Start()
     {
         WallJumping = false;
+        Staired = false;
     }
-
+    // move
     void Update()
     {
-        if (isDashing == false && WallJumping == false)
+        if (isDashing == true || WallJumping == true || Staired == true)
+            return;
         {
             rb2d.linearVelocityX = _Movement;
         }
@@ -68,21 +62,27 @@ public class PlatformerMovement : MonoBehaviour
             WallReadyLeft = true;
             WallReadyRight = true;
         }
+        if (_Staireses())
+        {
+            Debug.Log("pls. speed, I need this");
+        }
+
     }
+
     //walk
     public void Move(InputAction.CallbackContext ctx)
     {
-        if (ShardCount <= 0)
+        Mover = ctx.ReadValue<Vector2>();
+        if (Staired == false)
         {
-            _Movement = ctx.ReadValue<Vector2>().x * movespeed / 3;
-            
+            NormalWalk();
         }
-        else if (ShardCount >= 1) 
+        else
         {
-            _Movement = ctx.ReadValue<Vector2>().x * movespeed;
+            StairWalk();
         }
-
-        if (_Movement < 0)
+        // tracking direction
+            if (_Movement < 0)
         {
             direction = -1;
         }
@@ -91,10 +91,64 @@ public class PlatformerMovement : MonoBehaviour
             direction = 1;
         }
     }
+    private void NormalWalk()
+    {
+        if (ShardCount <= 0)
+        {
+            _Movement = Mover.x * movespeed / 3;
+
+        }
+        else if (ShardCount >= 1)
+        {
+            _Movement = Mover.x * movespeed;
+        }
+    }
+    //stair walk
+    private void OnTriggerEnter2D(Collider2D collision)
+    {
+        if (collision.gameObject.layer == LayerMask.NameToLayer("Stairs"))
+        {
+            rb2d.gravityScale = 0f;
+            Staired = true;
+           rb2d.linearVelocityY = 0f;
+        }
+        // Mirror collision
+        if (collision.gameObject.layer == LayerMask.NameToLayer("Mirror"))
+        {
+            ShardCount++;
+        }
+    }
+    // back to stairs
+    private void OnTriggerExit2D(Collider2D collision)
+    {
+        if (collision.gameObject.layer == LayerMask.NameToLayer("Stairs"))
+        {
+            Staired = false;
+            rb2d.gravityScale = 3;
+            rb2d.linearVelocityY = 0f;
+        }
+    }
+    private void OnTriggerStay2D(Collider2D collision)
+    {
+        
+    }
+    private void StairWalk()
+    {
+      if (ShardCount <= 0)
+        {
+            rb2d.linearVelocity = Mover * movespeed;
+            _Movement = Mover.x * movespeed / 3;
+        }
+        else if (ShardCount >= 1)
+        {
+            rb2d.linearVelocity = Mover * movespeed;
+            _Movement = Mover.x * movespeed;
+        }
+    }
     // Jump
     public void Jump(InputAction.CallbackContext ctx)
     {
-        if (ctx.performed == false || isDashing == true)
+        if (ctx.performed == false || isDashing == true || Staired == true)
             return;
 
         if (IsGrounded())
@@ -129,7 +183,6 @@ public class PlatformerMovement : MonoBehaviour
     {
         rb2d.linearVelocityY = JumpSHeight;
         JumpS = false;
-        Debug.Log("Double");
     }
     
     //Wall Jump
@@ -137,7 +190,6 @@ public class PlatformerMovement : MonoBehaviour
     {
         if (LeftCling() && WallReadyLeft == true)
         {
-            Debug.Log("Jump?");
             WallJumping = true;
             WallReadyLeft = false;
             WallReadyRight = true;
@@ -148,7 +200,6 @@ public class PlatformerMovement : MonoBehaviour
         }
         else if (RightCling() && WallReadyRight == true)
         {
-            Debug.Log("Jump?");
             WallJumping = true;
             WallReadyLeft = true;
             WallReadyRight = false;
@@ -165,7 +216,14 @@ public class PlatformerMovement : MonoBehaviour
         {
             return Physics2D.BoxCast(coll.bounds.center, coll.bounds.size, 0f, Vector2.down, .1f, jumpableGround);
         }
-        
+
+    // test
+    private bool _Staireses()
+
+    {
+        return Physics2D.BoxCast(coll.bounds.center, coll.bounds.size, 0f, Vector2.down, .1f, TestTest);
+    }
+
 
     // wall jump pt 2
     private bool LeftCling()
@@ -176,11 +234,8 @@ public class PlatformerMovement : MonoBehaviour
     {
         return Physics2D.BoxCast(coll.bounds.center, coll.bounds.size, 0f, Vector2.right, .1f, WallLeft);
     }
-    // stairs
-    private bool Stair()
-    {
-        return Physics2D.BoxCast(coll.bounds.center, coll.bounds.size, 0f, Vector2.up, .1f, Stairs);
-    }
+
+
     // Dash
 
     public void Dasher(InputAction.CallbackContext ctx)
