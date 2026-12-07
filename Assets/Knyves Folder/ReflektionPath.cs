@@ -1,16 +1,19 @@
 using Pathfinding;
+using System.Collections;
+using System.Runtime.CompilerServices;
 using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.Rendering.Universal;
 
 [RequireComponent(typeof(IAstarAI), typeof(Rigidbody2D))]
+
 public class ReflektionPath : MonoBehaviour
 {
     public enum State
     {
         Wander, Chase, Alerted
     }
-
+    [SerializeField] private LayerMask stair;
     public State currentState;
     private GameObject player;
     public float Maxdistance;
@@ -23,7 +26,24 @@ public class ReflektionPath : MonoBehaviour
     public float AlertSpeed;
     public float Intrest;
     private float interestTimer;
-
+    private BoxCollider2D coll;
+    public float wait;
+    private bool StairUp()
+    {
+        return Physics2D.BoxCast(coll.bounds.center, coll.bounds.size, 0f, Vector2.up, .1f, stair);
+    }
+    private bool StairDown()
+    {
+        return Physics2D.BoxCast(coll.bounds.center, coll.bounds.size, 0f, Vector2.down, .1f, stair);
+    }
+    private bool StairLeft()
+    {
+        return Physics2D.BoxCast(coll.bounds.center, coll.bounds.size, 0f, Vector2.left, .1f, stair);
+    }
+    private bool StairRight()
+    {
+        return Physics2D.BoxCast(coll.bounds.center, coll.bounds.size, 0f, Vector2.right, .1f, stair);
+    }
     public IAstarAI AI;
     private Rigidbody2D Rb;
 
@@ -68,6 +88,45 @@ public class ReflektionPath : MonoBehaviour
         CurrentWanderPos = wandwe[Random.Range(0, wandwe.Length)];
         AI.destination = CurrentWanderPos.transform.position;
     }
+    //enter
+    private void OnTriggerEnter2D(Collider2D collision)
+    {
+        if (collision.gameObject.layer == LayerMask.NameToLayer("Stairs"))
+        {
+            Debug.Log("goodplease");
+            stop();
+        }
+    }
+
+    private IEnumerator stop()
+    {
+        yield return new WaitForSeconds(wait);
+        if (StairRight() && StairLeft())
+        {
+            WalkSpeed = 0f;
+            Debug.Log("please let me go i want to see my family its been a year");
+        }
+    }
+    //stay
+    private void OnTriggerStay2D(Collider2D collision)
+    {
+        if (collision.gameObject.layer == LayerMask.NameToLayer("Stairs"))
+        {
+            if (StairRight() && StairLeft())
+            {
+                WalkSpeed = 0f;
+                Debug.Log("E");
+            }
+        }
+    }
+    //leave
+    private void OnTriggerExit2D(Collider2D collision)
+    {
+        if (collision.gameObject.layer == LayerMask.NameToLayer("Stairs"))
+        {
+            Debug.Log("aiagvuydsgbavdbvuysgdvujb");
+        }
+    }
 
     void Update()
     {
@@ -106,6 +165,10 @@ public class ReflektionPath : MonoBehaviour
         if (interestTimer <= 0)
         {
             AI.destination = CurrentWanderPos.transform.position;
+        }
+        if (StairRight() && StairLeft())
+        {
+            
         }
     }
 
