@@ -35,6 +35,7 @@ public class PlatformerMovement : MonoBehaviour
     [SerializeField] private LayerMask jumpableGround;
     [SerializeField] private TrailRenderer trailrenderer;
     [SerializeField] private LayerMask WallLeft;
+    [SerializeField] private LayerMask TestTest;
     void Awake()
        
     {
@@ -61,6 +62,11 @@ public class PlatformerMovement : MonoBehaviour
             WallReadyLeft = true;
             WallReadyRight = true;
         }
+        if (_Staireses())
+        {
+            Debug.Log("pls. speed, I need this");
+        }
+
     }
 
     //walk
@@ -115,6 +121,10 @@ public class PlatformerMovement : MonoBehaviour
             rb2d.gravityScale = 3;
             rb2d.linearVelocityY = 0f;
         }
+    }
+    private void OnTriggerStay2D(Collider2D collision)
+    {
+        
     }
     private void StairWalk()
     {
@@ -200,7 +210,14 @@ public class PlatformerMovement : MonoBehaviour
         {
             return Physics2D.BoxCast(coll.bounds.center, coll.bounds.size, 0f, Vector2.down, .1f, jumpableGround);
         }
-        
+
+    // test
+    private bool _Staireses()
+
+    {
+        return Physics2D.BoxCast(coll.bounds.center, coll.bounds.size, 0f, Vector2.down, .1f, TestTest);
+    }
+
 
     // wall jump pt 2
     private bool LeftCling()
@@ -211,6 +228,8 @@ public class PlatformerMovement : MonoBehaviour
     {
         return Physics2D.BoxCast(coll.bounds.center, coll.bounds.size, 0f, Vector2.right, .1f, WallLeft);
     }
+
+
     // Dash
 
     public void Dasher(InputAction.CallbackContext ctx)
