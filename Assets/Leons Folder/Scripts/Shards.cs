@@ -13,7 +13,7 @@ public class Shards : MonoBehaviour
     }
     private void selfdestrucion()
         {
-        Destroy(ThisShard);
+        Destroy(gameObject);
     }
 
 }
