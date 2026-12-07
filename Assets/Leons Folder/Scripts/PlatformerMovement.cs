@@ -35,6 +35,7 @@ public class PlatformerMovement : MonoBehaviour
     [SerializeField] private LayerMask jumpableGround;
     [SerializeField] private TrailRenderer trailrenderer;
     [SerializeField] private LayerMask WallLeft;
+    [SerializeField] private LayerMask TestTest;
     void Awake()
        
     {
@@ -209,7 +210,14 @@ public class PlatformerMovement : MonoBehaviour
         {
             return Physics2D.BoxCast(coll.bounds.center, coll.bounds.size, 0f, Vector2.down, .1f, jumpableGround);
         }
-        
+
+    // test
+    private bool _Staireses()
+
+    {
+        return Physics2D.BoxCast(coll.bounds.center, coll.bounds.size, 0f, Vector2.down, .1f, TestTest);
+    }
+
 
     // wall jump pt 2
     private bool LeftCling()
