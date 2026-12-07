@@ -11,24 +11,24 @@ using UnityEngine.InputSystem;
 public class PlatformerMovement : MonoBehaviour
 {
     private bool JumpS;
-    public float movespeed = 5f;
-    public float jumpHeight;
+    [SerializeField] private float movespeed = 5f;
+    [SerializeField] private float jumpHeight;
     private Rigidbody2D rb2d;
     private float _Movement;
     private BoxCollider2D coll;
     private bool canDash = true;
     private bool isDashing;
-    public float dashingPower;
-    public float dashingTime;
-    public float dashingCooldown;
+    [SerializeField] private float dashingPower;
+    [SerializeField] private float dashingTime;
+    [SerializeField] private float dashingCooldown;
     private float direction;
     private bool WallReadyLeft;
     private bool WallReadyRight;
     private bool WallJumping;
-    public float WallJumpSpeed;
-    public float WallJumpTime;
-    public float JumpSHeight;
-    private float ShardCount = 4f;
+    [SerializeField] private float WallJumpSpeed;
+    [SerializeField] private float WallJumpTime;
+    [SerializeField] private float JumpSHeight;
+    [SerializeField] private int ShardCount;
     private bool Staired;
     private Vector2 Mover;
 
@@ -112,7 +112,13 @@ public class PlatformerMovement : MonoBehaviour
             Staired = true;
            rb2d.linearVelocityY = 0f;
         }
+        // Mirror collision
+        if (collision.gameObject.layer == LayerMask.NameToLayer("Mirror"))
+        {
+            ShardCount++;
+        }
     }
+    // back to stairs
     private void OnTriggerExit2D(Collider2D collision)
     {
         if (collision.gameObject.layer == LayerMask.NameToLayer("Stairs"))

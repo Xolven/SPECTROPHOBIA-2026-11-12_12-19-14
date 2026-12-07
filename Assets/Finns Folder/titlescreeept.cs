@@ -1,12 +1,19 @@
+using System.Collections;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
 public class titlescreeept : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
     public void start()
     {
-        SceneManager.LoadScene("");
+        StartCoroutine(startCoroutine());
+    }
+
+    public IEnumerator startCoroutine()
+    {
+        yield return new WaitForSeconds(4);
+
+        SceneManager.LoadScene("Amayas");
     }
 
     public void cred()
