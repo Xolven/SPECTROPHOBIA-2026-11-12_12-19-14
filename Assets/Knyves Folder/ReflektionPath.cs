@@ -7,7 +7,7 @@ using UnityEngine.Rendering.Universal;
 using static Unity.U2D.Physics.PhysicsShape;
 
 [RequireComponent(typeof(IAstarAI), typeof(Rigidbody2D))]
-[RequireComponent(typeof(BoxCollider2D))]
+[RequireComponent(typeof(CapsuleCollider2D))]
 public class ReflektionPath : MonoBehaviour
 {
     public enum State
@@ -107,7 +107,7 @@ public class ReflektionPath : MonoBehaviour
         if (collision.gameObject.layer == LayerMask.NameToLayer("Stairs"))
         {
             Debug.Log("goodplease");
-            stop();
+            StartCoroutine(stop());
         }
     }
 
@@ -126,11 +126,10 @@ public class ReflektionPath : MonoBehaviour
         if (collision.gameObject.layer == LayerMask.NameToLayer("Stairs"))
         {
             Debug.Log("SAVE ME");
-            if (StairRight() && StairLeft())
-            {
+            
                 WalkSpeed = 0f;
                 Debug.Log("E");
-            }
+            
         }
     }
     //leave
