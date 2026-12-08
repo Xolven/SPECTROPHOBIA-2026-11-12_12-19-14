@@ -2879,9 +2879,6 @@ MonoBehaviour:
   WallLeft:
     serializedVersion: 2
     m_Bits: 1073741824
-  TestTest:
-    serializedVersion: 2
-    m_Bits: 0
 --- !u!96 &1477731650
 TrailRenderer:
   serializedVersion: 4
