@@ -144,139 +144,117 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Player_ShardCollect_0
+      name: P_ShardCollect_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 13
-        height: 25
+        width: 16
+        height: 28
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 7db544876cbec8400800000000000000
-      internalID: 327896110545001431
+      spriteID: a8eaa6c3de9057d40ae05a8dd4ac80c0
+      internalID: 809760746
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_ShardCollect_1
+      name: P_ShardCollect_1
       rect:
         serializedVersion: 2
-        x: 9
-        y: 1
-        width: 8
-        height: 14
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: debe4e1e4edf27bb0800000000000000
-      internalID: -4939606681787765779
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Player_ShardCollect_2
-      rect:
-        serializedVersion: 2
-        x: 15
+        x: 16
         y: 0
-        width: 18
-        height: 23
+        width: 16
+        height: 28
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: ef0e13bbb04ffa5a0800000000000000
-      internalID: -6507714605304651522
+      spriteID: 03c8fc62580365348a63aceaa6e79d33
+      internalID: 1332079
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_ShardCollect_3
+      name: P_ShardCollect_2
       rect:
         serializedVersion: 2
-        x: 31
+        x: 32
         y: 0
-        width: 18
-        height: 23
+        width: 16
+        height: 28
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 40da361e8b5b66ed0800000000000000
-      internalID: -2421047944005047036
+      spriteID: 6ca1027f6f5b2ce49a9b74973f5f2f2d
+      internalID: -1248299762
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_ShardCollect_4
+      name: P_ShardCollect_3
       rect:
         serializedVersion: 2
-        x: 49
+        x: 48
         y: 0
-        width: 15
-        height: 25
+        width: 16
+        height: 28
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 1642e0381c61150a0800000000000000
-      internalID: -6894704534144277407
+      spriteID: 3686e4e0d6d1e7f44bf8ba1c32639a64
+      internalID: 28597373
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_ShardCollect_5
+      name: P_ShardCollect_4
       rect:
         serializedVersion: 2
         x: 64
         y: 0
         width: 16
-        height: 25
+        height: 28
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 31f348f6e43d07d20800000000000000
-      internalID: 3274349262930198291
+      spriteID: 388beb135179673499d479dc5da802f8
+      internalID: -1665424478
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_ShardCollect_6
+      name: P_ShardCollect_5
       rect:
         serializedVersion: 2
         x: 80
@@ -284,15 +262,15 @@ TextureImporter:
         width: 16
         height: 28
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: f385976c0350bbc50800000000000000
-      internalID: 6681940179180673087
+      spriteID: ff99fd852fd73c54ab2817a59ac0911e
+      internalID: 375004770
       vertices: []
       indices: 
       edges: []
@@ -301,7 +279,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 7a8a098ed65828c4085e06baca546a6d
     internalID: 0
     vertices: []
     indices: 
@@ -309,15 +287,16 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":6.0,"y":1.0},"gridSpriteSize":{"x":16.0,"y":28.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      Player_ShardCollect_0: 327896110545001431
-      Player_ShardCollect_1: -4939606681787765779
-      Player_ShardCollect_2: -6507714605304651522
-      Player_ShardCollect_3: -2421047944005047036
-      Player_ShardCollect_4: -6894704534144277407
-      Player_ShardCollect_5: 3274349262930198291
-      Player_ShardCollect_6: 6681940179180673087
+      P_ShardCollect_0: 809760746
+      P_ShardCollect_1: 1332079
+      P_ShardCollect_2: -1248299762
+      P_ShardCollect_3: 28597373
+      P_ShardCollect_4: -1665424478
+      P_ShardCollect_5: 375004770
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
