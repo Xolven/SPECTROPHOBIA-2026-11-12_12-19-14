@@ -36,6 +36,9 @@ public class PlatformerMovement : MonoBehaviour
     [SerializeField] private LayerMask jumpableGround;
     [SerializeField] private TrailRenderer trailrenderer;
     [SerializeField] private LayerMask WallLeft;
+    private bool NoJumping;
+    private bool _TestStair;
+    private bool _TestFloor;
     void Awake()
        
     {
@@ -107,9 +110,20 @@ public class PlatformerMovement : MonoBehaviour
             rb2d.gravityScale = 0f;
             Staired = true;
            rb2d.linearVelocityY = 0f;
+            NoJumping = true;
+            _TestStair = true;
         }
-        // Mirror collision
-        if (collision.gameObject.layer == LayerMask.NameToLayer("Mirror"))
+
+        if (collision.gameObject.layer == LayerMask.NameToLayer("Floor"))
+        {
+            Staired = true;
+            rb2d.gravityScale = 0f;
+            rb2d.linearVelocityY = 0f;
+            _TestFloor = true;
+        }
+
+            // Mirror collision
+            if (collision.gameObject.layer == LayerMask.NameToLayer("Mirror"))
         {
             ShardCount++;
         }
@@ -119,14 +133,25 @@ public class PlatformerMovement : MonoBehaviour
     {
         if (collision.gameObject.layer == LayerMask.NameToLayer("Stairs"))
         {
-            Staired = false;
-            rb2d.gravityScale = 3;
-            rb2d.linearVelocityY = 0f;
+            _TestStair = false;
+            NoJumping = false;
+            if (_TestFloor == true)
+            {
+                Staired = false;
+                rb2d.gravityScale = 3;
+                rb2d.linearVelocityY = 0f;
+            }
         }
-    }
-    private void OnTriggerStay2D(Collider2D collision)
-    {
-        
+        if (collision.gameObject.layer == LayerMask.NameToLayer("Floor"))
+        {
+            _TestFloor = false;
+            if (_TestStair == true)
+            {
+                Staired = false;
+                rb2d.gravityScale = 3;
+                rb2d.linearVelocityY = 0f;
+            }
+        }
     }
     private void StairWalk()
     {
@@ -144,10 +169,10 @@ public class PlatformerMovement : MonoBehaviour
     // Jump
     public void Jump(InputAction.CallbackContext ctx)
     {
-        if (ctx.performed == false || isDashing == true || Staired == true)
+        if (ctx.performed == false || isDashing == true || NoJumping == true)
             return;
 
-        if (IsGrounded())
+        if (IsGrounded() || (Staired == true && NoJumping == false ))
         {
             Jump();
         }
@@ -229,7 +254,7 @@ public class PlatformerMovement : MonoBehaviour
 
     public void Dasher(InputAction.CallbackContext ctx)
     {
-        if (canDash == true && (ShardCount >= 3))
+        if (canDash == true && (ShardCount >= 3) && Staired == false && NoJumping == false)
         {
             StartCoroutine(Dash());
         }
