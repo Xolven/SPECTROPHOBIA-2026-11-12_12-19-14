@@ -1,0 +1,228 @@
+fileFormatVersion: 2
+<<<<<<< HEAD
+<<<<<<< HEAD
+guid: 9cdf58a9ee607ca409e8d5fd8973a73c
+TextureImporter:
+  internalIDToNameTable: []
+=======
+guid: df41b8e1bf4b645459ddb9a7c9834996
+=======
+guid: a959c018cc95b664f8381d5663740ecf
+=======
+<<<<<<< HEAD
+guid: 9774eecb1f766ef4f93d5a5f4e6d229a
+=======
+guid: 8e17527018bfcdd4e941bf3eb0044040
+>>>>>>> 5d8c3f875b599cd5952916cce86cf8e4b2ef5fd0
+>>>>>>> 0a39234466df86faff6ee68a9d352dd2459e49d1
+>>>>>>> a03ec272822f37f1a571073733abff343476cc23
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5020013357169127324
+    second: WhiteFloor_0
+>>>>>>> c2941630bcb65287fa10973cd27657f770869778
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+<<<<<<< HEAD
+    filterMode: 0
+=======
+    filterMode: 1
+>>>>>>> c2941630bcb65287fa10973cd27657f770869778
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+<<<<<<< HEAD
+    wrapW: 0
+=======
+    wrapW: 1
+>>>>>>> c2941630bcb65287fa10973cd27657f770869778
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+<<<<<<< HEAD
+  spritePixelsToUnits: 32
+=======
+  spritePixelsToUnits: 100
+>>>>>>> c2941630bcb65287fa10973cd27657f770869778
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+<<<<<<< HEAD
+  applyGammaDecoding: 1
+  swizzle: 50462976
+  cookieLightType: 2
+=======
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+>>>>>>> c2941630bcb65287fa10973cd27657f770869778
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+<<<<<<< HEAD
+    textureCompression: 0
+=======
+    textureCompression: 1
+>>>>>>> c2941630bcb65287fa10973cd27657f770869778
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+<<<<<<< HEAD
+    textureCompression: 0
+=======
+    textureCompression: 1
+>>>>>>> c2941630bcb65287fa10973cd27657f770869778
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+<<<<<<< HEAD
+    textureCompression: 0
+=======
+    textureCompression: 1
+>>>>>>> c2941630bcb65287fa10973cd27657f770869778
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+<<<<<<< HEAD
+    textureCompression: 0
+=======
+    textureCompression: 1
+>>>>>>> c2941630bcb65287fa10973cd27657f770869778
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+<<<<<<< HEAD
+    sprites: []
+=======
+    sprites:
+    - serializedVersion: 2
+      name: WhiteFloor_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9f28c91d8baaa540800000000000000
+      internalID: 5020013357169127324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+>>>>>>> c2941630bcb65287fa10973cd27657f770869778
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+<<<<<<< HEAD
+    nameFileIdTable: {}
+=======
+    nameFileIdTable:
+      WhiteFloor_0: 5020013357169127324
+>>>>>>> c2941630bcb65287fa10973cd27657f770869778
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

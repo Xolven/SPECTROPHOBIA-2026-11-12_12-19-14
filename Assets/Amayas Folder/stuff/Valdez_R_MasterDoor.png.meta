@@ -1,10 +1,27 @@
 fileFormatVersion: 2
-guid: 6261990744aa4d04b846e4d806d73698
+<<<<<<< HEAD
+<<<<<<< HEAD
+guid: dd7fc9c66ca68c248a7d5247f5d60e21
+TextureImporter:
+  internalIDToNameTable: []
+=======
+guid: 6357a676413194e4cbd67831d7057f98
+=======
+guid: d531f12f749f66f42af94ab684cb803b
+=======
+<<<<<<< HEAD
+guid: fb8ebc95820dca04db7210e2d8025882
+=======
+guid: 5aaa196730c305646a4bbd11354b41c5
+>>>>>>> 5d8c3f875b599cd5952916cce86cf8e4b2ef5fd0
+>>>>>>> 0a39234466df86faff6ee68a9d352dd2459e49d1
+>>>>>>> a03ec272822f37f1a571073733abff343476cc23
 TextureImporter:
   internalIDToNameTable:
   - first:
       213: 5842157290381349540
     second: Valdez_R_MasterDoor_0
+>>>>>>> c2941630bcb65287fa10973cd27657f770869778
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -37,12 +54,20 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
+<<<<<<< HEAD
     filterMode: 0
+=======
+    filterMode: 1
+>>>>>>> c2941630bcb65287fa10973cd27657f770869778
     aniso: 1
     mipBias: 0
     wrapU: 1
     wrapV: 1
+<<<<<<< HEAD
+    wrapW: 0
+=======
     wrapW: 1
+>>>>>>> c2941630bcb65287fa10973cd27657f770869778
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
@@ -51,7 +76,11 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
+<<<<<<< HEAD
   spritePixelsToUnits: 32
+=======
+  spritePixelsToUnits: 100
+>>>>>>> c2941630bcb65287fa10973cd27657f770869778
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -66,16 +95,26 @@ TextureImporter:
   compressionQualitySet: 0
   textureFormatSet: 0
   ignorePngGamma: 0
+<<<<<<< HEAD
+  applyGammaDecoding: 1
+  swizzle: 50462976
+  cookieLightType: 2
+=======
   applyGammaDecoding: 0
   swizzle: 50462976
   cookieLightType: 0
+>>>>>>> c2941630bcb65287fa10973cd27657f770869778
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
+<<<<<<< HEAD
     textureCompression: 0
+=======
+    textureCompression: 1
+>>>>>>> c2941630bcb65287fa10973cd27657f770869778
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -88,7 +127,11 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
+<<<<<<< HEAD
+    textureCompression: 0
+=======
     textureCompression: 1
+>>>>>>> c2941630bcb65287fa10973cd27657f770869778
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -101,7 +144,11 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
+<<<<<<< HEAD
+    textureCompression: 0
+=======
     textureCompression: 1
+>>>>>>> c2941630bcb65287fa10973cd27657f770869778
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -114,7 +161,11 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
+<<<<<<< HEAD
+    textureCompression: 0
+=======
     textureCompression: 1
+>>>>>>> c2941630bcb65287fa10973cd27657f770869778
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -124,17 +175,20 @@ TextureImporter:
     forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
+<<<<<<< HEAD
+    sprites: []
+=======
     sprites:
     - serializedVersion: 2
       name: Valdez_R_MasterDoor_0
       rect:
         serializedVersion: 2
-        x: 0
+        x: 9
         y: 0
-        width: 64
+        width: 46
         height: 32
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -147,11 +201,12 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
+>>>>>>> c2941630bcb65287fa10973cd27657f770869778
     outline: []
     customData: 
     physicsShape: []
     bones: []
-    spriteID: d4f88a74a78960848ac7a6d891f61fc6
+    spriteID: 
     internalID: 0
     vertices: []
     indices: 
@@ -159,11 +214,13 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries:
-      - key: SpriteEditor.SliceSettings
-        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":32.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+      entries: []
+<<<<<<< HEAD
+    nameFileIdTable: {}
+=======
     nameFileIdTable:
       Valdez_R_MasterDoor_0: 5842157290381349540
+>>>>>>> c2941630bcb65287fa10973cd27657f770869778
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

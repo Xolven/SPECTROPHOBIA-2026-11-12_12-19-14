@@ -6,6 +6,9 @@ TagManager:
   tags:
   - Ground
   - Stair
+  - Mirrorlings
+  - obstacle
+  - enemy
   layers:
   - Default
   - TransparentFX
@@ -13,6 +16,7 @@ TagManager:
   - Ground
   - Water
   - UI
+  - enemy
   - 
   - 
   - 
@@ -34,11 +38,10 @@ TagManager:
   - 
   - 
   - 
-  - 
-  - 
-  - 
-  - 
-  - 
+  - Mirror
+  - Player
+  - Wall
+  - Stairs
   m_SortingLayers:
   - name: Default
     uniqueID: 0

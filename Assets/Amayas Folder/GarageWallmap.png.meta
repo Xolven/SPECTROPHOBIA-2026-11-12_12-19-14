@@ -1,10 +1,27 @@
 fileFormatVersion: 2
-guid: 62720dda2b47c0c4a983a93506bd73e8
+<<<<<<< HEAD
+<<<<<<< HEAD
+guid: cff908660b56fcb49902de72b8d67a86
+TextureImporter:
+  internalIDToNameTable: []
+=======
+guid: b8f6ed6e35f6a9b47b6ade8f839b0999
+=======
+guid: cdb9561e971e8b8478fbf90ea5f5913a
+=======
+<<<<<<< HEAD
+guid: c69c5c531c097984bb9f00951a4b8470
+=======
+guid: ac0cef28e5d24e3498820bd60c9ed873
+>>>>>>> 5d8c3f875b599cd5952916cce86cf8e4b2ef5fd0
+>>>>>>> 0a39234466df86faff6ee68a9d352dd2459e49d1
+>>>>>>> a03ec272822f37f1a571073733abff343476cc23
 TextureImporter:
   internalIDToNameTable:
   - first:
       213: -7100885598568365939
     second: GarageWallmap_0
+>>>>>>> c2941630bcb65287fa10973cd27657f770869778
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -37,12 +54,20 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
+<<<<<<< HEAD
     filterMode: 0
+=======
+    filterMode: 1
+>>>>>>> c2941630bcb65287fa10973cd27657f770869778
     aniso: 1
     mipBias: 0
     wrapU: 1
     wrapV: 1
+<<<<<<< HEAD
+    wrapW: 0
+=======
     wrapW: 1
+>>>>>>> c2941630bcb65287fa10973cd27657f770869778
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
@@ -51,7 +76,11 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
+<<<<<<< HEAD
   spritePixelsToUnits: 32
+=======
+  spritePixelsToUnits: 100
+>>>>>>> c2941630bcb65287fa10973cd27657f770869778
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -66,16 +95,26 @@ TextureImporter:
   compressionQualitySet: 0
   textureFormatSet: 0
   ignorePngGamma: 0
+<<<<<<< HEAD
+  applyGammaDecoding: 1
+  swizzle: 50462976
+  cookieLightType: 2
+=======
   applyGammaDecoding: 0
   swizzle: 50462976
   cookieLightType: 0
+>>>>>>> c2941630bcb65287fa10973cd27657f770869778
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
+<<<<<<< HEAD
     textureCompression: 0
+=======
+    textureCompression: 1
+>>>>>>> c2941630bcb65287fa10973cd27657f770869778
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -88,7 +127,11 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
+<<<<<<< HEAD
+    textureCompression: 0
+=======
     textureCompression: 1
+>>>>>>> c2941630bcb65287fa10973cd27657f770869778
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -101,7 +144,11 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
+<<<<<<< HEAD
+    textureCompression: 0
+=======
     textureCompression: 1
+>>>>>>> c2941630bcb65287fa10973cd27657f770869778
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -114,7 +161,11 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
+<<<<<<< HEAD
+    textureCompression: 0
+=======
     textureCompression: 1
+>>>>>>> c2941630bcb65287fa10973cd27657f770869778
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -124,6 +175,9 @@ TextureImporter:
     forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
+<<<<<<< HEAD
+    sprites: []
+=======
     sprites:
     - serializedVersion: 2
       name: GarageWallmap_0
@@ -131,10 +185,10 @@ TextureImporter:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 32
+        width: 64
         height: 32
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -147,33 +201,12 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
-    - serializedVersion: 2
-      name: GarageWallmap_1
-      rect:
-        serializedVersion: 2
-        x: 32
-        y: 0
-        width: 32
-        height: 32
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 09a452d82f101784eb34ffdcf63a042a
-      internalID: -22353957
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
+>>>>>>> c2941630bcb65287fa10973cd27657f770869778
     outline: []
     customData: 
     physicsShape: []
     bones: []
-    spriteID: d698fd70441ca7e468366802a3d25ef8
+    spriteID: 
     internalID: 0
     vertices: []
     indices: 
@@ -181,12 +214,13 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries:
-      - key: SpriteEditor.SliceSettings
-        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":32.0,"y":32.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+      entries: []
+<<<<<<< HEAD
+    nameFileIdTable: {}
+=======
     nameFileIdTable:
       GarageWallmap_0: -7100885598568365939
-      GarageWallmap_1: -22353957
+>>>>>>> c2941630bcb65287fa10973cd27657f770869778
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

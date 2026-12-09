@@ -159,8 +159,13 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
+<<<<<<< HEAD
       spriteID: a8eaa6c3de9057d40ae05a8dd4ac80c0
       internalID: 809760746
+=======
+      spriteID: 0114aac5e6ab1e44da1807d47ea2de2e
+      internalID: 710837224
+>>>>>>> de6b57c4a392a526d261de3214e4afad9841e433
       vertices: []
       indices: 
       edges: []
@@ -181,8 +186,13 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
+<<<<<<< HEAD
       spriteID: 03c8fc62580365348a63aceaa6e79d33
       internalID: 1332079
+=======
+      spriteID: 610a0e8cf2f07554abe6a9696ab56a29
+      internalID: -296428611
+>>>>>>> de6b57c4a392a526d261de3214e4afad9841e433
       vertices: []
       indices: 
       edges: []
@@ -203,8 +213,13 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
+<<<<<<< HEAD
       spriteID: 6ca1027f6f5b2ce49a9b74973f5f2f2d
       internalID: -1248299762
+=======
+      spriteID: 1c552d97602e47b46ac81ac68bac7b22
+      internalID: 278048237
+>>>>>>> de6b57c4a392a526d261de3214e4afad9841e433
       vertices: []
       indices: 
       edges: []
@@ -225,8 +240,13 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
+<<<<<<< HEAD
       spriteID: 3686e4e0d6d1e7f44bf8ba1c32639a64
       internalID: 28597373
+=======
+      spriteID: ebcb4544fda567640bc5a146c198378c
+      internalID: 1808693901
+>>>>>>> de6b57c4a392a526d261de3214e4afad9841e433
       vertices: []
       indices: 
       edges: []
@@ -247,8 +267,13 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
+<<<<<<< HEAD
       spriteID: 388beb135179673499d479dc5da802f8
       internalID: -1665424478
+=======
+      spriteID: 19d0bfeece6ae0b4ab06fdc368dd468c
+      internalID: -1396622947
+>>>>>>> de6b57c4a392a526d261de3214e4afad9841e433
       vertices: []
       indices: 
       edges: []
@@ -269,8 +294,13 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
+<<<<<<< HEAD
       spriteID: ff99fd852fd73c54ab2817a59ac0911e
       internalID: 375004770
+=======
+      spriteID: 0c5d63072b7e6ef449a2233c7f8ab0e3
+      internalID: 1139642417
+>>>>>>> de6b57c4a392a526d261de3214e4afad9841e433
       vertices: []
       indices: 
       edges: []
@@ -279,7 +309,11 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
+<<<<<<< HEAD
     spriteID: 7a8a098ed65828c4085e06baca546a6d
+=======
+    spriteID: 444bfaf96b442a74fb7726bfaff18efa
+>>>>>>> de6b57c4a392a526d261de3214e4afad9841e433
     internalID: 0
     vertices: []
     indices: 
@@ -291,12 +325,21 @@ TextureImporter:
       - key: SpriteEditor.SliceSettings
         value: '{"sliceOnImport":false,"gridCellCount":{"x":6.0,"y":1.0},"gridSpriteSize":{"x":16.0,"y":28.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
+<<<<<<< HEAD
       P_ShardCollect_0: 809760746
       P_ShardCollect_1: 1332079
       P_ShardCollect_2: -1248299762
       P_ShardCollect_3: 28597373
       P_ShardCollect_4: -1665424478
       P_ShardCollect_5: 375004770
+=======
+      P_ShardCollect_0: 710837224
+      P_ShardCollect_1: -296428611
+      P_ShardCollect_2: 278048237
+      P_ShardCollect_3: 1808693901
+      P_ShardCollect_4: -1396622947
+      P_ShardCollect_5: 1139642417
+>>>>>>> de6b57c4a392a526d261de3214e4afad9841e433
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
