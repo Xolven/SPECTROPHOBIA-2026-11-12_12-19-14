@@ -1,5 +1,12 @@
 fileFormatVersion: 2
 <<<<<<< HEAD
+<<<<<<< HEAD
+guid: e6247753407a6b74998323b0b6996bb8
+TextureImporter:
+  internalIDToNameTable: []
+=======
+guid: be8d45877fd9e5942af56b57ace853ae
+=======
 guid: c6796e7d9e1f1c44da8a0b6a4176d6fa
 =======
 <<<<<<< HEAD
@@ -8,11 +15,13 @@ guid: 300c95158702c644082268742f71a333
 guid: 5b798b4d72802944aa10f186a8a45223
 >>>>>>> 5d8c3f875b599cd5952916cce86cf8e4b2ef5fd0
 >>>>>>> 0a39234466df86faff6ee68a9d352dd2459e49d1
+>>>>>>> a03ec272822f37f1a571073733abff343476cc23
 TextureImporter:
   internalIDToNameTable:
   - first:
       213: 5299955894530635755
     second: Kitchenwalltilemap_0
+>>>>>>> c2941630bcb65287fa10973cd27657f770869778
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -45,12 +54,20 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
+<<<<<<< HEAD
+    filterMode: 0
+=======
     filterMode: 1
+>>>>>>> c2941630bcb65287fa10973cd27657f770869778
     aniso: 1
     mipBias: 0
     wrapU: 1
     wrapV: 1
+<<<<<<< HEAD
+    wrapW: 0
+=======
     wrapW: 1
+>>>>>>> c2941630bcb65287fa10973cd27657f770869778
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
@@ -59,7 +76,11 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
+<<<<<<< HEAD
+  spritePixelsToUnits: 32
+=======
   spritePixelsToUnits: 100
+>>>>>>> c2941630bcb65287fa10973cd27657f770869778
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -74,16 +95,26 @@ TextureImporter:
   compressionQualitySet: 0
   textureFormatSet: 0
   ignorePngGamma: 0
+<<<<<<< HEAD
+  applyGammaDecoding: 1
+  swizzle: 50462976
+  cookieLightType: 2
+=======
   applyGammaDecoding: 0
   swizzle: 50462976
   cookieLightType: 0
+>>>>>>> c2941630bcb65287fa10973cd27657f770869778
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
+<<<<<<< HEAD
+    textureCompression: 0
+=======
     textureCompression: 1
+>>>>>>> c2941630bcb65287fa10973cd27657f770869778
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -96,7 +127,11 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
+<<<<<<< HEAD
+    textureCompression: 0
+=======
     textureCompression: 1
+>>>>>>> c2941630bcb65287fa10973cd27657f770869778
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -109,7 +144,11 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
+<<<<<<< HEAD
+    textureCompression: 0
+=======
     textureCompression: 1
+>>>>>>> c2941630bcb65287fa10973cd27657f770869778
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -122,7 +161,11 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
+<<<<<<< HEAD
+    textureCompression: 0
+=======
     textureCompression: 1
+>>>>>>> c2941630bcb65287fa10973cd27657f770869778
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -132,6 +175,9 @@ TextureImporter:
     forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
+<<<<<<< HEAD
+    sprites: []
+=======
     sprites:
     - serializedVersion: 2
       name: Kitchenwalltilemap_0
@@ -155,6 +201,7 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
+>>>>>>> c2941630bcb65287fa10973cd27657f770869778
     outline: []
     customData: 
     physicsShape: []
@@ -168,8 +215,12 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
+<<<<<<< HEAD
+    nameFileIdTable: {}
+=======
     nameFileIdTable:
       Kitchenwalltilemap_0: 5299955894530635755
+>>>>>>> c2941630bcb65287fa10973cd27657f770869778
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
