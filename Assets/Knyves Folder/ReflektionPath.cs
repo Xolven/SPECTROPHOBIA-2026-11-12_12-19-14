@@ -27,41 +27,14 @@ public class ReflektionPath : MonoBehaviour
     public float AlertSpeed;
     public float Intrest;
     private float interestTimer;
-    private BoxCollider2D coll;
+    private Collider2D coll;
     public float wait;
     public float _climbspeed;
 
-    [SerializeField] private ContactFilter2D contactFilter;
-    //Leon
-    private bool StairUp()
-    {
-        return Physics2D.BoxCast(coll.bounds.center, coll.bounds.size, 0f, Vector2.up, contactFilter, 0.1f)[0];
-    }
-    private bool StairDown()
-    {
-        return Physics2D.BoxCast(coll.bounds.center, coll.bounds.size, 0f, Vector2.down, contactFilter, 0.1f)[0];
-    }
-    private bool StairLeft()
-    {
-        return Physics2D.BoxCast(coll.bounds.center, coll.bounds.size, 0f, Vector2.left, contactFilter, 5f)[0];
-    }
-    private bool StairRight()
-    {
-        return Physics2D.BoxCast(coll.bounds.center, coll.bounds.size, 0f, Vector2.right, contactFilter, 5f)[0];
-    }
-    //new bools
-    private bool _Stairing = false;
-    private bool _groundcheck()
-    {
-        return Physics2D.BoxCast(coll.bounds.center, coll.bounds.size, 0f, Vector2.down, contactFilter, .1f)[0];
-    }
-    private bool _ceilingcheck()
-    {
-        return Physics2D.BoxCast(coll.bounds.center, coll.bounds.size, 0f, Vector2.up, contactFilter, 5f)[0];
-    }
-
     public IAstarAI AI;
     private Rigidbody2D Rb;
+
+    public Collider2D currentStairs;
 
     private void Wander()
     {
@@ -100,7 +73,7 @@ public class ReflektionPath : MonoBehaviour
     {
         AI = GetComponent<IAstarAI>();
         Rb = GetComponent<Rigidbody2D>();
-        coll = GetComponent<BoxCollider2D>();
+        coll = GetComponent<Collider2D>();
 
         player = GameObject.FindGameObjectWithTag("Player");
         
@@ -110,27 +83,6 @@ public class ReflektionPath : MonoBehaviour
     private void Start()
     {
         
-    }
-
-    //Leon enter
-    private void OnTriggerEnter2D(Collider2D collision)
-    {
-        if (collision.gameObject.layer == LayerMask.NameToLayer("Stairs"))
-        {
-            Debug.Log("goodplease");
-            _Stairing = true;
-        }
-    }
-
-    
-    //leave
-    private void OnTriggerExit2D(Collider2D collision)
-    {
-        if (collision.gameObject.layer == LayerMask.NameToLayer("Stairs"))
-        {
-            Debug.Log("aiagvuydsgbavdbvuysgdvujb");
-            _Stairing = false;
-        }
     }
 
     void Update()
@@ -173,23 +125,12 @@ public class ReflektionPath : MonoBehaviour
         {
             AI.destination = CurrentWanderPos.transform.position;
         }
-        //Leon stair fun
-        if (_Stairing == true && StairRight() && StairLeft())
+
+        if (currentStairs)
         {
-
-            if (StairRight() == true && StairLeft() == true)
-            {
-                StartCoroutine(_stairC());
-                Debug.Log("please let me go i want to see my family its been a year");
-            }
+            Rb.linearVelocityX = (Mathf.Sign(AI.destination.x - AI.position.x) * AI.maxSpeed) * 0.5f;
+            Rb.linearVelocityY = Mathf.Lerp(Rb.linearVelocityY, ((AI.destination.y > coll.bounds.min.y) ? AI.maxSpeed : -AI.maxSpeed) * 1.5f, Time.deltaTime * 5);
         }
-    }
-
-    private IEnumerator _stairC()
-    {
-        yield return new WaitForSeconds(wait);
-        WalkSpeed = 0f;
-        Rb.linearVelocityY = _climbspeed;
     }
 
     private bool ShouldTrackPlayer()
