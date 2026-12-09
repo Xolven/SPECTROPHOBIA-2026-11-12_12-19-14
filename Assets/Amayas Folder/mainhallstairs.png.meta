@@ -1,5 +1,12 @@
 fileFormatVersion: 2
 <<<<<<< HEAD
+<<<<<<< HEAD
+guid: d70d710b0a0794040a1b50be67ef38d8
+TextureImporter:
+  internalIDToNameTable: []
+=======
+guid: f5ae07e42619d2e4d918c0c1a5fd26f1
+=======
 guid: efa779c37e50b5246b1c3138710a020e
 =======
 <<<<<<< HEAD
@@ -8,6 +15,7 @@ guid: d5bf182b7eeb5614c922a1876908a939
 guid: b24c240e000fb564480eeb1a49c42df3
 >>>>>>> 5d8c3f875b599cd5952916cce86cf8e4b2ef5fd0
 >>>>>>> 0a39234466df86faff6ee68a9d352dd2459e49d1
+>>>>>>> a03ec272822f37f1a571073733abff343476cc23
 TextureImporter:
   internalIDToNameTable:
   - first:
@@ -16,6 +24,7 @@ TextureImporter:
   - first:
       213: 1834511005513952862
     second: mainhallstairs_1
+>>>>>>> c2941630bcb65287fa10973cd27657f770869778
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -48,12 +57,20 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
+<<<<<<< HEAD
+    filterMode: 0
+=======
     filterMode: 1
+>>>>>>> c2941630bcb65287fa10973cd27657f770869778
     aniso: 1
     mipBias: 0
     wrapU: 1
     wrapV: 1
+<<<<<<< HEAD
+    wrapW: 0
+=======
     wrapW: 1
+>>>>>>> c2941630bcb65287fa10973cd27657f770869778
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
@@ -62,7 +79,11 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
+<<<<<<< HEAD
+  spritePixelsToUnits: 32
+=======
   spritePixelsToUnits: 100
+>>>>>>> c2941630bcb65287fa10973cd27657f770869778
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -77,16 +98,26 @@ TextureImporter:
   compressionQualitySet: 0
   textureFormatSet: 0
   ignorePngGamma: 0
+<<<<<<< HEAD
+  applyGammaDecoding: 1
+  swizzle: 50462976
+  cookieLightType: 2
+=======
   applyGammaDecoding: 0
   swizzle: 50462976
   cookieLightType: 0
+>>>>>>> c2941630bcb65287fa10973cd27657f770869778
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
+<<<<<<< HEAD
+    textureCompression: 0
+=======
     textureCompression: 1
+>>>>>>> c2941630bcb65287fa10973cd27657f770869778
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -99,7 +130,11 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
+<<<<<<< HEAD
+    textureCompression: 0
+=======
     textureCompression: 1
+>>>>>>> c2941630bcb65287fa10973cd27657f770869778
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -112,7 +147,11 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
+<<<<<<< HEAD
+    textureCompression: 0
+=======
     textureCompression: 1
+>>>>>>> c2941630bcb65287fa10973cd27657f770869778
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -125,7 +164,11 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
+<<<<<<< HEAD
+    textureCompression: 0
+=======
     textureCompression: 1
+>>>>>>> c2941630bcb65287fa10973cd27657f770869778
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -135,6 +178,9 @@ TextureImporter:
     forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
+<<<<<<< HEAD
+    sprites: []
+=======
     sprites:
     - serializedVersion: 2
       name: mainhallstairs_0
@@ -180,6 +226,7 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
+>>>>>>> c2941630bcb65287fa10973cd27657f770869778
     outline: []
     customData: 
     physicsShape: []
@@ -193,9 +240,13 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
+<<<<<<< HEAD
+    nameFileIdTable: {}
+=======
     nameFileIdTable:
       mainhallstairs_0: 6960021631462768457
       mainhallstairs_1: 1834511005513952862
+>>>>>>> c2941630bcb65287fa10973cd27657f770869778
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
