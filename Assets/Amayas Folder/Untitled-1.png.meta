@@ -1,10 +1,21 @@
 fileFormatVersion: 2
 <<<<<<< HEAD
+<<<<<<< HEAD
 guid: 76ecd32c6c5ac7a49840d613981b8aa6
 TextureImporter:
   internalIDToNameTable: []
 =======
 guid: 38e5b5193b79f994b86b358c4f19c45b
+=======
+guid: 0cb1267303b8a71408d1facd54d254e7
+=======
+<<<<<<< HEAD
+guid: de7e011ac12d5ce48a55b40ead10d55d
+=======
+guid: 3f4ab9c1a6340af418edba823e0f4bdf
+>>>>>>> 5d8c3f875b599cd5952916cce86cf8e4b2ef5fd0
+>>>>>>> 0a39234466df86faff6ee68a9d352dd2459e49d1
+>>>>>>> a03ec272822f37f1a571073733abff343476cc23
 TextureImporter:
   internalIDToNameTable:
   - first:
