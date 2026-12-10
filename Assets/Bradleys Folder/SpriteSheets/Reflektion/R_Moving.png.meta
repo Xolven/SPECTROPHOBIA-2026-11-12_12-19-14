@@ -1,31 +1,31 @@
 fileFormatVersion: 2
-guid: 292114f7f73fc664f91cdcab05a4f29c
+guid: 9e2a8c57a6e4efd409b8e71fcaeaf12b
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -823204564296301637
-    second: Reflektion_MoveCycle_0
+      213: -1284801120226552361
+    second: R_Moving_0
   - first:
-      213: -569553382266730924
-    second: Reflektion_MoveCycle_1
+      213: -3807808558193984601
+    second: R_Moving_1
   - first:
-      213: -8956836806970950704
-    second: Reflektion_MoveCycle_2
+      213: 4279079624782564263
+    second: R_Moving_2
   - first:
-      213: -6777155011253183181
-    second: Reflektion_MoveCycle_3
+      213: -5662226809843564614
+    second: R_Moving_3
   - first:
-      213: -3813029245574449906
-    second: Reflektion_MoveCycle_4
+      213: 2829252543516329540
+    second: R_Moving_4
   - first:
-      213: 6890484773356427275
-    second: Reflektion_MoveCycle_5
+      213: 2992496352112337827
+    second: R_Moving_5
   - first:
-      213: 1686168709488449482
-    second: Reflektion_MoveCycle_6
+      213: -1965943367948489053
+    second: R_Moving_6
   - first:
-      213: -3404769575370654397
-    second: Reflektion_MoveCycle_7
+      213: 4291612945604470768
+    second: R_Moving_7
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -58,7 +58,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 0
+    filterMode: 1
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -93,10 +93,10 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 1024
+    maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 0
+    textureCompression: 1
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -147,177 +147,177 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Reflektion_MoveCycle_0
+      name: R_Moving_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 35
-        height: 62
+        x: 6
+        y: 4
+        width: 30
+        height: 58
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: bb383af6fc36394f0800000000000000
-      internalID: -823204564296301637
+      spriteID: 7d55fd530387b2ee0800000000000000
+      internalID: -1284801120226552361
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Reflektion_MoveCycle_1
+      name: R_Moving_1
       rect:
         serializedVersion: 2
-        x: 35
-        y: 0
-        width: 35
-        height: 62
+        x: 39
+        y: 2
+        width: 31
+        height: 60
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 4568e59673a8818f0800000000000000
-      internalID: -569553382266730924
+      spriteID: 7abb72c7a42f72bc0800000000000000
+      internalID: -3807808558193984601
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Reflektion_MoveCycle_2
+      name: R_Moving_2
       rect:
         serializedVersion: 2
-        x: 70
-        y: 0
-        width: 35
-        height: 62
+        x: 73
+        y: 1
+        width: 31
+        height: 61
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 0db3a51216ce2b380800000000000000
-      internalID: -8956836806970950704
+      spriteID: 7abc6c84f38526b30800000000000000
+      internalID: 4279079624782564263
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Reflektion_MoveCycle_3
+      name: R_Moving_3
       rect:
         serializedVersion: 2
-        x: 105
+        x: 106
         y: 0
-        width: 35
+        width: 33
         height: 62
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 33dde769c65b2f1a0800000000000000
-      internalID: -6777155011253183181
+      spriteID: abfb49957babb61b0800000000000000
+      internalID: -5662226809843564614
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Reflektion_MoveCycle_4
+      name: R_Moving_4
       rect:
         serializedVersion: 2
-        x: 140
-        y: 0
-        width: 35
-        height: 62
+        x: 139
+        y: 2
+        width: 37
+        height: 60
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: e05fb5b7a16651bc0800000000000000
-      internalID: -3813029245574449906
+      spriteID: 4464924c236834720800000000000000
+      internalID: 2829252543516329540
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Reflektion_MoveCycle_5
+      name: R_Moving_5
       rect:
         serializedVersion: 2
-        x: 175
+        x: 176
         y: 0
-        width: 35
+        width: 33
         height: 62
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: b08d52ed46bef9f50800000000000000
-      internalID: 6890484773356427275
+      spriteID: 3a3ee4bc39b778920800000000000000
+      internalID: 2992496352112337827
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Reflektion_MoveCycle_6
+      name: R_Moving_6
       rect:
         serializedVersion: 2
-        x: 210
-        y: 0
-        width: 35
-        height: 62
+        x: 213
+        y: 1
+        width: 31
+        height: 61
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: ac71070f189766710800000000000000
-      internalID: 1686168709488449482
+      spriteID: 3ae25e04ce097b4e0800000000000000
+      internalID: -1965943367948489053
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Reflektion_MoveCycle_7
+      name: R_Moving_7
       rect:
         serializedVersion: 2
-        x: 245
-        y: 0
-        width: 35
-        height: 62
+        x: 249
+        y: 2
+        width: 31
+        height: 60
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 34d79f54c14dfb0d0800000000000000
-      internalID: -3404769575370654397
+      spriteID: 0f7e8307c3fde8b30800000000000000
+      internalID: 4291612945604470768
       vertices: []
       indices: 
       edges: []
@@ -326,7 +326,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 284d1346c0d57db4c8d6a68f393ad46e
+    spriteID: 
     internalID: 0
     vertices: []
     indices: 
@@ -334,18 +334,16 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries:
-      - key: SpriteEditor.SliceSettings
-        value: '{"sliceOnImport":false,"gridCellCount":{"x":8.0,"y":1.0},"gridSpriteSize":{"x":35.0,"y":62.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+      entries: []
     nameFileIdTable:
-      Reflektion_MoveCycle_0: -823204564296301637
-      Reflektion_MoveCycle_1: -569553382266730924
-      Reflektion_MoveCycle_2: -8956836806970950704
-      Reflektion_MoveCycle_3: -6777155011253183181
-      Reflektion_MoveCycle_4: -3813029245574449906
-      Reflektion_MoveCycle_5: 6890484773356427275
-      Reflektion_MoveCycle_6: 1686168709488449482
-      Reflektion_MoveCycle_7: -3404769575370654397
+      R_Moving_0: -1284801120226552361
+      R_Moving_1: -3807808558193984601
+      R_Moving_2: 4279079624782564263
+      R_Moving_3: -5662226809843564614
+      R_Moving_4: 2829252543516329540
+      R_Moving_5: 2992496352112337827
+      R_Moving_6: -1965943367948489053
+      R_Moving_7: 4291612945604470768
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

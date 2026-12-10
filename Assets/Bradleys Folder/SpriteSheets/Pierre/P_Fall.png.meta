@@ -1,25 +1,25 @@
 fileFormatVersion: 2
-guid: 74f5cfd8b86931b4eab38b6f48ea12d7
+guid: 98b888ff56177e54193cca2c70f5ee41
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -1193118917850865341
-    second: Player_Fall_0
+      213: 6410861139505478475
+    second: P_Fall_0
   - first:
-      213: 3231906144451490875
-    second: Player_Fall_1
+      213: 2133193090416786400
+    second: P_Fall_1
   - first:
-      213: -4894582833811548398
-    second: Player_Fall_2
+      213: 7407352786961274651
+    second: P_Fall_2
   - first:
-      213: -1973582045016827254
-    second: Player_Fall_3
+      213: -3057525679130751317
+    second: P_Fall_3
   - first:
-      213: -2215648299479125745
-    second: Player_Fall_4
+      213: -7465975082484314360
+    second: P_Fall_4
   - first:
-      213: -5006888766522083146
-    second: Player_Fall_5
+      213: 5633167339989048433
+    second: P_Fall_5
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -52,7 +52,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 0
+    filterMode: 1
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -90,7 +90,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 0
+    textureCompression: 1
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -141,89 +141,133 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Player_Fall_0
+      name: P_Fall_0
       rect:
         serializedVersion: 2
         x: 0
-        y: 0
-        width: 13
-        height: 25
+        y: 3
+        width: 14
+        height: 22
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 34163b66aa0317fe0800000000000000
-      internalID: -1193118917850865341
+      spriteID: b4b749c7d34f7f850800000000000000
+      internalID: 6410861139505478475
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Fall_1
+      name: P_Fall_1
       rect:
         serializedVersion: 2
-        x: 13
-        y: 0
-        width: 13
-        height: 25
+        x: 12
+        y: 2
+        width: 15
+        height: 23
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: b34fe67d3890adc20800000000000000
-      internalID: 3231906144451490875
+      spriteID: 0eb3c9740df9a9d10800000000000000
+      internalID: 2133193090416786400
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Fall_2
+      name: P_Fall_2
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 17
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1793d82d143cc660800000000000000
+      internalID: 7407352786961274651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: P_Fall_3
       rect:
         serializedVersion: 2
         x: 26
         y: 0
-        width: 13
-        height: 25
+        width: 14
+        height: 18
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 21710f268d2f21cb0800000000000000
-      internalID: -4894582833811548398
+      spriteID: baec6c3289c7195d0800000000000000
+      internalID: -3057525679130751317
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Fall_3
+      name: P_Fall_4
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 17
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80fca9a0837836890800000000000000
+      internalID: -7465975082484314360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: P_Fall_5
       rect:
         serializedVersion: 2
         x: 39
         y: 0
         width: 13
-        height: 25
+        height: 18
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: a8adea7269d6c94e0800000000000000
-      internalID: -1973582045016827254
+      spriteID: 17c116499d70d2e40800000000000000
+      internalID: 5633167339989048433
       vertices: []
       indices: 
       edges: []
@@ -232,7 +276,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: df5297e29cede3c489a50cca1008915e
+    spriteID: 
     internalID: 0
     vertices: []
     indices: 
@@ -240,14 +284,14 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries:
-      - key: SpriteEditor.SliceSettings
-        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":1.0},"gridSpriteSize":{"x":13.0,"y":25.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+      entries: []
     nameFileIdTable:
-      Player_Fall_0: -1193118917850865341
-      Player_Fall_1: 3231906144451490875
-      Player_Fall_2: -4894582833811548398
-      Player_Fall_3: -1973582045016827254
+      P_Fall_0: 6410861139505478475
+      P_Fall_1: 2133193090416786400
+      P_Fall_2: 7407352786961274651
+      P_Fall_3: -3057525679130751317
+      P_Fall_4: -7465975082484314360
+      P_Fall_5: 5633167339989048433
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
