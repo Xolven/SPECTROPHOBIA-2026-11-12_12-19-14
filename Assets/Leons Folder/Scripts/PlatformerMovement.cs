@@ -32,13 +32,11 @@ public class PlatformerMovement : MonoBehaviour
     [SerializeField] private int ShardCount;
     private bool Staired;
     private Vector2 Mover;
+    private float _StairJumpLimit = 0.5f;
 
     [SerializeField] private LayerMask jumpableGround;
     [SerializeField] private TrailRenderer trailrenderer;
     [SerializeField] private LayerMask WallLeft;
-    private bool NoJumping;
-    private bool _TestStair;
-    private bool _TestFloor;
     void Awake()
        
     {
@@ -110,16 +108,6 @@ public class PlatformerMovement : MonoBehaviour
             rb2d.gravityScale = 0f;
             Staired = true;
            rb2d.linearVelocityY = 0f;
-            NoJumping = true;
-            _TestStair = true;
-        }
-
-        if (collision.gameObject.layer == LayerMask.NameToLayer("Floor"))
-        {
-            Staired = true;
-            rb2d.gravityScale = 0f;
-            rb2d.linearVelocityY = 0f;
-            _TestFloor = true;
         }
 
             // Mirror collision
@@ -133,24 +121,12 @@ public class PlatformerMovement : MonoBehaviour
     {
         if (collision.gameObject.layer == LayerMask.NameToLayer("Stairs"))
         {
-            _TestStair = false;
-            NoJumping = false;
-            if (_TestFloor == true)
+
             {
                 Staired = false;
                 rb2d.gravityScale = 3;
-                rb2d.linearVelocityY = 0f;
             }
-        }
-        if (collision.gameObject.layer == LayerMask.NameToLayer("Floor"))
-        {
-            _TestFloor = false;
-            if (_TestStair == true)
-            {
-                Staired = false;
-                rb2d.gravityScale = 3;
-                rb2d.linearVelocityY = 0f;
-            }
+
         }
     }
     private void StairWalk()
@@ -169,12 +145,12 @@ public class PlatformerMovement : MonoBehaviour
     // Jump
     public void Jump(InputAction.CallbackContext ctx)
     {
-        if (ctx.performed == false || isDashing == true || NoJumping == true)
+        if (ctx.performed == false || isDashing == true)
             return;
 
-        if (IsGrounded() || (Staired == true && NoJumping == false ))
+        if (IsGrounded() || (Staired == true))
         {
-            Jump();
+            StartCoroutine(Jump());
         }
         // double jump
         else if (JumpS == true && ShardCount >= 2 && LeftCling() == false && RightCling() == false)
@@ -188,15 +164,27 @@ public class PlatformerMovement : MonoBehaviour
         }
     }
     //Jump
-    private void Jump()
+    private IEnumerator Jump()
     {
         if (ShardCount < 1)
         {
             rb2d.linearVelocityY = jumpHeight;
+            yield return new WaitForSeconds(0.25f);
+            Debug.Log("Waited");
+            if (Staired == true)
+            {
+                rb2d.linearVelocityY = 0f;
+            }
         }
         else
         {
             rb2d.linearVelocityY = jumpHeight * 2;
+            yield return new WaitForSeconds(0.25f);
+            Debug.Log("Waited");
+            if (Staired == true)
+            {
+                rb2d.linearVelocityY = 0f;
+            }
         }
     }
     // Double Jump
@@ -254,7 +242,7 @@ public class PlatformerMovement : MonoBehaviour
 
     public void Dasher(InputAction.CallbackContext ctx)
     {
-        if (canDash == true && (ShardCount >= 3) && Staired == false && NoJumping == false)
+        if (canDash == true && (ShardCount >= 3) && Staired == false)
         {
             StartCoroutine(Dash());
         }
