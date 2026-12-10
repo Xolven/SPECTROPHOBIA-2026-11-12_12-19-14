@@ -1,19 +1,19 @@
 fileFormatVersion: 2
-guid: ac12db638dcb7484b8674315774424c6
+guid: 7d04196f23e8db34c917e296cdc34a9a
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 4362596593370561295
-    second: Player_Dash_0
+      213: -3777086533168115981
+    second: Dash_SFX_0
   - first:
-      213: -7013346302494649841
-    second: Player_Dash_1
+      213: 8827642938577171520
+    second: Dash_SFX_1
   - first:
-      213: 3730361889779731226
-    second: Player_Dash_2
+      213: 8755509232717285710
+    second: Dash_SFX_2
   - first:
-      213: 6818786511131252245
-    second: Player_Dash_3
+      213: -7325705677681139970
+    second: Dash_SFX_3
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -46,7 +46,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 0
+    filterMode: 1
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -84,7 +84,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 0
+    textureCompression: 1
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -135,73 +135,73 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Player_Dash_0
+      name: Dash_SFX_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 15
+        width: 18
         height: 25
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: f0b7e26dc7e0b8c30800000000000000
-      internalID: 4362596593370561295
+      spriteID: 3fe4a985fc7159bc0800000000000000
+      internalID: -3777086533168115981
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Dash_1
+      name: Dash_SFX_1
       rect:
         serializedVersion: 2
         x: 15
         y: 0
-        width: 15
+        width: 18
         height: 25
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: f02d10932b69bae90800000000000000
-      internalID: -7013346302494649841
+      spriteID: 044b0e55b76128a70800000000000000
+      internalID: 8827642938577171520
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Dash_2
+      name: Dash_SFX_2
       rect:
         serializedVersion: 2
         x: 30
         y: 0
-        width: 15
+        width: 18
         height: 25
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: a1bc9fbdf58e4c330800000000000000
-      internalID: 3730361889779731226
+      spriteID: e4944cb2241d18970800000000000000
+      internalID: 8755509232717285710
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Dash_3
+      name: Dash_SFX_3
       rect:
         serializedVersion: 2
         x: 45
@@ -209,15 +209,15 @@ TextureImporter:
         width: 15
         height: 25
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 5161433543231ae50800000000000000
-      internalID: 6818786511131252245
+      spriteID: efed0c8df7dd55a90800000000000000
+      internalID: -7325705677681139970
       vertices: []
       indices: 
       edges: []
@@ -226,7 +226,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 3cb886a8ec97f6743adfd1c8a5194eef
+    spriteID: 
     internalID: 0
     vertices: []
     indices: 
@@ -234,14 +234,12 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries:
-      - key: SpriteEditor.SliceSettings
-        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":1.0},"gridSpriteSize":{"x":15.0,"y":25.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+      entries: []
     nameFileIdTable:
-      Player_Dash_0: 4362596593370561295
-      Player_Dash_1: -7013346302494649841
-      Player_Dash_2: 3730361889779731226
-      Player_Dash_3: 6818786511131252245
+      Dash_SFX_0: -3777086533168115981
+      Dash_SFX_1: 8827642938577171520
+      Dash_SFX_2: 8755509232717285710
+      Dash_SFX_3: -7325705677681139970
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

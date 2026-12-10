@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 657fd16221ea4824d9213d301e39db7d
+guid: e644947ccf810e740b8f91278411bfbb
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 3959333157406674019
-    second: Mirrorlings_SpriteSheet_0
+      213: -6593402253539894649
+    second: M_Wiggle_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -37,7 +37,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 0
+    filterMode: 1
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -75,7 +75,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 0
+    textureCompression: 1
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -126,45 +126,23 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Mirrorlings_SpriteSheet_0
+      name: M_Wiggle_0
       rect:
         serializedVersion: 2
         x: 0
-        y: 7
+        y: 0
         width: 25
-        height: 7
+        height: 14
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 36c86aa778062f630800000000000000
-      internalID: 3959333157406674019
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Mirrorlings_SpriteSheet_1
-      rect:
-        serializedVersion: 2
-        x: 0
-        y: 0
-        width: 25
-        height: 7
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: bb3a53e4d2d278b4d9d664f3655fe4c4
-      internalID: -992448227
+      spriteID: 78a9e7075978f74a0800000000000000
+      internalID: -6593402253539894649
       vertices: []
       indices: 
       edges: []
@@ -173,7 +151,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: ea290beced316e64fa709eed7e558808
+    spriteID: 
     internalID: 0
     vertices: []
     indices: 
@@ -181,12 +159,9 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries:
-      - key: SpriteEditor.SliceSettings
-        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":2.0},"gridSpriteSize":{"x":25.0,"y":7.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+      entries: []
     nameFileIdTable:
-      Mirrorlings_SpriteSheet_0: 3959333157406674019
-      Mirrorlings_SpriteSheet_1: -992448227
+      M_Wiggle_0: -6593402253539894649
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
