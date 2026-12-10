@@ -1,5 +1,6 @@
 using System;
 using System.Collections;
+using System.Runtime.CompilerServices;
 using Unity.Cinemachine;
 using Unity.Mathematics;
 using Unity.VisualScripting;
@@ -32,11 +33,15 @@ public class PlatformerMovement : MonoBehaviour
     [SerializeField] private int ShardCount;
     private bool Staired;
     private Vector2 Mover;
-    private float _StairJumpLimit = 0.5f;
+    [SerializeField] private float _Shardwalk;
+    [SerializeField] private float _ShardboostPower;
+    [SerializeField] private float _ShardboostLength;
+
 
     [SerializeField] private LayerMask jumpableGround;
     [SerializeField] private TrailRenderer trailrenderer;
     [SerializeField] private LayerMask WallLeft;
+    private bool _Sharboosted;
     void Awake()
        
     {
@@ -92,12 +97,19 @@ public class PlatformerMovement : MonoBehaviour
     {
         if (ShardCount <= 0)
         {
-            _Movement = Mover.x * movespeed / 3;
+            _Movement = Mover.x * movespeed;
 
         }
         else if (ShardCount >= 1)
         {
-            _Movement = Mover.x * movespeed;
+            if (_Sharboosted == true)
+            {
+            _Movement = Mover.x * _Shardwalk * _ShardboostPower;
+            }
+            else
+            {
+                _Movement = Mover.x * _Shardwalk;
+            }
         }
     }
     //stair walk
@@ -114,7 +126,15 @@ public class PlatformerMovement : MonoBehaviour
             if (collision.gameObject.layer == LayerMask.NameToLayer("Mirror"))
         {
             ShardCount++;
+            StartCoroutine(ShardBoostTimer());
         }
+    }
+    // shard boost timer
+    private IEnumerator ShardBoostTimer()
+    {
+        _Sharboosted = true;
+        yield return new WaitForSeconds(_ShardboostLength);
+        _Sharboosted = false;
     }
     // back to stairs
     private void OnTriggerExit2D(Collider2D collision)
