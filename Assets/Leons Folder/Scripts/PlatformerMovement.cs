@@ -75,7 +75,8 @@ public class PlatformerMovement : MonoBehaviour
     public void Move(InputAction.CallbackContext ctx)
     {
         Mover = ctx.ReadValue<Vector2>();
-        soundscreeept.Instance.pwalk();
+        
+        soundscreeept.Instance?.pwalk();
         if (Staired == false)
         {
             NormalWalk();

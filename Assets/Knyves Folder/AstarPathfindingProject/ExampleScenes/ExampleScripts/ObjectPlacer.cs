@@ -19,13 +19,7 @@ namespace Pathfinding.Examples {
 
 		/// <summary>Update is called once per frame</summary>
 		void Update () {
-			if (Input.GetKeyDown("p")) {
-				PlaceObject();
-			}
-
-			if (Input.GetKeyDown("r")) {
-				StartCoroutine(RemoveObject());
-			}
+			
 		}
 
 		public void PlaceObject () {
