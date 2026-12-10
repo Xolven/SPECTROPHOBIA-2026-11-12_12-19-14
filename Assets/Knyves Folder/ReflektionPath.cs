@@ -99,12 +99,12 @@ public class ReflektionPath : MonoBehaviour
         else if (currentState == State.Chase)
         {
             Chase();
-            Maxdistance = 20;
+            Maxdistance = 18;
         }
         else if (currentState == State.Alerted)
         {
             Alerted();
-            Maxdistance = 15;
+            Maxdistance = 12;
         }
 
 
