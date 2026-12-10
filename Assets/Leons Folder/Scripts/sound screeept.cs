@@ -8,6 +8,8 @@ public class soundscreeept : MonoBehaviour
 
     [SerializeField] private AudioSource audiom;
 
+    [SerializeField] private AudioClip shard_pickup;
+
     public static soundscreeept Instance;
 
     private void Awake()
@@ -36,4 +38,10 @@ public class soundscreeept : MonoBehaviour
     {
         audiom.PlayOneShot(walk);
     }
+
+    public void pcol()
+    {
+        audiom.PlayOneShot(shard_pickup);
+    }
+
 }
