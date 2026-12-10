@@ -9,6 +9,9 @@ public class Shards : MonoBehaviour
         if (collision.gameObject.layer == LayerMask.NameToLayer("Player"))
         {
             selfdestrucion();
+
+            soundscreeept.Instance.pcol();
+
         }
     }
     private void selfdestrucion()

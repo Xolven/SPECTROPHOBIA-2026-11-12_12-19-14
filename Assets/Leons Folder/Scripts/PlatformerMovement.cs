@@ -1,5 +1,6 @@
 using System;
 using System.Collections;
+using System.Runtime.CompilerServices;
 using Unity.Cinemachine;
 using Unity.Mathematics;
 using Unity.VisualScripting;
@@ -32,10 +33,15 @@ public class PlatformerMovement : MonoBehaviour
     [SerializeField] private int ShardCount;
     private bool Staired;
     private Vector2 Mover;
+    [SerializeField] private float _Shardwalk;
+    [SerializeField] private float _ShardboostPower;
+    [SerializeField] private float _ShardboostLength;
+
 
     [SerializeField] private LayerMask jumpableGround;
     [SerializeField] private TrailRenderer trailrenderer;
     [SerializeField] private LayerMask WallLeft;
+    private bool _Sharboosted;
     void Awake()
        
     {
@@ -91,12 +97,19 @@ public class PlatformerMovement : MonoBehaviour
     {
         if (ShardCount <= 0)
         {
-            _Movement = Mover.x * movespeed / 3;
+            _Movement = Mover.x * movespeed;
 
         }
         else if (ShardCount >= 1)
         {
-            _Movement = Mover.x * movespeed;
+            if (_Sharboosted == true)
+            {
+            _Movement = Mover.x * _Shardwalk * _ShardboostPower;
+            }
+            else
+            {
+                _Movement = Mover.x * _Shardwalk;
+            }
         }
     }
     //stair walk
@@ -108,25 +121,33 @@ public class PlatformerMovement : MonoBehaviour
             Staired = true;
            rb2d.linearVelocityY = 0f;
         }
-        // Mirror collision
-        if (collision.gameObject.layer == LayerMask.NameToLayer("Mirror"))
+
+            // Mirror collision
+            if (collision.gameObject.layer == LayerMask.NameToLayer("Mirror"))
         {
             ShardCount++;
+            StartCoroutine(ShardBoostTimer());
         }
+    }
+    // shard boost timer
+    private IEnumerator ShardBoostTimer()
+    {
+        _Sharboosted = true;
+        yield return new WaitForSeconds(_ShardboostLength);
+        _Sharboosted = false;
     }
     // back to stairs
     private void OnTriggerExit2D(Collider2D collision)
     {
         if (collision.gameObject.layer == LayerMask.NameToLayer("Stairs"))
         {
-            Staired = false;
-            rb2d.gravityScale = 3;
-            rb2d.linearVelocityY = 0f;
+
+            {
+                Staired = false;
+                rb2d.gravityScale = 3;
+            }
+
         }
-    }
-    private void OnTriggerStay2D(Collider2D collision)
-    {
-        
     }
     private void StairWalk()
     {
@@ -144,12 +165,12 @@ public class PlatformerMovement : MonoBehaviour
     // Jump
     public void Jump(InputAction.CallbackContext ctx)
     {
-        if (ctx.performed == false || isDashing == true || Staired == true)
+        if (ctx.performed == false || isDashing == true)
             return;
 
-        if (IsGrounded())
+        if (IsGrounded() || (Staired == true))
         {
-            Jump();
+            StartCoroutine(Jump());
         }
         // double jump
         else if (JumpS == true && ShardCount >= 2 && LeftCling() == false && RightCling() == false)
@@ -163,15 +184,27 @@ public class PlatformerMovement : MonoBehaviour
         }
     }
     //Jump
-    private void Jump()
+    private IEnumerator Jump()
     {
         if (ShardCount < 1)
         {
             rb2d.linearVelocityY = jumpHeight;
+            yield return new WaitForSeconds(0.25f);
+            Debug.Log("Waited");
+            if (Staired == true)
+            {
+                rb2d.linearVelocityY = 0f;
+            }
         }
         else
         {
             rb2d.linearVelocityY = jumpHeight * 2;
+            yield return new WaitForSeconds(0.25f);
+            Debug.Log("Waited");
+            if (Staired == true)
+            {
+                rb2d.linearVelocityY = 0f;
+            }
         }
     }
     // Double Jump
@@ -229,7 +262,7 @@ public class PlatformerMovement : MonoBehaviour
 
     public void Dasher(InputAction.CallbackContext ctx)
     {
-        if (canDash == true && (ShardCount >= 3))
+        if (canDash == true && (ShardCount >= 3) && Staired == false)
         {
             StartCoroutine(Dash());
         }

@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: deacaae4f8d5ea2468694070fbf85f4d
+guid: d10596f11648c7641afc09bcec018100
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 8700352053956647637
-    second: Player_WallJump_0
+      213: 1107389251255476384
+    second: P_WallJump_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -37,7 +37,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 0
+    filterMode: 1
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -75,7 +75,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 0
+    textureCompression: 1
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -126,7 +126,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Player_WallJump_0
+      name: P_WallJump_0
       rect:
         serializedVersion: 2
         x: 0
@@ -141,8 +141,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 5da1decb81cddb870800000000000000
-      internalID: 8700352053956647637
+      spriteID: 0a02b2528ac3e5f00800000000000000
+      internalID: 1107389251255476384
       vertices: []
       indices: 
       edges: []
@@ -161,7 +161,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Player_WallJump_0: 8700352053956647637
+      P_WallJump_0: 1107389251255476384
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

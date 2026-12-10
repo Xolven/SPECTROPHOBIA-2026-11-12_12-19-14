@@ -1,28 +1,28 @@
 fileFormatVersion: 2
-guid: 50889c78a2a07714593510e1ac681d40
+guid: b3ea34bb5615dc04c8a33a669d72c5d8
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 5031522962585064422
-    second: Reflektion_Grab_0
+      213: 339239319787587392
+    second: R_KillPlayer_0
   - first:
-      213: 4222620270093604226
-    second: Reflektion_Grab_1
+      213: -312234115948326261
+    second: R_KillPlayer_1
   - first:
-      213: 8224846898966019815
-    second: Reflektion_Grab_2
+      213: 7803994918633464668
+    second: R_KillPlayer_2
   - first:
-      213: -914142041121138318
-    second: Reflektion_Grab_3
+      213: 6314111382818609639
+    second: R_KillPlayer_3
   - first:
-      213: -338586132310651293
-    second: Reflektion_Grab_4
+      213: 485579923642848144
+    second: R_KillPlayer_4
   - first:
-      213: -8518102017619836817
-    second: Reflektion_Grab_5
+      213: -4665713638028807376
+    second: R_KillPlayer_5
   - first:
-      213: -203592282973969590
-    second: Reflektion_Grab_6
+      213: -2705174293957775817
+    second: R_KillPlayer_6
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -55,7 +55,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 0
+    filterMode: 1
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -93,7 +93,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 0
+    textureCompression: 1
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -149,18 +149,18 @@ TextureImporter:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 29
-        height: 65
+        width: 26
+        height: 60
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 771bc8e567c7b75489d6af536fb99bdc
-      internalID: -660201285
+      spriteID: 047c8cd2d5835b400800000000000000
+      internalID: 339239319787587392
       vertices: []
       indices: 
       edges: []
@@ -169,20 +169,20 @@ TextureImporter:
       name: R_KillPlayer_1
       rect:
         serializedVersion: 2
-        x: 29
+        x: 31
         y: 0
-        width: 29
-        height: 65
+        width: 28
+        height: 60
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: c784692ce0e085c4e8a5e01e7dfd0ae7
-      internalID: -215326445
+      spriteID: b825420d9b8baabf0800000000000000
+      internalID: -312234115948326261
       vertices: []
       indices: 
       edges: []
@@ -191,20 +191,20 @@ TextureImporter:
       name: R_KillPlayer_2
       rect:
         serializedVersion: 2
-        x: 58
+        x: 57
         y: 0
-        width: 29
-        height: 65
+        width: 31
+        height: 61
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: bbc943f1d2121f843a0c5e2d5e610d5c
-      internalID: -1798124528
+      spriteID: c53e91af70c5d4c60800000000000000
+      internalID: 7803994918633464668
       vertices: []
       indices: 
       edges: []
@@ -213,20 +213,20 @@ TextureImporter:
       name: R_KillPlayer_3
       rect:
         serializedVersion: 2
-        x: 87
+        x: 86
         y: 0
-        width: 29
-        height: 65
+        width: 31
+        height: 61
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 2a8e9356fa5c1a545abb0afb55acac62
-      internalID: -100563087
+      spriteID: 7e9572d59da30a750800000000000000
+      internalID: 6314111382818609639
       vertices: []
       indices: 
       edges: []
@@ -235,20 +235,20 @@ TextureImporter:
       name: R_KillPlayer_4
       rect:
         serializedVersion: 2
-        x: 116
+        x: 117
         y: 0
-        width: 29
-        height: 65
+        width: 25
+        height: 36
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: c12f86b101460754a931002742e72cc1
-      internalID: 1432322042
+      spriteID: 0931bca2e502db600800000000000000
+      internalID: 485579923642848144
       vertices: []
       indices: 
       edges: []
@@ -257,20 +257,20 @@ TextureImporter:
       name: R_KillPlayer_5
       rect:
         serializedVersion: 2
-        x: 145
+        x: 144
         y: 0
-        width: 29
-        height: 65
+        width: 26
+        height: 55
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 4d961430d351e874b806467ee0b24d17
-      internalID: -1967184680
+      spriteID: 033f89d8a2e004fb0800000000000000
+      internalID: -4665713638028807376
       vertices: []
       indices: 
       edges: []
@@ -281,18 +281,18 @@ TextureImporter:
         serializedVersion: 2
         x: 174
         y: 0
-        width: 29
-        height: 65
+        width: 24
+        height: 61
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: a2ae6b7d3cd38bd4d9eef4cb9fdf7c28
-      internalID: 2109584457
+      spriteID: 73ee021ff4a457ad0800000000000000
+      internalID: -2705174293957775817
       vertices: []
       indices: 
       edges: []
@@ -301,7 +301,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: da62e2a180823dd4580c152bb5b796ff
+    spriteID: 
     internalID: 0
     vertices: []
     indices: 
@@ -309,17 +309,15 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries:
-      - key: SpriteEditor.SliceSettings
-        value: '{"sliceOnImport":false,"gridCellCount":{"x":7.0,"y":1.0},"gridSpriteSize":{"x":29.0,"y":65.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+      entries: []
     nameFileIdTable:
-      R_KillPlayer_0: -660201285
-      R_KillPlayer_1: -215326445
-      R_KillPlayer_2: -1798124528
-      R_KillPlayer_3: -100563087
-      R_KillPlayer_4: 1432322042
-      R_KillPlayer_5: -1967184680
-      R_KillPlayer_6: 2109584457
+      R_KillPlayer_0: 339239319787587392
+      R_KillPlayer_1: -312234115948326261
+      R_KillPlayer_2: 7803994918633464668
+      R_KillPlayer_3: 6314111382818609639
+      R_KillPlayer_4: 485579923642848144
+      R_KillPlayer_5: -4665713638028807376
+      R_KillPlayer_6: -2705174293957775817
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
