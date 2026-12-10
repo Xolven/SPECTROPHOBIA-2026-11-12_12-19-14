@@ -75,9 +75,12 @@ public class PlatformerMovement : MonoBehaviour
     public void Move(InputAction.CallbackContext ctx)
     {
         Mover = ctx.ReadValue<Vector2>();
+        
+        soundscreeept.Instance?.pwalk();
         if (Staired == false)
         {
             NormalWalk();
+ 
         }
         else
         {
@@ -92,7 +95,12 @@ public class PlatformerMovement : MonoBehaviour
         {
             direction = 1;
         }
+            if (ctx.canceled)
+            {
+            // write cancell audio here probably
+        }
     }
+    // not walking anymore
     private void NormalWalk()
     {
         if (ShardCount <= 0)
