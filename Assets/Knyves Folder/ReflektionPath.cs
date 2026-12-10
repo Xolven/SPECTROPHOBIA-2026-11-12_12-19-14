@@ -35,6 +35,7 @@ public class ReflektionPath : MonoBehaviour
     private Rigidbody2D Rb;
 
     public Collider2D currentStairs;
+    [SerializeField] private LayerMask _PlayerKiller;
 
     private void Wander()
     {
@@ -48,7 +49,27 @@ public class ReflektionPath : MonoBehaviour
 
         AI.maxSpeed = WalkSpeed;
     }
+    // lose the game
+    private bool PlayerTouchableDown()
 
+    {
+        return Physics2D.BoxCast(coll.bounds.center, coll.bounds.size, 0f, Vector2.down, .1f, _PlayerKiller);
+    }
+    private bool PlayerTouchableRight()
+
+    {
+        return Physics2D.BoxCast(coll.bounds.center, coll.bounds.size, 0f, Vector2.right, .1f, _PlayerKiller);
+    }
+    private bool PlayerTouchableLeft()
+
+    {
+        return Physics2D.BoxCast(coll.bounds.center, coll.bounds.size, 0f, Vector2.left, .1f, _PlayerKiller);
+    }
+    private bool PlayerTouchableUp()
+
+    {
+        return Physics2D.BoxCast(coll.bounds.center, coll.bounds.size, 0f, Vector2.up, .1f, _PlayerKiller);
+    }
     private void Chase()
     {
         AI.maxSpeed = RunSpeed;
@@ -88,7 +109,12 @@ public class ReflektionPath : MonoBehaviour
     void Update()
     {
         currentState = GetState();
-
+        // lose the game pt 2
+        if (PlayerTouchableDown() || PlayerTouchableLeft() || PlayerTouchableRight() || PlayerTouchableUp())
+        {
+            // Now call the lose game scene
+            Debug.Log("Lost the game");
+        }
 
        
         if (currentState == State.Wander)
