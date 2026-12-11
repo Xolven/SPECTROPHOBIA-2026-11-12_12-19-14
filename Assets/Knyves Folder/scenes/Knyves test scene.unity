@@ -3699,12 +3699,28 @@ PrefabInstance:
       value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 7138058128220784276, guid: 88df71601a8189b49ae1a98520aac3f6, type: 3}
+      propertyPath: dashingTime
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7138058128220784276, guid: 88df71601a8189b49ae1a98520aac3f6, type: 3}
+      propertyPath: dashingPower
+      value: 16.15
+      objectReference: {fileID: 0}
+    - target: {fileID: 7138058128220784276, guid: 88df71601a8189b49ae1a98520aac3f6, type: 3}
       propertyPath: _ShardboostPower
       value: 2.11
       objectReference: {fileID: 0}
     - target: {fileID: 7138058128220784276, guid: 88df71601a8189b49ae1a98520aac3f6, type: 3}
+      propertyPath: _StairWalkShards
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 7138058128220784276, guid: 88df71601a8189b49ae1a98520aac3f6, type: 3}
       propertyPath: _ShardboostLength
       value: 1.49
+      objectReference: {fileID: 0}
+    - target: {fileID: 7138058128220784276, guid: 88df71601a8189b49ae1a98520aac3f6, type: 3}
+      propertyPath: _StairWalkNoshards
+      value: 5
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
