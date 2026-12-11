@@ -12,6 +12,8 @@ public class soundscreeept : MonoBehaviour
 
     public static soundscreeept Instance;
 
+
+
     private void Awake()
     {
         if (Instance == null)

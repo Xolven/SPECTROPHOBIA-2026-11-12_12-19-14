@@ -5,6 +5,7 @@ using Unity.Cinemachine;
 using Unity.Mathematics;
 using Unity.VisualScripting;
 using UnityEngine;
+using UnityEngine.Analytics;
 using UnityEngine.InputSystem;
 
 [RequireComponent(typeof(Rigidbody2D))]
@@ -13,13 +14,24 @@ using UnityEngine.InputSystem;
 public class PlatformerMovement : MonoBehaviour
 {
     private bool JumpS;
+    [Header("Walking Variables")]
     [SerializeField] private float movespeed = 5f;
+    [SerializeField] private float _Shardwalk;
+    [SerializeField] private float _ShardboostPower;
+    [SerializeField] private float _ShardboostLength;
+    [SerializeField] private float _StairWalkNoshards;
+    [SerializeField] private float _StairWalkShards;
+    [Header("Jumping Variables")]
     [SerializeField] private float jumpHeight;
+    [SerializeField] private float WallJumpSpeed;
+    [SerializeField] private float WallJumpTime;
+    [SerializeField] private float JumpSHeight;
     private Rigidbody2D rb2d;
     private float _Movement;
     private BoxCollider2D coll;
     private bool canDash = true;
     private bool isDashing;
+    [Header("Dashing Variables")]
     [SerializeField] private float dashingPower;
     [SerializeField] private float dashingTime;
     [SerializeField] private float dashingCooldown;
@@ -27,15 +39,10 @@ public class PlatformerMovement : MonoBehaviour
     private bool WallReadyLeft;
     private bool WallReadyRight;
     private bool WallJumping;
-    [SerializeField] private float WallJumpSpeed;
-    [SerializeField] private float WallJumpTime;
-    [SerializeField] private float JumpSHeight;
+    [Header ("Testing Varaible, keep 0 for final game")]
     [SerializeField] private int ShardCount;
     private bool Staired;
     private Vector2 Mover;
-    [SerializeField] private float _Shardwalk;
-    [SerializeField] private float _ShardboostPower;
-    [SerializeField] private float _ShardboostLength;
 
 
     [SerializeField] private LayerMask jumpableGround;
@@ -98,9 +105,9 @@ public class PlatformerMovement : MonoBehaviour
             if (ctx.canceled)
             {
             // write cancell audio here probably
+
         }
     }
-    // not walking anymore
     private void NormalWalk()
     {
         if (ShardCount <= 0)
@@ -157,24 +164,28 @@ public class PlatformerMovement : MonoBehaviour
 
         }
     }
+    // on stairs moving
     private void StairWalk()
     {
       if (ShardCount <= 0)
         {
-            rb2d.linearVelocity = Mover * movespeed;
-            _Movement = Mover.x * movespeed / 3;
+            rb2d.linearVelocity = Mover * _StairWalkNoshards;
+            _Movement = Mover.x * movespeed;
         }
         else if (ShardCount >= 1)
         {
-            rb2d.linearVelocity = Mover * movespeed;
+            rb2d.linearVelocity = Mover * _StairWalkShards;
             _Movement = Mover.x * movespeed;
         }
     }
     // Jump
     public void Jump(InputAction.CallbackContext ctx)
     {
+        
         if (ctx.performed == false || isDashing == true)
             return;
+        
+        soundscreeept.Instance?.pjump();
 
         if (IsGrounded() || (Staired == true))
         {
