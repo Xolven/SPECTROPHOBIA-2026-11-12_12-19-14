@@ -1,0 +1,1469 @@
+fileFormatVersion: 2
+guid: f9e578399fd8caa43b80cc59882e8615
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6695773222876843917
+    second: amayastuff_0
+  - first:
+      213: -6368544234080294970
+    second: amayastuff_1
+  - first:
+      213: -1275567285810924266
+    second: amayastuff_2
+  - first:
+      213: -5073896793525273116
+    second: amayastuff_3
+  - first:
+      213: -2341863056964316274
+    second: amayastuff_4
+  - first:
+      213: -7122213422560049345
+    second: amayastuff_5
+  - first:
+      213: 8627972508202361530
+    second: amayastuff_6
+  - first:
+      213: -9087907837153396612
+    second: amayastuff_7
+  - first:
+      213: -8187687377984170319
+    second: amayastuff_8
+  - first:
+      213: 7593651541375889598
+    second: amayastuff_9
+  - first:
+      213: 6364902741429506393
+    second: amayastuff_10
+  - first:
+      213: 1930393965319158099
+    second: amayastuff_11
+  - first:
+      213: -7236498549502184120
+    second: amayastuff_12
+  - first:
+      213: 3080922898416427685
+    second: amayastuff_13
+  - first:
+      213: -298346207407861434
+    second: amayastuff_14
+  - first:
+      213: 3013813185528009100
+    second: amayastuff_15
+  - first:
+      213: 7875312649047496472
+    second: amayastuff_16
+  - first:
+      213: 1044693051711743260
+    second: amayastuff_17
+  - first:
+      213: -5494296832740732121
+    second: amayastuff_18
+  - first:
+      213: 1859392015516177944
+    second: amayastuff_19
+  - first:
+      213: -2172551015694888625
+    second: amayastuff_20
+  - first:
+      213: -895315000070089206
+    second: amayastuff_21
+  - first:
+      213: 7667979198367123064
+    second: amayastuff_22
+  - first:
+      213: -5343064210539266141
+    second: amayastuff_23
+  - first:
+      213: 1787581463681233044
+    second: amayastuff_24
+  - first:
+      213: -748870712573494185
+    second: amayastuff_25
+  - first:
+      213: 5462206372385798879
+    second: amayastuff_26
+  - first:
+      213: 4320314172048769517
+    second: amayastuff_27
+  - first:
+      213: -8371441444274018789
+    second: amayastuff_28
+  - first:
+      213: -1065924742566870314
+    second: amayastuff_29
+  - first:
+      213: 5247239869663655821
+    second: amayastuff_30
+  - first:
+      213: 8166109958943057
+    second: amayastuff_31
+  - first:
+      213: -8220768907265169457
+    second: amayastuff_32
+  - first:
+      213: 7268221228298232329
+    second: amayastuff_33
+  - first:
+      213: -6617686501934987888
+    second: amayastuff_34
+  - first:
+      213: 7055167901537633087
+    second: amayastuff_35
+  - first:
+      213: 5349450123820421372
+    second: amayastuff_36
+  - first:
+      213: 8042587143845749196
+    second: amayastuff_37
+  - first:
+      213: -5488936919444166604
+    second: amayastuff_38
+  - first:
+      213: 4636511401946945662
+    second: amayastuff_39
+  - first:
+      213: 368537398944124227
+    second: amayastuff_40
+  - first:
+      213: 6545595850246318623
+    second: amayastuff_41
+  - first:
+      213: 7422941686746562807
+    second: amayastuff_42
+  - first:
+      213: -85194965135122825
+    second: amayastuff_43
+  - first:
+      213: 8315026554586870220
+    second: amayastuff_44
+  - first:
+      213: 9049974283483279620
+    second: amayastuff_45
+  - first:
+      213: 230811258259186808
+    second: amayastuff_46
+  - first:
+      213: -5172731035119668290
+    second: amayastuff_47
+  - first:
+      213: 8841471419490096872
+    second: amayastuff_48
+  - first:
+      213: 1108729636701609500
+    second: amayastuff_49
+  - first:
+      213: -8878122880179000861
+    second: amayastuff_50
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: amayastuff_0
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 625
+        width: 96
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3707ad1cab5d313a0800000000000000
+      internalID: -6695773222876843917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: amayastuff_1
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 664
+        width: 235
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c72847d2c26e97a0800000000000000
+      internalID: -6368544234080294970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: amayastuff_2
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 421
+        width: 515
+        height: 291
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6157122df464c4ee0800000000000000
+      internalID: -1275567285810924266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: amayastuff_3
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 621
+        width: 66
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4edbeeabfb5e599b0800000000000000
+      internalID: -5073896793525273116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: amayastuff_4
+      rect:
+        serializedVersion: 2
+        x: 1286
+        y: 621
+        width: 81
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e83180915f7008fd0800000000000000
+      internalID: -2341863056964316274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: amayastuff_5
+      rect:
+        serializedVersion: 2
+        x: 1367
+        y: 617
+        width: 67
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f370ac590a0d82d90800000000000000
+      internalID: -7122213422560049345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: amayastuff_6
+      rect:
+        serializedVersion: 2
+        x: 1424
+        y: 621
+        width: 86
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab2ec338847bcb770800000000000000
+      internalID: 8627972508202361530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: amayastuff_7
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 568
+        width: 50
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c78bbfec8f341e180800000000000000
+      internalID: -9087907837153396612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: amayastuff_8
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 574
+        width: 44
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b6dd4fb5bd7f5e80800000000000000
+      internalID: -8187687377984170319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: amayastuff_9
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 594
+        width: 189
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb0becf08d1126960800000000000000
+      internalID: 7593651541375889598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: amayastuff_10
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 601
+        width: 41
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 951d0d4125da45850800000000000000
+      internalID: 6364902741429506393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: amayastuff_11
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 601
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 359f76375132aca10800000000000000
+      internalID: 1930393965319158099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: amayastuff_12
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 494
+        width: 143
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 845fa4be8eac29b90800000000000000
+      internalID: -7236498549502184120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: amayastuff_13
+      rect:
+        serializedVersion: 2
+        x: 1367
+        y: 508
+        width: 67
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a26a7c7d03a1ca20800000000000000
+      internalID: 3080922898416427685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: amayastuff_14
+      rect:
+        serializedVersion: 2
+        x: 1424
+        y: 512
+        width: 86
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6419e5f74bf0cdbf0800000000000000
+      internalID: -298346207407861434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: amayastuff_15
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 545
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8119c6df1733d920800000000000000
+      internalID: 3013813185528009100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: amayastuff_16
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 543
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 817dd9d012bba4d60800000000000000
+      internalID: 7875312649047496472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: amayastuff_17
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 543
+        width: 143
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c15e896abce7f7e00800000000000000
+      internalID: 1044693051711743260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: amayastuff_18
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 545
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7235fe1042650c3b0800000000000000
+      internalID: -5494296832740732121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: amayastuff_19
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 545
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8161a07cf23edc910800000000000000
+      internalID: 1859392015516177944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: amayastuff_20
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 512
+        width: 66
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f419715ac5c89d1e0800000000000000
+      internalID: -2172551015694888625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: amayastuff_21
+      rect:
+        serializedVersion: 2
+        x: 1286
+        y: 512
+        width: 81
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a065eb240c33393f0800000000000000
+      internalID: -895315000070089206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: amayastuff_22
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 487
+        width: 44
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 876c1c744722a6a60800000000000000
+      internalID: 7667979198367123064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: amayastuff_23
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 490
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3af34b6c86f99d5b0800000000000000
+      internalID: -5343064210539266141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: amayastuff_24
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 490
+        width: 143
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 490fac5ced3cec810800000000000000
+      internalID: 1787581463681233044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: amayastuff_25
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 491
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75cfc5afd0a7b95f0800000000000000
+      internalID: -748870712573494185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: amayastuff_26
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 491
+        width: 96
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fda3ee371c7adcb40800000000000000
+      internalID: 5462206372385798879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: amayastuff_27
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 403
+        width: 66
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de18d0779d6d4fb30800000000000000
+      internalID: 4320314172048769517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: amayastuff_28
+      rect:
+        serializedVersion: 2
+        x: 1367
+        y: 399
+        width: 67
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1660183c5aa2db80800000000000000
+      internalID: -8371441444274018789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: amayastuff_29
+      rect:
+        serializedVersion: 2
+        x: 1424
+        y: 403
+        width: 86
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d2800a18131531f0800000000000000
+      internalID: -1065924742566870314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: amayastuff_30
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 435
+        width: 81
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d87b1924cd0f1d840800000000000000
+      internalID: 5247239869663655821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: amayastuff_31
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 436
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 151bc43a8030d1000800000000000000
+      internalID: 8166109958943057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: amayastuff_32
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 436
+        width: 96
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc722edfb36f9ed80800000000000000
+      internalID: -8220768907265169457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: amayastuff_33
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 344
+        width: 189
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9026badc2b8edd460800000000000000
+      internalID: 7268221228298232329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: amayastuff_34
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 437
+        width: 50
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 095844140314924a0800000000000000
+      internalID: -6617686501934987888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: amayastuff_35
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 437
+        width: 50
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3383e993ddf8e160800000000000000
+      internalID: 7055167901537633087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: amayastuff_36
+      rect:
+        serializedVersion: 2
+        x: 1286
+        y: 403
+        width: 81
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf05cf58b801d3a40800000000000000
+      internalID: 5349450123820421372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: amayastuff_37
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 387
+        width: 48
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc1ac0855620d9f60800000000000000
+      internalID: 8042587143845749196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: amayastuff_38
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 383
+        width: 143
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 438e00214f063d3b0800000000000000
+      internalID: -5488936919444166604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: amayastuff_39
+      rect:
+        serializedVersion: 2
+        x: 1066
+        y: 281
+        width: 106
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7898160e82385040800000000000000
+      internalID: 4636511401946945662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: amayastuff_40
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 301
+        width: 66
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34dc28ecfce4d1500800000000000000
+      internalID: 368537398944124227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: amayastuff_41
+      rect:
+        serializedVersion: 2
+        x: 1367
+        y: 297
+        width: 67
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1ae339eeb0a6da50800000000000000
+      internalID: 6545595850246318623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: amayastuff_42
+      rect:
+        serializedVersion: 2
+        x: 1424
+        y: 301
+        width: 86
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f0c7fab226930760800000000000000
+      internalID: 7422941686746562807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: amayastuff_43
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 331
+        width: 235
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77e187e61a351def0800000000000000
+      internalID: -85194965135122825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: amayastuff_44
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 145
+        width: 444
+        height: 238
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc13714b898e46370800000000000000
+      internalID: 8315026554586870220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: amayastuff_45
+      rect:
+        serializedVersion: 2
+        x: 1286
+        y: 301
+        width: 81
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 401f07979a7f79d70800000000000000
+      internalID: 9049974283483279620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: amayastuff_46
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 91
+        width: 495
+        height: 230
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87423b2dd91043300800000000000000
+      internalID: 230811258259186808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: amayastuff_47
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 186
+        width: 66
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb3bd05a784c638b0800000000000000
+      internalID: -5172731035119668290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: amayastuff_48
+      rect:
+        serializedVersion: 2
+        x: 1286
+        y: 186
+        width: 81
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e6d972796733ba70800000000000000
+      internalID: 8841471419490096872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: amayastuff_49
+      rect:
+        serializedVersion: 2
+        x: 1367
+        y: 182
+        width: 67
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1e1c83fabff26f00800000000000000
+      internalID: 1108729636701609500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: amayastuff_50
+      rect:
+        serializedVersion: 2
+        x: 1424
+        y: 186
+        width: 86
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e9a9ae57429ac480800000000000000
+      internalID: -8878122880179000861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      amayastuff_0: -6695773222876843917
+      amayastuff_1: -6368544234080294970
+      amayastuff_10: 6364902741429506393
+      amayastuff_11: 1930393965319158099
+      amayastuff_12: -7236498549502184120
+      amayastuff_13: 3080922898416427685
+      amayastuff_14: -298346207407861434
+      amayastuff_15: 3013813185528009100
+      amayastuff_16: 7875312649047496472
+      amayastuff_17: 1044693051711743260
+      amayastuff_18: -5494296832740732121
+      amayastuff_19: 1859392015516177944
+      amayastuff_2: -1275567285810924266
+      amayastuff_20: -2172551015694888625
+      amayastuff_21: -895315000070089206
+      amayastuff_22: 7667979198367123064
+      amayastuff_23: -5343064210539266141
+      amayastuff_24: 1787581463681233044
+      amayastuff_25: -748870712573494185
+      amayastuff_26: 5462206372385798879
+      amayastuff_27: 4320314172048769517
+      amayastuff_28: -8371441444274018789
+      amayastuff_29: -1065924742566870314
+      amayastuff_3: -5073896793525273116
+      amayastuff_30: 5247239869663655821
+      amayastuff_31: 8166109958943057
+      amayastuff_32: -8220768907265169457
+      amayastuff_33: 7268221228298232329
+      amayastuff_34: -6617686501934987888
+      amayastuff_35: 7055167901537633087
+      amayastuff_36: 5349450123820421372
+      amayastuff_37: 8042587143845749196
+      amayastuff_38: -5488936919444166604
+      amayastuff_39: 4636511401946945662
+      amayastuff_4: -2341863056964316274
+      amayastuff_40: 368537398944124227
+      amayastuff_41: 6545595850246318623
+      amayastuff_42: 7422941686746562807
+      amayastuff_43: -85194965135122825
+      amayastuff_44: 8315026554586870220
+      amayastuff_45: 9049974283483279620
+      amayastuff_46: 230811258259186808
+      amayastuff_47: -5172731035119668290
+      amayastuff_48: 8841471419490096872
+      amayastuff_49: 1108729636701609500
+      amayastuff_5: -7122213422560049345
+      amayastuff_50: -8878122880179000861
+      amayastuff_6: 8627972508202361530
+      amayastuff_7: -9087907837153396612
+      amayastuff_8: -8187687377984170319
+      amayastuff_9: 7593651541375889598
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
