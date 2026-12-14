@@ -30,6 +30,7 @@ public class ReflektionPath : MonoBehaviour
     private Collider2D coll;
     public float wait;
     public float _climbspeed;
+    [SerializeField] private float _DeathAnimTime;
 
     public IAstarAI AI;
     private Rigidbody2D Rb;
@@ -112,8 +113,7 @@ public class ReflektionPath : MonoBehaviour
         // lose the game pt 2
         if (PlayerTouchableDown() || PlayerTouchableLeft() || PlayerTouchableRight() || PlayerTouchableUp())
         {
-            // Now call the lose game scene
-            Debug.Log("Lost the game");
+            StartCoroutine(DeathTimer());
         }
 
        
@@ -157,6 +157,15 @@ public class ReflektionPath : MonoBehaviour
             Rb.linearVelocityX = (Mathf.Sign(AI.destination.x - AI.position.x) * AI.maxSpeed) * 0.5f;
             Rb.linearVelocityY = Mathf.Lerp(Rb.linearVelocityY, ((AI.destination.y > coll.bounds.min.y) ? AI.maxSpeed : -AI.maxSpeed) * 1.5f, Time.deltaTime * 5);
         }
+    }
+
+    private IEnumerator DeathTimer()
+    {
+        AlertSpeed = 0f;
+        WalkSpeed = 0f;
+        RunSpeed = 0f;
+        yield return new WaitForSeconds(_DeathAnimTime);
+        //death scene
     }
 
     private bool ShouldTrackPlayer()
