@@ -26,7 +26,7 @@ public class PlatformerMovement : MonoBehaviour
     [SerializeField] private float WallJumpSpeed;
     [SerializeField] private float WallJumpTime;
     [SerializeField] private float JumpSHeight;
-    private Rigidbody2D rb2d;
+    [HideInInspector] public Rigidbody2D rb2d;
     private float _Movement;
     private BoxCollider2D coll;
     private bool canDash = true;
@@ -39,7 +39,7 @@ public class PlatformerMovement : MonoBehaviour
     private bool WallReadyLeft;
     private bool WallReadyRight;
     private bool WallJumping;
-    [Header ("Testing Varaible, keep 0 for final game")]
+    [Header("Testing Varaibles")]
     [SerializeField] private int ShardCount;
     private bool Staired;
     private Vector2 Mover;
@@ -49,11 +49,17 @@ public class PlatformerMovement : MonoBehaviour
     [SerializeField] private TrailRenderer trailrenderer;
     [SerializeField] private LayerMask WallLeft;
     private bool _Sharboosted;
+
+    public float FootstepTimer;
+    [HideInInspector] public float currentFootstepTimer;
+    private bool _Cutscene;
+
     void Awake()
        
     {
         rb2d = GetComponent<Rigidbody2D>();
         coll = GetComponent<BoxCollider2D>();
+        
     }
 
     private void Start()
@@ -64,7 +70,7 @@ public class PlatformerMovement : MonoBehaviour
     // move
     void Update()
     {
-        if (isDashing == true || WallJumping == true || Staired == true)
+        if (isDashing == true || WallJumping == true || Staired == true || _Cutscene == true)
             return;
         {
             rb2d.linearVelocityX = _Movement;
@@ -75,37 +81,32 @@ public class PlatformerMovement : MonoBehaviour
             WallReadyLeft = true;
             WallReadyRight = true;
         }
-
     }
 
     //walk
     public void Move(InputAction.CallbackContext ctx)
     {
         Mover = ctx.ReadValue<Vector2>();
-        
-        soundscreeept.Instance?.pwalk();
-        if (Staired == false)
+        if (isDashing == false && _Cutscene == false)
         {
-            NormalWalk();
- 
-        }
-        else
-        {
-            StairWalk();
-        }
-        // tracking direction
-            if (_Movement < 0)
-        {
-            direction = -1;
-        }
-        else if (_Movement > 0)
-        {
-            direction = 1;
-        }
-            if (ctx.canceled)
+            if (Staired == false)
             {
-            // write cancell audio here probably
+                NormalWalk();
 
+            }
+            else
+            {
+                StairWalk();
+            }
+            // tracking direction
+            if (_Movement < 0)
+            {
+                direction = -1;
+            }
+            else if (_Movement > 0)
+            {
+                direction = 1;
+            }
         }
     }
     private void NormalWalk()
@@ -147,9 +148,16 @@ public class PlatformerMovement : MonoBehaviour
     // shard boost timer
     private IEnumerator ShardBoostTimer()
     {
+        rb2d.linearVelocityY = 0f;
+        rb2d.linearVelocityX = 0f;
+        _Movement = 0f;
+        _Cutscene = true;
+        yield return new WaitForSeconds(1.8f);
+        _Cutscene = false;
         _Sharboosted = true;
         yield return new WaitForSeconds(_ShardboostLength);
         _Sharboosted = false;
+        
     }
     // back to stairs
     private void OnTriggerExit2D(Collider2D collision)
@@ -182,10 +190,10 @@ public class PlatformerMovement : MonoBehaviour
     public void Jump(InputAction.CallbackContext ctx)
     {
         
-        if (ctx.performed == false || isDashing == true)
+        if (ctx.performed == false || isDashing == true || _Cutscene == true)
             return;
         
-        soundscreeept.Instance?.pjump();
+       
 
         if (IsGrounded() || (Staired == true))
         {
@@ -207,6 +215,9 @@ public class PlatformerMovement : MonoBehaviour
     {
         if (ShardCount < 1)
         {
+
+            soundscreeept.Instance?.pjump();
+
             rb2d.linearVelocityY = jumpHeight;
             yield return new WaitForSeconds(0.25f);
             Debug.Log("Waited");
@@ -217,6 +228,8 @@ public class PlatformerMovement : MonoBehaviour
         }
         else
         {
+            soundscreeept.Instance?.pjump();
+
             rb2d.linearVelocityY = jumpHeight * 2;
             yield return new WaitForSeconds(0.25f);
             Debug.Log("Waited");
@@ -231,6 +244,7 @@ public class PlatformerMovement : MonoBehaviour
     {
         rb2d.linearVelocityY = JumpSHeight;
         JumpS = false;
+        soundscreeept.Instance?.pjump();
     }
     
     //Wall Jump
@@ -238,6 +252,7 @@ public class PlatformerMovement : MonoBehaviour
     {
         if (LeftCling() && WallReadyLeft == true)
         {
+            soundscreeept.Instance?.pjump();
             WallJumping = true;
             WallReadyLeft = false;
             WallReadyRight = true;
@@ -248,6 +263,7 @@ public class PlatformerMovement : MonoBehaviour
         }
         else if (RightCling() && WallReadyRight == true)
         {
+            soundscreeept.Instance?.pjump();
             WallJumping = true;
             WallReadyLeft = true;
             WallReadyRight = false;
@@ -259,7 +275,7 @@ public class PlatformerMovement : MonoBehaviour
     }
 
     //Regular Jump
-    private bool IsGrounded()
+    public bool IsGrounded()
 
         {
             return Physics2D.BoxCast(coll.bounds.center, coll.bounds.size, 0f, Vector2.down, .1f, jumpableGround);
@@ -281,7 +297,7 @@ public class PlatformerMovement : MonoBehaviour
 
     public void Dasher(InputAction.CallbackContext ctx)
     {
-        if (canDash == true && (ShardCount >= 3) && Staired == false)
+        if (canDash == true && (ShardCount >= 3) && Staired == false && _Cutscene == false)
         {
             StartCoroutine(Dash());
         }
