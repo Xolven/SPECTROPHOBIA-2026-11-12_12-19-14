@@ -12,10 +12,13 @@ public class soundscreeept : MonoBehaviour
 
     public static soundscreeept Instance;
 
+    private PlatformerMovement _player;
 
 
     private void Awake()
     {
+        _player = FindAnyObjectByType<PlatformerMovement>();
+
         if (Instance == null)
 
         {
@@ -29,7 +32,26 @@ public class soundscreeept : MonoBehaviour
         }
     }
 
+    private void Update()
+    {
+        if (_player.IsGrounded() && _player.rb2d.linearVelocityX != 0)
+        {
+            if (_player.currentFootstepTimer >= 0)
+            {
+                _player.currentFootstepTimer -= Time.deltaTime;
 
+                if (_player.currentFootstepTimer < 0)
+                {
+                    _player.currentFootstepTimer = _player.FootstepTimer;
+                   pwalk();
+                }
+            }
+        }
+        else
+        {
+            _player.currentFootstepTimer = 0;
+        }
+    }
 
     public void pjump()
         {

@@ -1916,7 +1916,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::soundscreeept
   jump: {fileID: 8300000, guid: ff576f54e3019eb4cae419aa985488a8, type: 3}
-  walk: {fileID: 8300000, guid: cc7e03c0fa4cb5e4bbdd1254da80eb9f, type: 3}
+  walk: {fileID: 8300000, guid: a9c9654940e750149bfd33c2a6e077d5, type: 3}
   audiom: {fileID: 2145115721}
   shard_pickup: {fileID: 8300000, guid: 76306f5516bf45548bdbc01b75a253c0, type: 3}
 --- !u!1001 &2621131067991773032
@@ -1996,12 +1996,32 @@ PrefabInstance:
       value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 7138058128220784276, guid: 88df71601a8189b49ae1a98520aac3f6, type: 3}
+      propertyPath: dashingTime
+      value: 0.2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7138058128220784276, guid: 88df71601a8189b49ae1a98520aac3f6, type: 3}
+      propertyPath: dashingPower
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7138058128220784276, guid: 88df71601a8189b49ae1a98520aac3f6, type: 3}
+      propertyPath: FootstepTimer
+      value: 0.792
+      objectReference: {fileID: 0}
+    - target: {fileID: 7138058128220784276, guid: 88df71601a8189b49ae1a98520aac3f6, type: 3}
       propertyPath: TestTest.m_Bits
       value: 2147483648
       objectReference: {fileID: 0}
     - target: {fileID: 7138058128220784276, guid: 88df71601a8189b49ae1a98520aac3f6, type: 3}
       propertyPath: _ShardboostPower
       value: 67
+      objectReference: {fileID: 0}
+    - target: {fileID: 7138058128220784276, guid: 88df71601a8189b49ae1a98520aac3f6, type: 3}
+      propertyPath: _StairWalkShards
+      value: 20
+      objectReference: {fileID: 0}
+    - target: {fileID: 7138058128220784276, guid: 88df71601a8189b49ae1a98520aac3f6, type: 3}
+      propertyPath: _StairWalkNoshards
+      value: 10
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
