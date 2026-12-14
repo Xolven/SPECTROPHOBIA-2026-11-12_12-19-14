@@ -5,7 +5,7 @@ public class NewMonoBehaviourScript : MonoBehaviour
 {
     public void RetryButton()
     {
-        SceneManager.LoadScene("Knyves test scene");
+        SceneManager.LoadScene("Amayas");
     }
 
     public void QuitButton()
