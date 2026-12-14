@@ -53,6 +53,7 @@ public class PlatformerMovement : MonoBehaviour
     private bool _Sharboosted;
 
     public float FootstepTimer;
+    [Header("don't touch this")]
     [HideInInspector] public float currentFootstepTimer;
     private bool _Cutscene;
 
@@ -149,11 +150,10 @@ public class PlatformerMovement : MonoBehaviour
             // winning the game
         if (collision.gameObject.layer == LayerMask.NameToLayer("Portal"))
         {
-            if (ShardCount >= 3)
+            if (ShardCount >= 4)
             {
-                SceneManager.LoadScene("");
+              SceneManager.LoadScene("");
                 // get winning scene here
-                Debug.Log("aiushdiaushdiuashd");
             }
         }
     }
