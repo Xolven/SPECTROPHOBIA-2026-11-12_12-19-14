@@ -313,7 +313,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Click for asset gallery \n\nO(\u2229_\u2229)O  "
+  m_text: "Click for asset gallery \n\nO(^_^)O  "
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 1ae9f00884a9124439378b3a60d93278, type: 2}
   m_sharedMaterial: {fileID: 5816307360943301521, guid: 1ae9f00884a9124439378b3a60d93278, type: 2}
