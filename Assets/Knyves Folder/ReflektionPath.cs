@@ -4,6 +4,7 @@ using System.Runtime.CompilerServices;
 using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.Rendering.Universal;
+using UnityEngine.SceneManagement;
 using static Unity.U2D.Physics.PhysicsShape;
 
 [RequireComponent(typeof(IAstarAI), typeof(Rigidbody2D))]
@@ -37,7 +38,7 @@ public class ReflektionPath : MonoBehaviour
 
     public Collider2D currentStairs;
     [SerializeField] private LayerMask _PlayerKiller;
-
+   [SerializeField] private bool _TestNoKill;
     private void Wander()
     {
 
@@ -113,7 +114,11 @@ public class ReflektionPath : MonoBehaviour
         // lose the game pt 2
         if (PlayerTouchableDown() || PlayerTouchableLeft() || PlayerTouchableRight() || PlayerTouchableUp())
         {
+            if (_TestNoKill == false)
+            {
             StartCoroutine(DeathTimer());
+
+            }
         }
 
        
@@ -165,7 +170,7 @@ public class ReflektionPath : MonoBehaviour
         WalkSpeed = 0f;
         RunSpeed = 0f;
         yield return new WaitForSeconds(_DeathAnimTime);
-        //death scene
+        SceneManager.LoadScene("death");
     }
 
     private bool ShouldTrackPlayer()

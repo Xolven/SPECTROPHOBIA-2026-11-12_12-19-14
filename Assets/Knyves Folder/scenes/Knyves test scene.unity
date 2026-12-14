@@ -3648,11 +3648,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1345113470588504097, guid: 88df71601a8189b49ae1a98520aac3f6, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0
+      value: 30.4
       objectReference: {fileID: 0}
     - target: {fileID: 1345113470588504097, guid: 88df71601a8189b49ae1a98520aac3f6, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 3.52
+      value: 15.21
       objectReference: {fileID: 0}
     - target: {fileID: 1345113470588504097, guid: 88df71601a8189b49ae1a98520aac3f6, type: 3}
       propertyPath: m_LocalPosition.z
@@ -4116,6 +4116,10 @@ PrefabInstance:
     - target: {fileID: 333509498739796671, guid: 1e8d72bfc2623eb49badad8d06a31380, type: 3}
       propertyPath: m_Name
       value: Reflektion
+      objectReference: {fileID: 0}
+    - target: {fileID: 549903357145387453, guid: 1e8d72bfc2623eb49badad8d06a31380, type: 3}
+      propertyPath: _TestNoKill
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 549903357145387453, guid: 1e8d72bfc2623eb49badad8d06a31380, type: 3}
       propertyPath: 'wandwe.Array.data[0]'
