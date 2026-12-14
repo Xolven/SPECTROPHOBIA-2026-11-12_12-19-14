@@ -5899,6 +5899,11 @@ Transform:
   - {fileID: 245122906}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &276713978 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4925942654134675569, guid: f51531282ef640c489bb4cd775c2ba25, type: 3}
+  m_PrefabInstance: {fileID: 534542012}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &325704774
 GameObject:
   m_ObjectHideFlags: 0
@@ -5913,7 +5918,7 @@ GameObject:
   - component: {fileID: 325704781}
   - component: {fileID: 325704783}
   - component: {fileID: 325704782}
-  m_Layer: 3
+  m_Layer: 31
   m_Name: Floor
   m_TagString: Stair
   m_Icon: {fileID: 0}
@@ -12135,7 +12140,7 @@ CompositeCollider2D:
   m_CallbackLayers:
     serializedVersion: 2
     m_Bits: 4294967295
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
@@ -30074,6 +30079,98 @@ Tilemap:
     e31: 0
     e32: 0
     e33: 1
+--- !u!1 &440406055
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 440406056}
+  m_Layer: 0
+  m_Name: GameObject (4)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &440406056
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 440406055}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 43.57, y: -3.43, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &534542012
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 3209739446672820413, guid: f51531282ef640c489bb4cd775c2ba25, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 22.8
+      objectReference: {fileID: 0}
+    - target: {fileID: 3209739446672820413, guid: f51531282ef640c489bb4cd775c2ba25, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -3.57
+      objectReference: {fileID: 0}
+    - target: {fileID: 3209739446672820413, guid: f51531282ef640c489bb4cd775c2ba25, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3209739446672820413, guid: f51531282ef640c489bb4cd775c2ba25, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3209739446672820413, guid: f51531282ef640c489bb4cd775c2ba25, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3209739446672820413, guid: f51531282ef640c489bb4cd775c2ba25, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3209739446672820413, guid: f51531282ef640c489bb4cd775c2ba25, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3209739446672820413, guid: f51531282ef640c489bb4cd775c2ba25, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3209739446672820413, guid: f51531282ef640c489bb4cd775c2ba25, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3209739446672820413, guid: f51531282ef640c489bb4cd775c2ba25, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4925942654134675569, guid: f51531282ef640c489bb4cd775c2ba25, type: 3}
+      propertyPath: m_Name
+      value: Mirrorling_Bob (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 8336282802458158317, guid: f51531282ef640c489bb4cd775c2ba25, type: 3}
+      propertyPath: m_SortingOrder
+      value: 45
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: f51531282ef640c489bb4cd775c2ba25, type: 3}
 --- !u!114 &548799850
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -30799,6 +30896,37 @@ TilemapCollider2D:
   m_MaximumTileChangeCount: 1000
   m_ExtrusionFactor: 0
   m_UseDelaunayMesh: 0
+--- !u!1 &663872373
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 663872374}
+  m_Layer: 0
+  m_Name: GameObject (1)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &663872374
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 663872373}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 5.33, y: -3.55, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!213 &668272085
 Sprite:
   serializedVersion: 2
@@ -31452,6 +31580,30 @@ PrefabInstance:
       propertyPath: 'wandwe.Array.data[0]'
       value: 
       objectReference: {fileID: 199674065}
+    - target: {fileID: 549903357145387453, guid: 1e8d72bfc2623eb49badad8d06a31380, type: 3}
+      propertyPath: 'wandwe.Array.data[1]'
+      value: 
+      objectReference: {fileID: 663872373}
+    - target: {fileID: 549903357145387453, guid: 1e8d72bfc2623eb49badad8d06a31380, type: 3}
+      propertyPath: 'wandwe.Array.data[2]'
+      value: 
+      objectReference: {fileID: 1291049556}
+    - target: {fileID: 549903357145387453, guid: 1e8d72bfc2623eb49badad8d06a31380, type: 3}
+      propertyPath: 'wandwe.Array.data[3]'
+      value: 
+      objectReference: {fileID: 1153828473}
+    - target: {fileID: 549903357145387453, guid: 1e8d72bfc2623eb49badad8d06a31380, type: 3}
+      propertyPath: 'wandwe.Array.data[4]'
+      value: 
+      objectReference: {fileID: 953413193}
+    - target: {fileID: 549903357145387453, guid: 1e8d72bfc2623eb49badad8d06a31380, type: 3}
+      propertyPath: 'wandwe.Array.data[5]'
+      value: 
+      objectReference: {fileID: 440406055}
+    - target: {fileID: 549903357145387453, guid: 1e8d72bfc2623eb49badad8d06a31380, type: 3}
+      propertyPath: 'wandwe.Array.data[6]'
+      value: 
+      objectReference: {fileID: 276713978}
     - target: {fileID: 1100108063897010801, guid: 1e8d72bfc2623eb49badad8d06a31380, type: 3}
       propertyPath: m_SortingOrder
       value: 99
@@ -31494,17 +31646,19 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlatformerMovement
   movespeed: 5
-  jumpHeight: 0
-  dashingPower: 0
-  dashingTime: 0
-  dashingCooldown: 0
-  WallJumpSpeed: 0
-  WallJumpTime: 0
-  JumpSHeight: 0
-  ShardCount: 0
   _Shardwalk: 0
   _ShardboostPower: 0
   _ShardboostLength: 0
+  _StairWalkNoshards: 0
+  _StairWalkShards: 0
+  jumpHeight: 0
+  WallJumpSpeed: 0
+  WallJumpTime: 0
+  JumpSHeight: 0
+  dashingPower: 0
+  dashingTime: 0
+  dashingCooldown: 0
+  ShardCount: 0
   jumpableGround:
     serializedVersion: 2
     m_Bits: 0
@@ -31710,6 +31864,73 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &953413193
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 953413194}
+  m_Layer: 0
+  m_Name: GameObject (3)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &953413194
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 953413193}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 28.74, y: -3.96, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1153828473
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1153828474}
+  m_Layer: 0
+  m_Name: GameObject (2)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1153828474
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1153828473}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 15.23, y: -3.89, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1291049556 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4925942654134675569, guid: f51531282ef640c489bb4cd775c2ba25, type: 3}
+  m_PrefabInstance: {fileID: 1758201489}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1481841650
 GameObject:
   m_ObjectHideFlags: 0
@@ -40378,11 +40599,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1345113470588504097, guid: 88df71601a8189b49ae1a98520aac3f6, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -16.99
+      value: -13.15
       objectReference: {fileID: 0}
     - target: {fileID: 1345113470588504097, guid: 88df71601a8189b49ae1a98520aac3f6, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -2.66
+      value: -0.19
       objectReference: {fileID: 0}
     - target: {fileID: 1345113470588504097, guid: 88df71601a8189b49ae1a98520aac3f6, type: 3}
       propertyPath: m_LocalPosition.z
@@ -40437,8 +40658,16 @@ PrefabInstance:
       value: 1.5
       objectReference: {fileID: 0}
     - target: {fileID: 7138058128220784276, guid: 88df71601a8189b49ae1a98520aac3f6, type: 3}
+      propertyPath: _StairWalkShards
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 7138058128220784276, guid: 88df71601a8189b49ae1a98520aac3f6, type: 3}
       propertyPath: _ShardboostLength
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7138058128220784276, guid: 88df71601a8189b49ae1a98520aac3f6, type: 3}
+      propertyPath: _StairWalkNoshards
+      value: 5
       objectReference: {fileID: 0}
     - target: {fileID: 7138058128220784276, guid: 88df71601a8189b49ae1a98520aac3f6, type: 3}
       propertyPath: jumpableGround.m_Bits
@@ -40805,7 +41034,7 @@ Tilemap:
   m_GameObject: {fileID: 2083191874}
   m_Enabled: 1
   m_Tiles:
-  - first: {x: -15, y: -4, z: 0}
+  - first: {x: -15, y: -3, z: 0}
     second:
       serializedVersion: 2
       m_TileIndex: 0
@@ -40815,51 +41044,11 @@ Tilemap:
       m_TileObjectToInstantiateIndex: 65535
       dummyAlignment: 0
       m_AllTileFlags: 1073741825
-  - first: {x: 2, y: -4, z: 0}
+  - first: {x: 2, y: -3, z: 0}
     second:
       serializedVersion: 2
       m_TileIndex: 1
       m_TileSpriteIndex: 0
-      m_TileMatrixIndex: 0
-      m_TileColorIndex: 0
-      m_TileObjectToInstantiateIndex: 65535
-      dummyAlignment: 0
-      m_AllTileFlags: 1073741825
-  - first: {x: 29, y: -4, z: 0}
-    second:
-      serializedVersion: 2
-      m_TileIndex: 0
-      m_TileSpriteIndex: 1
-      m_TileMatrixIndex: 0
-      m_TileColorIndex: 0
-      m_TileObjectToInstantiateIndex: 65535
-      dummyAlignment: 0
-      m_AllTileFlags: 1073741825
-  - first: {x: 36, y: -4, z: 0}
-    second:
-      serializedVersion: 2
-      m_TileIndex: 1
-      m_TileSpriteIndex: 0
-      m_TileMatrixIndex: 0
-      m_TileColorIndex: 0
-      m_TileObjectToInstantiateIndex: 65535
-      dummyAlignment: 0
-      m_AllTileFlags: 1073741825
-  - first: {x: 62, y: -4, z: 0}
-    second:
-      serializedVersion: 2
-      m_TileIndex: 1
-      m_TileSpriteIndex: 0
-      m_TileMatrixIndex: 0
-      m_TileColorIndex: 0
-      m_TileObjectToInstantiateIndex: 65535
-      dummyAlignment: 0
-      m_AllTileFlags: 1073741825
-  - first: {x: 31, y: -3, z: 0}
-    second:
-      serializedVersion: 2
-      m_TileIndex: 0
-      m_TileSpriteIndex: 1
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_TileObjectToInstantiateIndex: 65535
@@ -41285,16 +41474,6 @@ Tilemap:
       m_TileObjectToInstantiateIndex: 65535
       dummyAlignment: 0
       m_AllTileFlags: 1073741825
-  - first: {x: 25, y: 1, z: 0}
-    second:
-      serializedVersion: 2
-      m_TileIndex: 0
-      m_TileSpriteIndex: 1
-      m_TileMatrixIndex: 0
-      m_TileColorIndex: 0
-      m_TileObjectToInstantiateIndex: 65535
-      dummyAlignment: 0
-      m_AllTileFlags: 1073741825
   - first: {x: 38, y: 1, z: 0}
     second:
       serializedVersion: 2
@@ -41395,57 +41574,7 @@ Tilemap:
       m_TileObjectToInstantiateIndex: 65535
       dummyAlignment: 0
       m_AllTileFlags: 1073741825
-  - first: {x: 23, y: 2, z: 0}
-    second:
-      serializedVersion: 2
-      m_TileIndex: 0
-      m_TileSpriteIndex: 1
-      m_TileMatrixIndex: 0
-      m_TileColorIndex: 0
-      m_TileObjectToInstantiateIndex: 65535
-      dummyAlignment: 0
-      m_AllTileFlags: 1073741825
-  - first: {x: 15, y: 6, z: 0}
-    second:
-      serializedVersion: 2
-      m_TileIndex: 0
-      m_TileSpriteIndex: 1
-      m_TileMatrixIndex: 0
-      m_TileColorIndex: 0
-      m_TileObjectToInstantiateIndex: 65535
-      dummyAlignment: 0
-      m_AllTileFlags: 1073741825
   - first: {x: 56, y: 6, z: 0}
-    second:
-      serializedVersion: 2
-      m_TileIndex: 0
-      m_TileSpriteIndex: 1
-      m_TileMatrixIndex: 0
-      m_TileColorIndex: 0
-      m_TileObjectToInstantiateIndex: 65535
-      dummyAlignment: 0
-      m_AllTileFlags: 1073741825
-  - first: {x: -23, y: 7, z: 0}
-    second:
-      serializedVersion: 2
-      m_TileIndex: 0
-      m_TileSpriteIndex: 1
-      m_TileMatrixIndex: 0
-      m_TileColorIndex: 0
-      m_TileObjectToInstantiateIndex: 65535
-      dummyAlignment: 0
-      m_AllTileFlags: 1073741825
-  - first: {x: -9, y: 7, z: 0}
-    second:
-      serializedVersion: 2
-      m_TileIndex: 0
-      m_TileSpriteIndex: 1
-      m_TileMatrixIndex: 0
-      m_TileColorIndex: 0
-      m_TileObjectToInstantiateIndex: 65535
-      dummyAlignment: 0
-      m_AllTileFlags: 1073741825
-  - first: {x: 6, y: 7, z: 0}
     second:
       serializedVersion: 2
       m_TileIndex: 0
@@ -42498,21 +42627,21 @@ Tilemap:
   m_AnimatedTiles: {}
   m_TileAssetArray:
   - serializedVersion: 2
-    m_RefCount: 92
+    m_RefCount: 84
     m_Data: {fileID: 11400000, guid: a9f87751ec879124b8702ffaec505ca0, type: 2}
   - serializedVersion: 2
-    m_RefCount: 77
+    m_RefCount: 75
     m_Data: {fileID: 11400000, guid: 70092e2fa1bb4f243aca8c3c9c42704a, type: 2}
   m_TileSpriteArray:
   - serializedVersion: 2
-    m_RefCount: 77
+    m_RefCount: 75
     m_Data: {fileID: 7688876087092920251, guid: a57f764afb292894896df4c91645877b, type: 3}
   - serializedVersion: 2
-    m_RefCount: 92
+    m_RefCount: 84
     m_Data: {fileID: -5534731937861917991, guid: 5750492fab75e9a4793e8b5d85aabcf4, type: 3}
   m_TileMatrixArray:
   - serializedVersion: 2
-    m_RefCount: 169
+    m_RefCount: 159
     m_Data:
       e00: 1
       e01: 0
@@ -42532,7 +42661,7 @@ Tilemap:
       e33: 1
   m_TileColorArray:
   - serializedVersion: 2
-    m_RefCount: 169
+    m_RefCount: 159
     m_Data: {r: 1, g: 1, b: 1, a: 1}
   - serializedVersion: 2
     m_RefCount: 0
@@ -42602,14 +42731,6 @@ CompositeCollider2D:
   m_ColliderPaths:
   - m_Collider: {fileID: 2083191880}
     m_ColliderPaths:
-    - - X: 10000000
-        Y: 300000000
-      - X: -30000000
-        Y: 300000000
-      - X: -30000000
-        Y: 295937504
-      - X: 10000000
-        Y: 295937504
     - - X: 120000000
         Y: 300000000
       - X: 100000000
@@ -42625,6 +42746,14 @@ CompositeCollider2D:
       - X: 60000000
         Y: 295937504
       - X: 90000000
+        Y: 295937504
+    - - X: 10000000
+        Y: 300000000
+      - X: -30000000
+        Y: 300000000
+      - X: -30000000
+        Y: 295937504
+      - X: 10000000
         Y: 295937504
     - - X: 40000000
         Y: 290000000
@@ -42650,13 +42779,13 @@ CompositeCollider2D:
         Y: 255937504
       - X: -10000000
         Y: 255937504
-    - - X: 400000000
+    - - X: 210000000
         Y: 200000000
-      - X: 360000000
+      - X: 180000000
         Y: 200000000
-      - X: 360000000
+      - X: 180000000
         Y: 195937504
-      - X: 400000000
+      - X: 210000000
         Y: 195937504
     - - X: 300000000
         Y: 200000000
@@ -42666,14 +42795,6 @@ CompositeCollider2D:
         Y: 195937504
       - X: 300000000
         Y: 195937504
-    - - X: 210000000
-        Y: 200000000
-      - X: 180000000
-        Y: 200000000
-      - X: 180000000
-        Y: 195937504
-      - X: 210000000
-        Y: 195937504
     - - X: 270000000
         Y: 200000000
       - X: 260000000
@@ -42682,22 +42803,14 @@ CompositeCollider2D:
         Y: 195937504
       - X: 270000000
         Y: 195937504
-    - - X: 170000000
-        Y: 190000000
-      - X: 150000000
-        Y: 190000000
-      - X: 150000000
-        Y: 185937504
-      - X: 170000000
-        Y: 185937504
-    - - X: 240000000
-        Y: 190000000
-      - X: 220000000
-        Y: 190000000
-      - X: 220000000
-        Y: 185937504
-      - X: 240000000
-        Y: 185937504
+    - - X: 400000000
+        Y: 200000000
+      - X: 360000000
+        Y: 200000000
+      - X: 360000000
+        Y: 195937504
+      - X: 400000000
+        Y: 195937504
     - - X: 330000000
         Y: 190000000
       - X: 310000000
@@ -42713,6 +42826,22 @@ CompositeCollider2D:
       - X: 460000000
         Y: 185937504
       - X: 500000000
+        Y: 185937504
+    - - X: 170000000
+        Y: 190000000
+      - X: 150000000
+        Y: 190000000
+      - X: 150000000
+        Y: 185937504
+      - X: 170000000
+        Y: 185937504
+    - - X: 240000000
+        Y: 190000000
+      - X: 220000000
+        Y: 190000000
+      - X: 220000000
+        Y: 185937504
+      - X: 240000000
         Y: 185937504
     - - X: 450000000
         Y: 180000000
@@ -42730,14 +42859,6 @@ CompositeCollider2D:
         Y: 175937504
       - X: 140000000
         Y: 175937504
-    - - X: 260000000
-        Y: 170000000
-      - X: 240000000
-        Y: 170000000
-      - X: 240000000
-        Y: 165937504
-      - X: 260000000
-        Y: 165937504
     - - X: 520000000
         Y: 170000000
       - X: 490000000
@@ -42754,6 +42875,14 @@ CompositeCollider2D:
         Y: 165937504
       - X: 390000000
         Y: 165937504
+    - - X: 260000000
+        Y: 170000000
+      - X: 240000000
+        Y: 170000000
+      - X: 240000000
+        Y: 165937504
+      - X: 260000000
+        Y: 165937504
     - - X: 410000000
         Y: 160000000
       - X: 400000000
@@ -42761,14 +42890,6 @@ CompositeCollider2D:
       - X: 400000000
         Y: 155937504
       - X: 410000000
-        Y: 155937504
-    - - X: 290000000
-        Y: 160000000
-      - X: 280000000
-        Y: 160000000
-      - X: 280000000
-        Y: 155937504
-      - X: 290000000
         Y: 155937504
     - - X: 160000000
         Y: 160000000
@@ -42778,14 +42899,14 @@ CompositeCollider2D:
         Y: 155937504
       - X: 160000000
         Y: 155937504
-    - - X: 430000000
-        Y: 150000000
-      - X: 420000000
-        Y: 150000000
-      - X: 420000000
-        Y: 145937504
-      - X: 430000000
-        Y: 145937504
+    - - X: 290000000
+        Y: 160000000
+      - X: 280000000
+        Y: 160000000
+      - X: 280000000
+        Y: 155937504
+      - X: 290000000
+        Y: 155937504
     - - X: 190000000
         Y: 150000000
       - X: 170000000
@@ -42793,6 +42914,14 @@ CompositeCollider2D:
       - X: 170000000
         Y: 145937504
       - X: 190000000
+        Y: 145937504
+    - - X: 430000000
+        Y: 150000000
+      - X: 420000000
+        Y: 150000000
+      - X: 420000000
+        Y: 145937504
+      - X: 430000000
         Y: 145937504
     - - X: 510000000
         Y: 110000000
@@ -42826,14 +42955,6 @@ CompositeCollider2D:
         Y: 95937504
       - X: 220000000
         Y: 95937504
-    - - X: 130000000
-        Y: 100000000
-      - X: 100000000
-        Y: 100000000
-      - X: 100000000
-        Y: 95937504
-      - X: 130000000
-        Y: 95937504
     - - X: 620000000
         Y: 100000000
       - X: 590000000
@@ -42841,14 +42962,6 @@ CompositeCollider2D:
       - X: 590000000
         Y: 95937504
       - X: 620000000
-        Y: 95937504
-    - - X: 280000000
-        Y: 100000000
-      - X: 260000000
-        Y: 100000000
-      - X: 260000000
-        Y: 95937504
-      - X: 280000000
         Y: 95937504
     - - X: 440000000
         Y: 100000000
@@ -42874,6 +42987,22 @@ CompositeCollider2D:
         Y: 95937504
       - X: 30000000
         Y: 95937504
+    - - X: 130000000
+        Y: 100000000
+      - X: 100000000
+        Y: 100000000
+      - X: 100000000
+        Y: 95937504
+      - X: 130000000
+        Y: 95937504
+    - - X: 280000000
+        Y: 100000000
+      - X: 260000000
+        Y: 100000000
+      - X: 260000000
+        Y: 95937504
+      - X: 280000000
+        Y: 95937504
     - - X: -120000000
         Y: 100000000
       - X: -140000000
@@ -42882,21 +43011,21 @@ CompositeCollider2D:
         Y: 95937504
       - X: -120000000
         Y: 95937504
-    - - X: 530000000
+    - - X: 200000000
         Y: 90000000
-      - X: 500000000
+      - X: 180000000
         Y: 90000000
-      - X: 500000000
+      - X: 180000000
         Y: 85937504
-      - X: 530000000
+      - X: 200000000
         Y: 85937504
-    - - X: 300000000
+    - - X: 470000000
         Y: 90000000
-      - X: 290000000
+      - X: 450000000
         Y: 90000000
-      - X: 290000000
+      - X: 450000000
         Y: 85937504
-      - X: 300000000
+      - X: 470000000
         Y: 85937504
     - - X: 400000000
         Y: 90000000
@@ -42906,13 +43035,13 @@ CompositeCollider2D:
         Y: 85937504
       - X: 400000000
         Y: 85937504
-    - - X: 470000000
+    - - X: 530000000
         Y: 90000000
-      - X: 450000000
+      - X: 500000000
         Y: 90000000
-      - X: 450000000
+      - X: 500000000
         Y: 85937504
-      - X: 470000000
+      - X: 530000000
         Y: 85937504
     - - X: 50000000
         Y: 90000000
@@ -42930,6 +43059,14 @@ CompositeCollider2D:
         Y: 85937504
       - X: 90000000
         Y: 85937504
+    - - X: -240000000
+        Y: 90000000
+      - X: -260000000
+        Y: 90000000
+      - X: -260000000
+        Y: 85937504
+      - X: -240000000
+        Y: 85937504
     - - X: 150000000
         Y: 90000000
       - X: 130000000
@@ -42938,21 +43075,13 @@ CompositeCollider2D:
         Y: 85937504
       - X: 150000000
         Y: 85937504
-    - - X: 200000000
+    - - X: 300000000
         Y: 90000000
-      - X: 180000000
+      - X: 290000000
         Y: 90000000
-      - X: 180000000
+      - X: 290000000
         Y: 85937504
-      - X: 200000000
-        Y: 85937504
-    - - X: -240000000
-        Y: 90000000
-      - X: -260000000
-        Y: 90000000
-      - X: -260000000
-        Y: 85937504
-      - X: -240000000
+      - X: 300000000
         Y: 85937504
     - - X: -100000000
         Y: 90000000
@@ -42962,22 +43091,6 @@ CompositeCollider2D:
         Y: 85937504
       - X: -100000000
         Y: 85937504
-    - - X: -220000000
-        Y: 80000000
-      - X: -230000000
-        Y: 80000000
-      - X: -230000000
-        Y: 75937504
-      - X: -220000000
-        Y: 75937504
-    - - X: 70000000
-        Y: 80000000
-      - X: 60000000
-        Y: 80000000
-      - X: 60000000
-        Y: 75937504
-      - X: 70000000
-        Y: 75937504
     - - X: 360000000
         Y: 80000000
       - X: 350000000
@@ -42994,14 +43107,6 @@ CompositeCollider2D:
         Y: 75937504
       - X: 590000000
         Y: 75937504
-    - - X: 320000000
-        Y: 80000000
-      - X: 310000000
-        Y: 80000000
-      - X: 310000000
-        Y: 75937504
-      - X: 320000000
-        Y: 75937504
     - - X: 180000000
         Y: 80000000
       - X: 170000000
@@ -43010,22 +43115,14 @@ CompositeCollider2D:
         Y: 75937504
       - X: 180000000
         Y: 75937504
-    - - X: -80000000
+    - - X: 320000000
         Y: 80000000
-      - X: -90000000
+      - X: 310000000
         Y: 80000000
-      - X: -90000000
+      - X: 310000000
         Y: 75937504
-      - X: -80000000
+      - X: 320000000
         Y: 75937504
-    - - X: 160000000
-        Y: 70000000
-      - X: 150000000
-        Y: 70000000
-      - X: 150000000
-        Y: 65937500
-      - X: 160000000
-        Y: 65937500
     - - X: 570000000
         Y: 70000000
       - X: 560000000
@@ -43042,14 +43139,6 @@ CompositeCollider2D:
         Y: 25937500
       - X: -200000000
         Y: 25937500
-    - - X: 240000000
-        Y: 30000000
-      - X: 230000000
-        Y: 30000000
-      - X: 230000000
-        Y: 25937500
-      - X: 240000000
-        Y: 25937500
     - - X: -70000000
         Y: 30000000
       - X: -90000000
@@ -43058,6 +43147,14 @@ CompositeCollider2D:
         Y: 25937500
       - X: -70000000
         Y: 25937500
+    - - X: 550000000
+        Y: 20000000
+      - X: 520000000
+        Y: 20000000
+      - X: 520000000
+        Y: 15937500
+      - X: 550000000
+        Y: 15937500
     - - X: 410000000
         Y: 20000000
       - X: 380000000
@@ -43065,14 +43162,6 @@ CompositeCollider2D:
       - X: 380000000
         Y: 15937500
       - X: 410000000
-        Y: 15937500
-    - - X: 260000000
-        Y: 20000000
-      - X: 250000000
-        Y: 20000000
-      - X: 250000000
-        Y: 15937500
-      - X: 260000000
         Y: 15937500
     - - X: 460000000
         Y: 20000000
@@ -43082,14 +43171,6 @@ CompositeCollider2D:
         Y: 15937500
       - X: 460000000
         Y: 15937500
-    - - X: 60000000
-        Y: 20000000
-      - X: 20000000
-        Y: 20000000
-      - X: 20000000
-        Y: 15937500
-      - X: 60000000
-        Y: 15937500
     - - X: -180000000
         Y: 20000000
       - X: -190000000
@@ -43098,30 +43179,14 @@ CompositeCollider2D:
         Y: 15937500
       - X: -180000000
         Y: 15937500
-    - - X: 550000000
+    - - X: 60000000
         Y: 20000000
-      - X: 520000000
+      - X: 20000000
         Y: 20000000
-      - X: 520000000
+      - X: 20000000
         Y: 15937500
-      - X: 550000000
+      - X: 60000000
         Y: 15937500
-    - - X: -220000000
-        Y: 10000000
-      - X: -240000000
-        Y: 10000000
-      - X: -240000000
-        Y: 5937500
-      - X: -220000000
-        Y: 5937500
-    - - X: -150000000
-        Y: 10000000
-      - X: -170000000
-        Y: 10000000
-      - X: -170000000
-        Y: 5937500
-      - X: -150000000
-        Y: 5937500
     - - X: 650000000
         Y: 10000000
       - X: 620000000
@@ -43146,6 +43211,22 @@ CompositeCollider2D:
         Y: 5937500
       - X: 510000000
         Y: 5937500
+    - - X: -220000000
+        Y: 10000000
+      - X: -240000000
+        Y: 10000000
+      - X: -240000000
+        Y: 5937500
+      - X: -220000000
+        Y: 5937500
+    - - X: -150000000
+        Y: 10000000
+      - X: -170000000
+        Y: 10000000
+      - X: -170000000
+        Y: 5937500
+      - X: -150000000
+        Y: 5937500
     - - X: -30000000
         Y: 10000000
       - X: -70000000
@@ -43154,14 +43235,6 @@ CompositeCollider2D:
         Y: 5937500
       - X: -30000000
         Y: 5937500
-    - - X: 440000000
-        Y: 0
-      - X: 420000000
-        Y: 0
-      - X: 420000000
-        Y: -4062500
-      - X: 440000000
-        Y: -4062500
     - - X: 0
         Y: 0
       - X: -30000000
@@ -43169,6 +43242,14 @@ CompositeCollider2D:
       - X: -30000000
         Y: -4062500
       - X: 0
+        Y: -4062500
+    - - X: 440000000
+        Y: 0
+      - X: 420000000
+        Y: 0
+      - X: 420000000
+        Y: -4062500
+      - X: 440000000
         Y: -4062500
     - - X: 680000000
         Y: 0
@@ -43178,14 +43259,6 @@ CompositeCollider2D:
         Y: -4062500
       - X: 680000000
         Y: -4062500
-    - - X: -80000000
-        Y: -10000000
-      - X: -140000000
-        Y: -10000000
-      - X: -140000000
-        Y: -14062500
-      - X: -80000000
-        Y: -14062500
     - - X: 10000000
         Y: -10000000
       - X: 0
@@ -43193,6 +43266,14 @@ CompositeCollider2D:
       - X: 0
         Y: -14062500
       - X: 10000000
+        Y: -14062500
+    - - X: -80000000
+        Y: -10000000
+      - X: -140000000
+        Y: -10000000
+      - X: -140000000
+        Y: -14062500
+      - X: -80000000
         Y: -14062500
     - - X: 420000000
         Y: -20000000
@@ -43202,14 +43283,6 @@ CompositeCollider2D:
         Y: -24062500
       - X: 420000000
         Y: -24062500
-    - - X: 320000000
-        Y: -20000000
-      - X: 310000000
-        Y: -20000000
-      - X: 310000000
-        Y: -24062500
-      - X: 320000000
-        Y: -24062500
     - - X: 660000000
         Y: -20000000
       - X: 630000000
@@ -43218,46 +43291,22 @@ CompositeCollider2D:
         Y: -24062500
       - X: 660000000
         Y: -24062500
-    - - X: 370000000
-        Y: -30000000
-      - X: 360000000
-        Y: -30000000
-      - X: 360000000
-        Y: -34062500
-      - X: 370000000
-        Y: -34062500
     - - X: -140000000
-        Y: -30000000
+        Y: -20000000
       - X: -150000000
-        Y: -30000000
+        Y: -20000000
       - X: -150000000
-        Y: -34062500
+        Y: -24062500
       - X: -140000000
-        Y: -34062500
-    - - X: 630000000
-        Y: -30000000
-      - X: 620000000
-        Y: -30000000
-      - X: 620000000
-        Y: -34062500
-      - X: 630000000
-        Y: -34062500
+        Y: -24062500
     - - X: 30000000
-        Y: -30000000
+        Y: -20000000
       - X: 20000000
-        Y: -30000000
+        Y: -20000000
       - X: 20000000
-        Y: -34062500
+        Y: -24062500
       - X: 30000000
-        Y: -34062500
-    - - X: 300000000
-        Y: -30000000
-      - X: 290000000
-        Y: -30000000
-      - X: 290000000
-        Y: -34062500
-      - X: 300000000
-        Y: -34062500
+        Y: -24062500
   m_CompositePaths:
     m_Paths:
     - - {x: 11.99997, y: 29.59375}
@@ -43456,30 +43505,10 @@ CompositeCollider2D:
       - {x: 17.999971, y: 8}
       - {x: 17, y: 7.9999704}
       - {x: 17.000029, y: 7.5937505}
-    - - {x: 6.9999704, y: 7.5937505}
-      - {x: 6.9999704, y: 8}
-      - {x: 6, y: 7.9999704}
-      - {x: 6.000029, y: 7.5937505}
-    - - {x: -8.00003, y: 7.5937505}
-      - {x: -8.00003, y: 8}
-      - {x: -9, y: 7.9999704}
-      - {x: -8.99997, y: 7.5937505}
-    - - {x: -22.000029, y: 7.5937505}
-      - {x: -22.000029, y: 8}
-      - {x: -23, y: 7.9999704}
-      - {x: -22.999971, y: 7.5937505}
     - - {x: 56.99997, y: 6.59375}
       - {x: 56.99997, y: 7}
       - {x: 56, y: 6.9999704}
       - {x: 56.000034, y: 6.59375}
-    - - {x: 15.999971, y: 6.59375}
-      - {x: 15.999971, y: 7}
-      - {x: 15, y: 6.9999704}
-      - {x: 15.000029, y: 6.59375}
-    - - {x: 23.999971, y: 2.59375}
-      - {x: 23.999971, y: 3}
-      - {x: 23, y: 2.999971}
-      - {x: 23.000029, y: 2.59375}
     - - {x: -7.0000296, y: 2.59375}
       - {x: -7.0000296, y: 3}
       - {x: -9, y: 2.999971}
@@ -43500,10 +43529,6 @@ CompositeCollider2D:
       - {x: 40.999973, y: 2}
       - {x: 38, y: 1.9999708}
       - {x: 38.00003, y: 1.59375}
-    - - {x: 25.999971, y: 1.59375}
-      - {x: 25.999971, y: 2}
-      - {x: 25, y: 1.9999708}
-      - {x: 25.000029, y: 1.59375}
     - - {x: 5.999971, y: 1.59375}
       - {x: 5.999971, y: 2}
       - {x: 2, y: 1.9999708}
@@ -43564,30 +43589,14 @@ CompositeCollider2D:
       - {x: 41.999973, y: -2}
       - {x: 38, y: -2.0000293}
       - {x: 38.00003, y: -2.40625}
-    - - {x: 31.999971, y: -2.40625}
-      - {x: 31.999971, y: -2}
-      - {x: 31, y: -2.0000293}
-      - {x: 31.000029, y: -2.40625}
-    - - {x: 62.99997, y: -3.40625}
-      - {x: 62.99997, y: -3}
-      - {x: 62, y: -3.0000293}
-      - {x: 62.000034, y: -3.40625}
-    - - {x: 36.999973, y: -3.40625}
-      - {x: 36.999973, y: -3}
-      - {x: 36, y: -3.0000293}
-      - {x: 36.00003, y: -3.40625}
-    - - {x: 29.999971, y: -3.40625}
-      - {x: 29.999971, y: -3}
-      - {x: 29, y: -3.0000293}
-      - {x: 29.000029, y: -3.40625}
-    - - {x: 2.999971, y: -3.40625}
-      - {x: 2.999971, y: -3}
-      - {x: 2, y: -3.0000293}
-      - {x: 2.0000293, y: -3.40625}
-    - - {x: -14.000029, y: -3.40625}
-      - {x: -14.000029, y: -3}
-      - {x: -15, y: -3.0000293}
-      - {x: -14.999971, y: -3.40625}
+    - - {x: 2.999971, y: -2.40625}
+      - {x: 2.999971, y: -2}
+      - {x: 2, y: -2.0000293}
+      - {x: 2.0000293, y: -2.40625}
+    - - {x: -14.000029, y: -2.40625}
+      - {x: -14.000029, y: -2}
+      - {x: -15, y: -2.0000293}
+      - {x: -14.999971, y: -2.40625}
   m_VertexDistance: 0.0005
   m_OffsetDistance: 0.00005
   m_UseDelaunayMesh: 0
@@ -43691,5 +43700,10 @@ SceneRoots:
   - {fileID: 806116988}
   - {fileID: 848867755}
   - {fileID: 199674066}
+  - {fileID: 663872374}
+  - {fileID: 1153828474}
+  - {fileID: 953413194}
+  - {fileID: 440406056}
   - {fileID: 1758201489}
+  - {fileID: 534542012}
   - {fileID: 701048931}
