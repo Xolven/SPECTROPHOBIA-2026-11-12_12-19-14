@@ -7,6 +7,7 @@ using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.Analytics;
 using UnityEngine.InputSystem;
+using UnityEngine.SceneManagement;
 
 [RequireComponent(typeof(Rigidbody2D))]
 [RequireComponent(typeof(BoxCollider2D))]
@@ -40,14 +41,15 @@ public class PlatformerMovement : MonoBehaviour
     private bool WallReadyRight;
     private bool WallJumping;
     [Header("Testing Varaibles")]
-    [SerializeField] private int ShardCount;
-    private bool Staired;
-    private Vector2 Mover;
-
-
     [SerializeField] private LayerMask jumpableGround;
     [SerializeField] private TrailRenderer trailrenderer;
     [SerializeField] private LayerMask WallLeft;
+    [Header("Testing, should be 0 unless testing")]
+    [SerializeField] private int ShardCount;
+    private bool Staired;
+    private Vector2 Mover;
+    [Header("Testing, when animation is implimented, put at 1.8")]
+    [SerializeField] private float _ShardAnimationSpeed;
     private bool _Sharboosted;
 
     public float FootstepTimer;
@@ -144,6 +146,16 @@ public class PlatformerMovement : MonoBehaviour
             ShardCount++;
             StartCoroutine(ShardBoostTimer());
         }
+            // winning the game
+        if (collision.gameObject.layer == LayerMask.NameToLayer("Portal"))
+        {
+            if (ShardCount >= 3)
+            {
+                SceneManager.LoadScene("");
+                // get winning scene here
+                Debug.Log("aiushdiaushdiuashd");
+            }
+        }
     }
     // shard boost timer
     private IEnumerator ShardBoostTimer()
@@ -152,7 +164,7 @@ public class PlatformerMovement : MonoBehaviour
         rb2d.linearVelocityX = 0f;
         _Movement = 0f;
         _Cutscene = true;
-        yield return new WaitForSeconds(1.8f);
+        yield return new WaitForSeconds(_ShardAnimationSpeed);
         _Cutscene = false;
         _Sharboosted = true;
         yield return new WaitForSeconds(_ShardboostLength);
