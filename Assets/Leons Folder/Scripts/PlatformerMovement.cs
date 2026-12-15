@@ -45,7 +45,7 @@ public class PlatformerMovement : MonoBehaviour
     [SerializeField] private TrailRenderer trailrenderer;
     [SerializeField] private LayerMask WallLeft;
     [Header("Testing, should be 0 unless testing")]
-    [SerializeField] private int ShardCount;
+    public int ShardCount;
     private bool Staired;
     private Vector2 Mover;
     [Header("Testing, when animation is implimented, put at 1.8")]
