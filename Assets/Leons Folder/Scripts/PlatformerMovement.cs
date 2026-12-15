@@ -323,6 +323,7 @@ public class PlatformerMovement : MonoBehaviour
         rb2d.linearVelocity = new Vector2(direction * dashingPower, 0f);
         trailrenderer.emitting = true;
         yield return new WaitForSeconds(dashingTime);
+        _Movement = 0f;
         trailrenderer.emitting = false;
         rb2d.gravityScale = originalGravity;
         isDashing = false;
