@@ -152,7 +152,7 @@ public class PlatformerMovement : MonoBehaviour
         {
             if (ShardCount >= 4)
             {
-              SceneManager.LoadScene("");
+              SceneManager.LoadScene("Win");
                 // get winning scene here
             }
         }
