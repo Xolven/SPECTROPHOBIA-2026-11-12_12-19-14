@@ -38,7 +38,7 @@ public class ReflektionPath : MonoBehaviour
 
     public Collider2D currentStairs;
     [SerializeField] private LayerMask _PlayerKiller;
-
+   [SerializeField] private bool _TestNoKill;
     private void Wander()
     {
 
@@ -114,7 +114,11 @@ public class ReflektionPath : MonoBehaviour
         // lose the game pt 2
         if (PlayerTouchableDown() || PlayerTouchableLeft() || PlayerTouchableRight() || PlayerTouchableUp())
         {
+            if (_TestNoKill == false)
+            {
             StartCoroutine(DeathTimer());
+
+            }
         }
 
        
