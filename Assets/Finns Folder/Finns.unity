@@ -560,7 +560,7 @@ SpriteRenderer:
   m_Size: {x: 0.16, y: 0.28}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
-  m_WasSpriteAssigned: 1
+  m_WasSpriteAssigned: 0
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
 --- !u!4 &382324914
@@ -1411,7 +1411,7 @@ Animator:
   m_GameObject: {fileID: 2071962040}
   m_Enabled: 1
   m_Avatar: {fileID: 0}
-  m_Controller: {fileID: 9100000, guid: 5dc9e460a5597264ba02965b0ac1831c, type: 2}
+  m_Controller: {fileID: 9100000, guid: 4f2f90f8a95150048ac417596b1f39ce, type: 2}
   m_CullingMode: 0
   m_UpdateMode: 0
   m_ApplyRootMotion: 0
