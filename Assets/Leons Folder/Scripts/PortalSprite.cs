@@ -9,22 +9,23 @@ public class PortalSprite : MonoBehaviour
     [SerializeField] Sprite sharded4;
     void Update()
     {
-        gameObject.GetComponent<SpriteRenderer>().sprite = _Sprite;
+        _Sprite = gameObject.GetComponent<SpriteRenderer>().sprite;
         if (FindAnyObjectByType<PlatformerMovement>().ShardCount == 1)
         {
-            _Sprite = sharded1;
+            gameObject.GetComponent<SpriteRenderer>().sprite = sharded1;
         }
         else if (FindAnyObjectByType<PlatformerMovement>().ShardCount == 2) 
         {
-            _Sprite = sharded2;
+            gameObject.GetComponent<SpriteRenderer>().sprite = sharded2;
         }
         else if (FindAnyObjectByType<PlatformerMovement>().ShardCount == 3)
         {
-            _Sprite = sharded3;
+            gameObject.GetComponent<SpriteRenderer>().sprite = sharded3;
         }
         else if (FindAnyObjectByType<PlatformerMovement>().ShardCount == 4)
         {
-            _Sprite = sharded4;
+            gameObject.GetComponent<SpriteRenderer>().sprite = sharded4;
         }
+        
     }
 }
