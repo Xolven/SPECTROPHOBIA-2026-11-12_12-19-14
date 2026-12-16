@@ -75,23 +75,6 @@ public class PlatformerMovement : MonoBehaviour
         WallJumping = false;
         Staired = false;
     }
-    // touching enemy?
-    private bool EnemyTouchableLeft()
-    {
-        return Physics2D.BoxCast(coll.bounds.center, coll.bounds.size, 0f, Vector2.left, .1f, WallLeft);
-    }
-    private bool EnemyTouchableRight()
-    {
-        return Physics2D.BoxCast(coll.bounds.center, coll.bounds.size, 0f, Vector2.right, .1f, WallLeft);
-    }
-    private bool EnemyTouchableUp()
-    {
-        return Physics2D.BoxCast(coll.bounds.center, coll.bounds.size, 0f, Vector2.up, .1f, WallLeft);
-    }
-    private bool EnemyTouchableDown()
-    {
-        return Physics2D.BoxCast(coll.bounds.center, coll.bounds.size, 0f, Vector2.down, .1f, WallLeft);
-    }
     // move
     void Update()
     {
@@ -105,11 +88,6 @@ public class PlatformerMovement : MonoBehaviour
             JumpS = true;
             WallReadyLeft = true;
             WallReadyRight = true;
-        }
-        // kill player
-       if (EnemyTouchableLeft() || EnemyTouchableRight() || EnemyTouchableUp() || EnemyTouchableDown())
-        {
-            Destroy(gameObject);
         }
     }
 
