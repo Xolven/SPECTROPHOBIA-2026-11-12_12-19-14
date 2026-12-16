@@ -57,6 +57,11 @@ public class PlatformerMovement : MonoBehaviour
     [HideInInspector] public float currentFootstepTimer;
     private bool _Cutscene;
 
+    public Animator animator;
+
+    public SpriteRenderer sprite;
+
+
     void Awake()
        
     {
@@ -69,6 +74,23 @@ public class PlatformerMovement : MonoBehaviour
     {
         WallJumping = false;
         Staired = false;
+    }
+    // touching enemy?
+    private bool EnemyTouchableLeft()
+    {
+        return Physics2D.BoxCast(coll.bounds.center, coll.bounds.size, 0f, Vector2.left, .1f, WallLeft);
+    }
+    private bool EnemyTouchableRight()
+    {
+        return Physics2D.BoxCast(coll.bounds.center, coll.bounds.size, 0f, Vector2.right, .1f, WallLeft);
+    }
+    private bool EnemyTouchableUp()
+    {
+        return Physics2D.BoxCast(coll.bounds.center, coll.bounds.size, 0f, Vector2.up, .1f, WallLeft);
+    }
+    private bool EnemyTouchableDown()
+    {
+        return Physics2D.BoxCast(coll.bounds.center, coll.bounds.size, 0f, Vector2.down, .1f, WallLeft);
     }
     // move
     void Update()
@@ -84,6 +106,11 @@ public class PlatformerMovement : MonoBehaviour
             WallReadyLeft = true;
             WallReadyRight = true;
         }
+        // kill player
+       if (EnemyTouchableLeft() || EnemyTouchableRight() || EnemyTouchableUp() || EnemyTouchableDown())
+        {
+            Destroy(gameObject);
+        }
     }
 
     //walk
@@ -96,19 +123,42 @@ public class PlatformerMovement : MonoBehaviour
             {
                 NormalWalk();
 
+                animator.SetBool("isrunning",true);
+
+                animator.SetBool("isdownstairs", false);
+
+                animator.SetBool("isupstairs", false);
+
             }
             else
             {
                 StairWalk();
+
+                animator.SetBool("isrunning", false);
             }
             // tracking direction
             if (_Movement < 0)
             {
                 direction = -1;
+
+                sprite.flipX = true;
             }
             else if (_Movement > 0)
             {
                 direction = 1;
+
+                sprite.flipX = false;
+            }
+
+            if (IsGrounded())
+            {
+                animator.SetBool("isfalling", true);
+
+            }
+            else
+            {
+                animator.SetBool("isfalling", false);
+
             }
         }
     }
@@ -145,6 +195,7 @@ public class PlatformerMovement : MonoBehaviour
             if (collision.gameObject.layer == LayerMask.NameToLayer("Mirror"))
         {
             ShardCount++;
+            animator.SetTrigger("shard");
             StartCoroutine(ShardBoostTimer());
         }
             // winning the game
@@ -197,6 +248,8 @@ public class PlatformerMovement : MonoBehaviour
             rb2d.linearVelocity = Mover * _StairWalkShards;
             _Movement = Mover.x * movespeed;
         }
+      //if(Mover.y )
+
     }
     // Jump
     public void Jump(InputAction.CallbackContext ctx)
