@@ -1,31 +1,7 @@
 fileFormatVersion: 2
-<<<<<<< HEAD
 guid: 987ef2c4fe49f95438ec413028cfd8c2
-=======
-<<<<<<< HEAD
-guid: 4bd42dcaeb15d8443bd714dfba7af9f9
-=======
-<<<<<<< HEAD
-guid: c4157d20cb5fe8f48a505bde0fb7c9f3
-=======
-guid: 3f5c6dd7c05ddd449bf2504a3d0cab1b
->>>>>>> 3c314c0528f5942b1740183077b3f87c61c66b3a
->>>>>>> a62a91feadfb4b436b80aa58b35740a811de9e45
->>>>>>> 7eb6d3946101db4f044d0756dc0dcc8fef3da48b
 TextureImporter:
-  internalIDToNameTable:
-  - first:
-      213: 1833857917161979602
-    second: shardui5_0
-  - first:
-      213: 4575101581194380028
-    second: shardui5_1
-  - first:
-      213: 193087825824619862
-    second: shardui5_2
-  - first:
-      213: -651050843261218529
-    second: shardui5_3
+  internalIDToNameTable: []
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -58,16 +34,16 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
     wrapV: 1
-    wrapW: 1
+    wrapW: 0
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
-  spriteMode: 2
+  spriteMode: 1
   spriteExtrude: 1
   spriteMeshType: 1
   alignment: 0
@@ -87,16 +63,16 @@ TextureImporter:
   compressionQualitySet: 0
   textureFormatSet: 0
   ignorePngGamma: 0
-  applyGammaDecoding: 0
+  applyGammaDecoding: 1
   swizzle: 50462976
-  cookieLightType: 0
+  cookieLightType: 2
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -109,7 +85,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -122,7 +98,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -135,7 +111,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -145,100 +121,12 @@ TextureImporter:
     forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
-    sprites:
-    - serializedVersion: 2
-      name: shardui5_0
-      rect:
-        serializedVersion: 2
-        x: 10
-        y: 8
-        width: 66
-        height: 88
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 2de3af83f0c237910800000000000000
-      internalID: 1833857917161979602
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: shardui5_1
-      rect:
-        serializedVersion: 2
-        x: 67
-        y: 8
-        width: 81
-        height: 81
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: cf24b6ee5a60e7f30800000000000000
-      internalID: 4575101581194380028
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: shardui5_2
-      rect:
-        serializedVersion: 2
-        x: 148
-        y: 4
-        width: 67
-        height: 103
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 65d9ab4ca5cfda200800000000000000
-      internalID: 193087825824619862
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: shardui5_3
-      rect:
-        serializedVersion: 2
-        x: 205
-        y: 8
-        width: 86
-        height: 117
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: f1152bc15b007f6f0800000000000000
-      internalID: -651050843261218529
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
+    sprites: []
     outline: []
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 5e97eb03825dee720800000000000000
     internalID: 0
     vertices: []
     indices: 
@@ -247,11 +135,7 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable:
-      shardui5_0: 1833857917161979602
-      shardui5_1: 4575101581194380028
-      shardui5_2: 193087825824619862
-      shardui5_3: -651050843261218529
+    nameFileIdTable: {}
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
