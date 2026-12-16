@@ -35,7 +35,7 @@ AnimatorStateTransition:
   m_Name: 
   m_Conditions:
   - m_ConditionMode: 1
-    m_ConditionEvent: isshard
+    m_ConditionEvent: shard
     m_EventTreshold: 0
   m_DstStateMachine: {fileID: 0}
   m_DstState: {fileID: -5216480303199106361}
@@ -224,12 +224,6 @@ AnimatorController:
     m_DefaultInt: 0
     m_DefaultBool: 0
     m_Controller: {fileID: 9100000}
-  - m_Name: isgrounded
-    m_Type: 4
-    m_DefaultFloat: 0
-    m_DefaultInt: 0
-    m_DefaultBool: 0
-    m_Controller: {fileID: 9100000}
   - m_Name: isdownstairs
     m_Type: 4
     m_DefaultFloat: 0
@@ -242,8 +236,8 @@ AnimatorController:
     m_DefaultInt: 0
     m_DefaultBool: 0
     m_Controller: {fileID: 9100000}
-  - m_Name: isshard
-    m_Type: 4
+  - m_Name: shard
+    m_Type: 9
     m_DefaultFloat: 0
     m_DefaultInt: 0
     m_DefaultBool: 0
@@ -371,6 +365,12 @@ AnimatorStateTransition:
   - m_ConditionMode: 1
     m_ConditionEvent: isupstairs
     m_EventTreshold: 0
+<<<<<<< HEAD
+  - m_ConditionMode: 2
+    m_ConditionEvent: isupstairs
+    m_EventTreshold: 0
+=======
+>>>>>>> 39ff3460d919142c4dbbc83e15704e7d05e00e23
   m_DstStateMachine: {fileID: 0}
   m_DstState: {fileID: 7298722564224384530}
   m_Solo: 0

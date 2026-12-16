@@ -1,0 +1,1209 @@
+fileFormatVersion: 2
+guid: 6bd3783426d84d74eb33da74f7199267
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7623252745497785429
+    second: bradleystuff_0
+  - first:
+      213: -4230928155696959587
+    second: bradleystuff_1
+  - first:
+      213: -516769935558036206
+    second: bradleystuff_2
+  - first:
+      213: -808005526445271106
+    second: bradleystuff_3
+  - first:
+      213: 4407679508548258748
+    second: bradleystuff_4
+  - first:
+      213: 6916812485767007150
+    second: bradleystuff_5
+  - first:
+      213: 3535944061944506008
+    second: bradleystuff_6
+  - first:
+      213: 4852526669458333438
+    second: bradleystuff_7
+  - first:
+      213: 5444201790803338023
+    second: bradleystuff_8
+  - first:
+      213: 5084185115139944452
+    second: bradleystuff_9
+  - first:
+      213: 6710122668155740374
+    second: bradleystuff_10
+  - first:
+      213: 4739192368883075929
+    second: bradleystuff_11
+  - first:
+      213: -5896987328991340867
+    second: bradleystuff_12
+  - first:
+      213: 4993983818440490605
+    second: bradleystuff_13
+  - first:
+      213: 39505724345965459
+    second: bradleystuff_14
+  - first:
+      213: 8861106324629801322
+    second: bradleystuff_15
+  - first:
+      213: 2611895588563444207
+    second: bradleystuff_16
+  - first:
+      213: -8581345538020947465
+    second: bradleystuff_17
+  - first:
+      213: -3488424633884248607
+    second: bradleystuff_18
+  - first:
+      213: 8547419455434048991
+    second: bradleystuff_19
+  - first:
+      213: -385270028209108927
+    second: bradleystuff_20
+  - first:
+      213: 4759231788782633483
+    second: bradleystuff_21
+  - first:
+      213: 6544423185014046486
+    second: bradleystuff_22
+  - first:
+      213: 2005941074710244033
+    second: bradleystuff_23
+  - first:
+      213: -7731085235845883640
+    second: bradleystuff_24
+  - first:
+      213: -9168308624532789988
+    second: bradleystuff_25
+  - first:
+      213: 4006793168257362696
+    second: bradleystuff_26
+  - first:
+      213: -2415619121457347511
+    second: bradleystuff_27
+  - first:
+      213: -2116732144879253865
+    second: bradleystuff_28
+  - first:
+      213: -888118194430278167
+    second: bradleystuff_29
+  - first:
+      213: -3290826905107669421
+    second: bradleystuff_30
+  - first:
+      213: -2059541491776535524
+    second: bradleystuff_31
+  - first:
+      213: -2099795564774862513
+    second: bradleystuff_32
+  - first:
+      213: -921361847482297324
+    second: bradleystuff_33
+  - first:
+      213: 2504525114336249841
+    second: bradleystuff_34
+  - first:
+      213: 7835401436643404782
+    second: bradleystuff_35
+  - first:
+      213: 8719610012808717380
+    second: bradleystuff_36
+  - first:
+      213: -6553965316601148498
+    second: bradleystuff_37
+  - first:
+      213: -5178553680861419509
+    second: bradleystuff_38
+  - first:
+      213: -1918643865244067826
+    second: bradleystuff_39
+  - first:
+      213: -2055679513018567472
+    second: bradleystuff_40
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: bradleystuff_0
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 533
+        width: 245
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 554ba687bfb3bc960800000000000000
+      internalID: 7623252745497785429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bradleystuff_1
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 500
+        width: 292
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9feb714249b845c0800000000000000
+      internalID: -4230928155696959587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bradleystuff_2
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 566
+        width: 57
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21536784b7014d8f0800000000000000
+      internalID: -516769935558036206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bradleystuff_3
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 568
+        width: 25
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb75da3314369c4f0800000000000000
+      internalID: -808005526445271106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bradleystuff_4
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 568
+        width: 21
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbb89cef8293b2d30800000000000000
+      internalID: 4407679508548258748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bradleystuff_5
+      rect:
+        serializedVersion: 2
+        x: 745
+        y: 568
+        width: 19
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eab01281f447dff50800000000000000
+      internalID: 6916812485767007150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bradleystuff_6
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 568
+        width: 17
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 896aaddd362321130800000000000000
+      internalID: 3535944061944506008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bradleystuff_7
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 570
+        width: 57
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efe5c2ccb43a75340800000000000000
+      internalID: 4852526669458333438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bradleystuff_8
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 453
+        width: 201
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 723e0622fa0bd8b40800000000000000
+      internalID: 5444201790803338023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bradleystuff_9
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 380
+        width: 240
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 400be30dc67ae8640800000000000000
+      internalID: 5084185115139944452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bradleystuff_10
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 438
+        width: 63
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d028b2d3052f1d50800000000000000
+      internalID: 6710122668155740374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bradleystuff_11
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 434
+        width: 66
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95b8485a95ef4c140800000000000000
+      internalID: 4739192368883075929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bradleystuff_12
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 432
+        width: 66
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db6dd729441b92ea0800000000000000
+      internalID: -5896987328991340867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bradleystuff_13
+      rect:
+        serializedVersion: 2
+        x: 847
+        y: 430
+        width: 70
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6eb138d2d13e4540800000000000000
+      internalID: 4993983818440490605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bradleystuff_14
+      rect:
+        serializedVersion: 2
+        x: 917
+        y: 434
+        width: 78
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39b5c3a3f3a5c8000800000000000000
+      internalID: 39505724345965459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bradleystuff_15
+      rect:
+        serializedVersion: 2
+        x: 996
+        y: 430
+        width: 69
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a69c68c0149f8fa70800000000000000
+      internalID: 8861106324629801322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bradleystuff_16
+      rect:
+        serializedVersion: 2
+        x: 1074
+        y: 432
+        width: 66
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe1ebba03315f3420800000000000000
+      internalID: 2611895588563444207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bradleystuff_17
+      rect:
+        serializedVersion: 2
+        x: 1150
+        y: 434
+        width: 66
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f9c067f2bfe8e880800000000000000
+      internalID: -8581345538020947465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bradleystuff_18
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 370
+        width: 143
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e57b972740a69fc0800000000000000
+      internalID: -3488424633884248607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bradleystuff_19
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 379
+        width: 29
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd5c86365b88e9670800000000000000
+      internalID: 8547419455434048991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bradleystuff_20
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 373
+        width: 64
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 148cdf953fe37aaf0800000000000000
+      internalID: -385270028209108927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bradleystuff_21
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 373
+        width: 106
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b02c22ea8103c0240800000000000000
+      internalID: 4759231788782633483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bradleystuff_22
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 375
+        width: 32
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61fb792863672da50800000000000000
+      internalID: 6544423185014046486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bradleystuff_23
+      rect:
+        serializedVersion: 2
+        x: 885
+        y: 375
+        width: 34
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ca287e87c886db10800000000000000
+      internalID: 2005941074710244033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bradleystuff_24
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 375
+        width: 34
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 809932560faa5b490800000000000000
+      internalID: -7731085235845883640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bradleystuff_25
+      rect:
+        serializedVersion: 2
+        x: 964
+        y: 370
+        width: 106
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c15a29bb1ef93c080800000000000000
+      internalID: -9168308624532789988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bradleystuff_26
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 373
+        width: 55
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80b217a582dfa9730800000000000000
+      internalID: 4006793168257362696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bradleystuff_27
+      rect:
+        serializedVersion: 2
+        x: 1142
+        y: 375
+        width: 32
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 944c4e0253ff97ed0800000000000000
+      internalID: -2415619121457347511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bradleystuff_28
+      rect:
+        serializedVersion: 2
+        x: 1170
+        y: 366
+        width: 86
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79642d3445bdf92e0800000000000000
+      internalID: -2116732144879253865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bradleystuff_29
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 286
+        width: 161
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e50c662535cca3f0800000000000000
+      internalID: -888118194430278167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bradleystuff_30
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 287
+        width: 214
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35e52c78d52a452d0800000000000000
+      internalID: -3290826905107669421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bradleystuff_31
+      rect:
+        serializedVersion: 2
+        x: 637
+        y: 309
+        width: 64
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c144b76dce90b63e0800000000000000
+      internalID: -2059541491776535524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bradleystuff_32
+      rect:
+        serializedVersion: 2
+        x: 709
+        y: 307
+        width: 132
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4157ac1f070cd2e0800000000000000
+      internalID: -2099795564774862513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bradleystuff_33
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 204
+        width: 61
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4145833084aa633f0800000000000000
+      internalID: -921361847482297324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bradleystuff_34
+      rect:
+        serializedVersion: 2
+        x: 951
+        y: 204
+        width: 66
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f78e0b625cd1c220800000000000000
+      internalID: 2504525114336249841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bradleystuff_35
+      rect:
+        serializedVersion: 2
+        x: 1013
+        y: 204
+        width: 141
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eeb27b7c710fcbc60800000000000000
+      internalID: 7835401436643404782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bradleystuff_36
+      rect:
+        serializedVersion: 2
+        x: 1219
+        y: 204
+        width: 61
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4442761bb17420970800000000000000
+      internalID: 8719610012808717380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bradleystuff_37
+      rect:
+        serializedVersion: 2
+        x: 1290
+        y: 204
+        width: 56
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eab02c9d443ab05a0800000000000000
+      internalID: -6553965316601148498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bradleystuff_38
+      rect:
+        serializedVersion: 2
+        x: 637
+        y: 283
+        width: 182
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b08a6f94dd41228b0800000000000000
+      internalID: -5178553680861419509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bradleystuff_39
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 204
+        width: 59
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0815a9e19b9f55e0800000000000000
+      internalID: -1918643865244067826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bradleystuff_40
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 206
+        width: 177
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d4fa76df52c873e0800000000000000
+      internalID: -2055679513018567472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      bradleystuff_0: 7623252745497785429
+      bradleystuff_1: -4230928155696959587
+      bradleystuff_10: 6710122668155740374
+      bradleystuff_11: 4739192368883075929
+      bradleystuff_12: -5896987328991340867
+      bradleystuff_13: 4993983818440490605
+      bradleystuff_14: 39505724345965459
+      bradleystuff_15: 8861106324629801322
+      bradleystuff_16: 2611895588563444207
+      bradleystuff_17: -8581345538020947465
+      bradleystuff_18: -3488424633884248607
+      bradleystuff_19: 8547419455434048991
+      bradleystuff_2: -516769935558036206
+      bradleystuff_20: -385270028209108927
+      bradleystuff_21: 4759231788782633483
+      bradleystuff_22: 6544423185014046486
+      bradleystuff_23: 2005941074710244033
+      bradleystuff_24: -7731085235845883640
+      bradleystuff_25: -9168308624532789988
+      bradleystuff_26: 4006793168257362696
+      bradleystuff_27: -2415619121457347511
+      bradleystuff_28: -2116732144879253865
+      bradleystuff_29: -888118194430278167
+      bradleystuff_3: -808005526445271106
+      bradleystuff_30: -3290826905107669421
+      bradleystuff_31: -2059541491776535524
+      bradleystuff_32: -2099795564774862513
+      bradleystuff_33: -921361847482297324
+      bradleystuff_34: 2504525114336249841
+      bradleystuff_35: 7835401436643404782
+      bradleystuff_36: 8719610012808717380
+      bradleystuff_37: -6553965316601148498
+      bradleystuff_38: -5178553680861419509
+      bradleystuff_39: -1918643865244067826
+      bradleystuff_4: 4407679508548258748
+      bradleystuff_40: -2055679513018567472
+      bradleystuff_5: 6916812485767007150
+      bradleystuff_6: 3535944061944506008
+      bradleystuff_7: 4852526669458333438
+      bradleystuff_8: 5444201790803338023
+      bradleystuff_9: 5084185115139944452
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
