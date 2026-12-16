@@ -107,20 +107,16 @@ public class PlatformerMovement : MonoBehaviour
             JumpS = true;
             WallReadyLeft = true;
             WallReadyRight = true;
-<<<<<<< HEAD
-            if (EnemyTouchableLeft() || EnemyTouchableRight() || EnemyTouchableUp() || EnemyTouchableDown())
-            {
-                Destroy(gameObject);
-            }
-
-=======
             animator.SetBool("isfalling", false);
         }
         else
         {
 
             animator.SetBool("isfalling", true);
->>>>>>> 5a9a3b99b11e8e49c0cf7860eb1afdd55d060be6
+            if (EnemyTouchableLeft() || EnemyTouchableRight() || EnemyTouchableUp() || EnemyTouchableDown())
+            {
+                Destroy(gameObject);
+            }
         }
     }
 
