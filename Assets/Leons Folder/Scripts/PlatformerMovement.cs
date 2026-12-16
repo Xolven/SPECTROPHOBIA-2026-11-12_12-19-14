@@ -95,6 +95,8 @@ public class PlatformerMovement : MonoBehaviour
     // move
     void Update()
     {
+        IsGrounded();
+
         if (isDashing == true || WallJumping == true || Staired == true || _Cutscene == true)
             return;
         {
@@ -105,11 +107,20 @@ public class PlatformerMovement : MonoBehaviour
             JumpS = true;
             WallReadyLeft = true;
             WallReadyRight = true;
+<<<<<<< HEAD
             if (EnemyTouchableLeft() || EnemyTouchableRight() || EnemyTouchableUp() || EnemyTouchableDown())
             {
                 Destroy(gameObject);
             }
 
+=======
+            animator.SetBool("isfalling", false);
+        }
+        else
+        {
+
+            animator.SetBool("isfalling", true);
+>>>>>>> 5a9a3b99b11e8e49c0cf7860eb1afdd55d060be6
         }
     }
 
@@ -123,7 +134,18 @@ public class PlatformerMovement : MonoBehaviour
             {
                 NormalWalk();
 
-                animator.SetBool("isrunning",true);
+                if(Mover.x > 0 || Mover.x < 0)
+                {
+                    animator.SetBool("isrunning", true);
+
+
+                }
+                else
+                {
+                    animator.SetBool("isrunning", false);
+
+
+                }
 
                 animator.SetBool("isdownstairs", false);
 
@@ -152,12 +174,12 @@ public class PlatformerMovement : MonoBehaviour
 
             if (IsGrounded())
             {
-                animator.SetBool("isfalling", true);
-
+                animator.SetBool("isfalling", false);
+                
             }
             else
             {
-                animator.SetBool("isfalling", false);
+                animator.SetBool("isfalling", true);
 
             }
         }
@@ -242,13 +264,27 @@ public class PlatformerMovement : MonoBehaviour
         {
             rb2d.linearVelocity = Mover * _StairWalkNoshards;
             _Movement = Mover.x * movespeed;
+
+
         }
         else if (ShardCount >= 1)
         {
             rb2d.linearVelocity = Mover * _StairWalkShards;
             _Movement = Mover.x * movespeed;
         }
-      //if(Mover.y )
+     if(Mover.y > 0)
+        {
+
+            animator.SetBool("isupstairs", true);
+
+            animator.SetBool("isdownstairs", false);
+        }
+     
+     else if (Mover.y < 0)
+        {
+            animator.SetBool("isdownstairs", true);
+            animator.SetBool("isupstairs", false);
+        }
 
     }
     // Jump
