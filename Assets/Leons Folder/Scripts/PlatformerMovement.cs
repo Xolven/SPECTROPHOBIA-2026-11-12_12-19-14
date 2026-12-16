@@ -44,6 +44,7 @@ public class PlatformerMovement : MonoBehaviour
     [SerializeField] private LayerMask jumpableGround;
     [SerializeField] private TrailRenderer trailrenderer;
     [SerializeField] private LayerMask WallLeft;
+    [SerializeField] private LayerMask BadGuy;
     [Header("Testing, should be 0 unless testing")]
     public int ShardCount;
     private bool Staired;
@@ -78,19 +79,19 @@ public class PlatformerMovement : MonoBehaviour
     // touching enemy?
     private bool EnemyTouchableLeft()
     {
-        return Physics2D.BoxCast(coll.bounds.center, coll.bounds.size, 0f, Vector2.left, .1f, WallLeft);
+        return Physics2D.BoxCast(coll.bounds.center, coll.bounds.size, 0f, Vector2.left, .1f, BadGuy);
     }
     private bool EnemyTouchableRight()
     {
-        return Physics2D.BoxCast(coll.bounds.center, coll.bounds.size, 0f, Vector2.right, .1f, WallLeft);
+        return Physics2D.BoxCast(coll.bounds.center, coll.bounds.size, 0f, Vector2.right, .1f, BadGuy);
     }
     private bool EnemyTouchableUp()
     {
-        return Physics2D.BoxCast(coll.bounds.center, coll.bounds.size, 0f, Vector2.up, .1f, WallLeft);
+        return Physics2D.BoxCast(coll.bounds.center, coll.bounds.size, 0f, Vector2.up, .1f, BadGuy);
     }
     private bool EnemyTouchableDown()
     {
-        return Physics2D.BoxCast(coll.bounds.center, coll.bounds.size, 0f, Vector2.down, .1f, WallLeft);
+        return Physics2D.BoxCast(coll.bounds.center, coll.bounds.size, 0f, Vector2.down, .1f, BadGuy);
     }
     // move
     void Update()
