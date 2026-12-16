@@ -37,9 +37,6 @@ AnimatorStateTransition:
   - m_ConditionMode: 1
     m_ConditionEvent: isshard
     m_EventTreshold: 0
-  - m_ConditionMode: 2
-    m_ConditionEvent: isshard
-    m_EventTreshold: 0
   m_DstStateMachine: {fileID: 0}
   m_DstState: {fileID: -5216480303199106361}
   m_Solo: 0
@@ -141,9 +138,6 @@ AnimatorStateTransition:
   m_Name: 
   m_Conditions:
   - m_ConditionMode: 1
-    m_ConditionEvent: isdownstairs
-    m_EventTreshold: 0
-  - m_ConditionMode: 2
     m_ConditionEvent: isdownstairs
     m_EventTreshold: 0
   m_DstStateMachine: {fileID: 0}
@@ -377,9 +371,12 @@ AnimatorStateTransition:
   - m_ConditionMode: 1
     m_ConditionEvent: isupstairs
     m_EventTreshold: 0
+<<<<<<< HEAD
   - m_ConditionMode: 2
     m_ConditionEvent: isupstairs
     m_EventTreshold: 0
+=======
+>>>>>>> 39ff3460d919142c4dbbc83e15704e7d05e00e23
   m_DstStateMachine: {fileID: 0}
   m_DstState: {fileID: 7298722564224384530}
   m_Solo: 0
@@ -405,9 +402,6 @@ AnimatorStateTransition:
   - m_ConditionMode: 1
     m_ConditionEvent: isrunning
     m_EventTreshold: 1
-  - m_ConditionMode: 2
-    m_ConditionEvent: isrunning
-    m_EventTreshold: 0
   m_DstStateMachine: {fileID: 0}
   m_DstState: {fileID: -6200405281775909720}
   m_Solo: 0
@@ -479,9 +473,6 @@ AnimatorStateTransition:
   m_Name: 
   m_Conditions:
   - m_ConditionMode: 1
-    m_ConditionEvent: isfalling
-    m_EventTreshold: 0
-  - m_ConditionMode: 2
     m_ConditionEvent: isfalling
     m_EventTreshold: 0
   m_DstStateMachine: {fileID: 0}
