@@ -1,19 +1,10 @@
 fileFormatVersion: 2
-guid: 7d04196f23e8db34c917e296cdc34a9a
+guid: d41b27ff257590947b12885093a83429
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -3777086533168115981
-    second: Dash_SFX_0
-  - first:
-      213: 8827642938577171520
-    second: Dash_SFX_1
-  - first:
-      213: 8755509232717285710
-    second: Dash_SFX_2
-  - first:
-      213: -7325705677681139970
-    second: Dash_SFX_3
+      213: -5286562324071489413
+    second: whitestairs_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -46,7 +37,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -60,7 +51,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -84,7 +75,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -135,89 +126,23 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Dash_SFX_0
+      name: whitestairs_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 18
-        height: 25
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 3fe4a985fc7159bc0800000000000000
-      internalID: -3777086533168115981
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Dash_SFX_1
-      rect:
-        serializedVersion: 2
-        x: 15
-        y: 0
-        width: 18
-        height: 25
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 044b0e55b76128a70800000000000000
-      internalID: 8827642938577171520
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Dash_SFX_2
-      rect:
-        serializedVersion: 2
-        x: 30
-        y: 0
-        width: 18
-        height: 25
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: e4944cb2241d18970800000000000000
-      internalID: 8755509232717285710
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Dash_SFX_3
-      rect:
-        serializedVersion: 2
-        x: 45
-        y: 0
-        width: 15
-        height: 25
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: efed0c8df7dd55a90800000000000000
-      internalID: -7325705677681139970
+      spriteID: b7061ce539b52a6b0800000000000000
+      internalID: -5286562324071489413
       vertices: []
       indices: 
       edges: []
@@ -226,7 +151,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 24562288cb9eacc4c92096e1b97fab66
     internalID: 0
     vertices: []
     indices: 
@@ -234,12 +159,11 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":32.0,"y":32.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      Dash_SFX_0: -3777086533168115981
-      Dash_SFX_1: 8827642938577171520
-      Dash_SFX_2: 8755509232717285710
-      Dash_SFX_3: -7325705677681139970
+      whitestairs_0: -5286562324071489413
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
