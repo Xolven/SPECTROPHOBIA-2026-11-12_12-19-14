@@ -92,6 +92,9 @@ TextureImporter:
   - first:
       213: -3366619468281172678
     second: ArtistGalleryR_29
+  - first:
+      213: 2678644614486203244
+    second: ArtistGalleryR_30
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -414,10 +417,10 @@ TextureImporter:
       name: ArtistGalleryR_9
       rect:
         serializedVersion: 2
-        x: 3040
-        y: 521
-        width: 316
-        height: 630
+        x: 3029
+        y: 1076
+        width: 792
+        height: 446
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -436,10 +439,10 @@ TextureImporter:
       name: ArtistGalleryR_10
       rect:
         serializedVersion: 2
-        x: 3427
-        y: 726
-        width: 362
-        height: 637
+        x: 2720
+        y: 914
+        width: 250
+        height: 127
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -458,10 +461,10 @@ TextureImporter:
       name: ArtistGalleryR_11
       rect:
         serializedVersion: 2
-        x: 2720
-        y: 914
-        width: 250
-        height: 127
+        x: 3282
+        y: 744
+        width: 558
+        height: 315
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -612,10 +615,10 @@ TextureImporter:
       name: ArtistGalleryR_18
       rect:
         serializedVersion: 2
-        x: 3430
-        y: 387
-        width: 327
-        height: 316
+        x: 3110
+        y: 423
+        width: 213
+        height: 424
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -634,10 +637,10 @@ TextureImporter:
       name: ArtistGalleryR_19
       rect:
         serializedVersion: 2
-        x: 2001
-        y: 48
-        width: 261
-        height: 501
+        x: 3430
+        y: 387
+        width: 327
+        height: 316
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -656,10 +659,10 @@ TextureImporter:
       name: ArtistGalleryR_20
       rect:
         serializedVersion: 2
-        x: 2297
-        y: 130
-        width: 117
-        height: 232
+        x: 2001
+        y: 48
+        width: 261
+        height: 501
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -678,9 +681,9 @@ TextureImporter:
       name: ArtistGalleryR_21
       rect:
         serializedVersion: 2
-        x: 2480
+        x: 2297
         y: 130
-        width: 116
+        width: 117
         height: 232
       alignment: 0
       pivot: {x: 0, y: 0}
@@ -700,9 +703,9 @@ TextureImporter:
       name: ArtistGalleryR_22
       rect:
         serializedVersion: 2
-        x: 2662
+        x: 2480
         y: 130
-        width: 117
+        width: 116
         height: 232
       alignment: 0
       pivot: {x: 0, y: 0}
@@ -722,10 +725,10 @@ TextureImporter:
       name: ArtistGalleryR_23
       rect:
         serializedVersion: 2
-        x: 2817
-        y: 23
-        width: 197
-        height: 368
+        x: 2662
+        y: 130
+        width: 117
+        height: 232
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -744,10 +747,10 @@ TextureImporter:
       name: ArtistGalleryR_24
       rect:
         serializedVersion: 2
-        x: 3065
+        x: 2817
         y: 23
-        width: 195
-        height: 364
+        width: 197
+        height: 368
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -766,10 +769,10 @@ TextureImporter:
       name: ArtistGalleryR_25
       rect:
         serializedVersion: 2
-        x: 3438
-        y: 221
-        width: 48
-        height: 155
+        x: 3065
+        y: 23
+        width: 195
+        height: 364
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -788,10 +791,10 @@ TextureImporter:
       name: ArtistGalleryR_26
       rect:
         serializedVersion: 2
-        x: 3514
-        y: 237
-        width: 170
-        height: 78
+        x: 3438
+        y: 221
+        width: 48
+        height: 155
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -810,10 +813,10 @@ TextureImporter:
       name: ArtistGalleryR_27
       rect:
         serializedVersion: 2
-        x: 1886
-        y: 72
-        width: 122
-        height: 95
+        x: 3514
+        y: 237
+        width: 170
+        height: 78
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -832,10 +835,10 @@ TextureImporter:
       name: ArtistGalleryR_28
       rect:
         serializedVersion: 2
-        x: 3298
-        y: 94
-        width: 82
-        height: 112
+        x: 1886
+        y: 72
+        width: 122
+        height: 95
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -854,6 +857,28 @@ TextureImporter:
       name: ArtistGalleryR_29
       rect:
         serializedVersion: 2
+        x: 3298
+        y: 94
+        width: 82
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3daf234e6d5741d0800000000000000
+      internalID: -3366619468281172678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArtistGalleryR_30
+      rect:
+        serializedVersion: 2
         x: 3378
         y: 24
         width: 122
@@ -866,8 +891,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: a3daf234e6d5741d0800000000000000
-      internalID: -3366619468281172678
+      spriteID: c6b96f5b5157c2520800000000000000
+      internalID: 2678644614486203244
       vertices: []
       indices: 
       edges: []
@@ -910,6 +935,7 @@ TextureImporter:
       ArtistGalleryR_28: 9133698258654665343
       ArtistGalleryR_29: -3366619468281172678
       ArtistGalleryR_3: 5155798898072977678
+      ArtistGalleryR_30: 2678644614486203244
       ArtistGalleryR_4: 1370212306737251252
       ArtistGalleryR_5: 6170529509654996754
       ArtistGalleryR_6: 4623992426371227786
