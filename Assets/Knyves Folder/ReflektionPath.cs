@@ -35,10 +35,12 @@ public class ReflektionPath : MonoBehaviour
 
     public IAstarAI AI;
     private Rigidbody2D Rb;
+    private Animator Anim;
 
     public Collider2D currentStairs;
     [SerializeField] private LayerMask _PlayerKiller;
    [SerializeField] private bool _TestNoKill;
+    private SpriteRenderer Rend;
     private void Wander()
     {
 
@@ -102,6 +104,8 @@ public class ReflektionPath : MonoBehaviour
         
         CurrentWanderPos = wandwe[Random.Range(0, wandwe.Length)];
         AI.destination = CurrentWanderPos.transform.position;
+        Anim = GetComponentInChildren<Animator>();
+        Rend = GetComponentInChildren<SpriteRenderer>();
     }
     private void Start()
     {
@@ -116,8 +120,12 @@ public class ReflektionPath : MonoBehaviour
         {
             if (_TestNoKill == false)
             {
-            StartCoroutine(DeathTimer());
-
+                Anim.SetBool("DIE", true);
+                StartCoroutine(DeathTimer());
+            }
+            else if (_TestNoKill == true)
+            {
+                Anim.SetBool("DIE", true);
             }
         }
 
@@ -142,6 +150,14 @@ public class ReflektionPath : MonoBehaviour
         if (AI is not null && AI.hasPath)
         {
             Rb.linearVelocityX = Mathf.Sign(AI.destination.x - AI.position.x) * AI.maxSpeed;
+            if (Rb.linearVelocityX < 0)
+            {
+                Rend.flipX = true;
+            }
+            else if (Rb.linearVelocityX > 0)
+            {
+                Rend.flipX = false;
+            }
         }
 
         if (ShouldTrackPlayer())
