@@ -290,7 +290,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 1.4000015, y: -9}
+  m_AnchoredPosition: {x: 1.3999939, y: -9}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &740245162
@@ -315,8 +315,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: "Click for asset gallery \n\nO(^_^)O  "
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 1ae9f00884a9124439378b3a60d93278, type: 2}
-  m_sharedMaterial: {fileID: 5816307360943301521, guid: 1ae9f00884a9124439378b3a60d93278, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -425,9 +425,9 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 1814027341}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 449, y: 247}
+  m_AnchorMin: {x: 1, y: 1}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: -156, y: 123}
   m_SizeDelta: {x: 549.37, y: 217.75}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &747408613
@@ -452,8 +452,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: "\n CLICK ANYWHERE TO CLOSE"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 1ae9f00884a9124439378b3a60d93278, type: 2}
-  m_sharedMaterial: {fileID: 5816307360943301521, guid: 1ae9f00884a9124439378b3a60d93278, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -477,8 +477,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 31
-  m_fontSizeBase: 31
+  m_fontSize: 25
+  m_fontSizeBase: 25
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -516,7 +516,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 0, y: 173.775, z: 144.093, w: 114.22357}
+  m_margin: {x: 139.99344, y: 173.775, z: 144.093, w: 114.22357}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -564,10 +564,10 @@ RectTransform:
   - {fileID: 740245161}
   m_Father: {fileID: 1814027341}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 384.88, y: -113.43}
-  m_SizeDelta: {x: 255.51, y: 226.87}
+  m_AnchorMin: {x: 1, y: 0}
+  m_AnchorMax: {x: 1, y: 0}
+  m_AnchoredPosition: {x: -132, y: 136}
+  m_SizeDelta: {x: 255.51001, y: 226.87}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &778057343
 MonoBehaviour:
@@ -695,10 +695,10 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 1814027341}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -336, y: 90}
-  m_SizeDelta: {x: 585.7489, y: 218.8561}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 253, y: -106}
+  m_SizeDelta: {x: 585.7489, y: 218.85608}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &806236771
 MonoBehaviour:
@@ -725,8 +725,8 @@ MonoBehaviour:
     \nFinn Lange (music, SFX, title and credits)\n\n Leon Felver (player movement)\n\n
     Knyves Inge (monster movement) "
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 1ae9f00884a9124439378b3a60d93278, type: 2}
-  m_sharedMaterial: {fileID: 5816307360943301521, guid: 1ae9f00884a9124439378b3a60d93278, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -750,8 +750,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 23
-  m_fontSizeBase: 23
+  m_fontSize: 26
+  m_fontSizeBase: 26
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -833,7 +833,7 @@ AudioSource:
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 8300000, guid: 1607995897be2d14f9fa914608642591, type: 3}
   m_PlayOnAwake: 1
-  m_Volume: 1
+  m_Volume: 0.632
   m_Pitch: 1
   Loop: 1
   Mute: 0
@@ -1039,14 +1039,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 1, g: 0.3254717, b: 0.3254717, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -6695950386315148514, guid: 400751c58da42db4ca3186c7ad8f9095, type: 3}
+  m_Sprite: {fileID: -4364034832326165938, guid: 9bcc9cb373bb2e647a0ad66595e5388a, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -1192,7 +1192,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0cd44c1031e13a943bb63640046fad76, type: 3}
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.CanvasScaler
-  m_UiScaleMode: 0
+  m_UiScaleMode: 1
   m_ReferencePixelsPerUnit: 100
   m_ScaleFactor: 1
   m_ReferenceResolution: {x: 800, y: 600}

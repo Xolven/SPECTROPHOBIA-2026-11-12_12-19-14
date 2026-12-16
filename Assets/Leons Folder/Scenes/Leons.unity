@@ -2095,7 +2095,23 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 357031261137514828, guid: ae1f817e8c0099c4499456bdcfb51efe, type: 3}
       propertyPath: m_Name
-      value: Circle (4)
+      value: Portal
+      objectReference: {fileID: 0}
+    - target: {fileID: 3509620667938586604, guid: ae1f817e8c0099c4499456bdcfb51efe, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 6328827168713128093, guid: 6438d792f4334e74bb610fd429ef1caa, type: 3}
+    - target: {fileID: 3509620667938586604, guid: ae1f817e8c0099c4499456bdcfb51efe, type: 3}
+      propertyPath: m_Color.b
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3509620667938586604, guid: ae1f817e8c0099c4499456bdcfb51efe, type: 3}
+      propertyPath: m_Color.g
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3509620667938586604, guid: ae1f817e8c0099c4499456bdcfb51efe, type: 3}
+      propertyPath: m_Color.r
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 3748330646663534001, guid: ae1f817e8c0099c4499456bdcfb51efe, type: 3}
       propertyPath: m_LocalPosition.x
@@ -2140,8 +2156,53 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 357031261137514828, guid: ae1f817e8c0099c4499456bdcfb51efe, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8183628793254970851}
+    - targetCorrespondingSourceObject: {fileID: 357031261137514828, guid: ae1f817e8c0099c4499456bdcfb51efe, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8183628793254970852}
   m_SourcePrefab: {fileID: 100100000, guid: ae1f817e8c0099c4499456bdcfb51efe, type: 3}
+--- !u!1 &8183628793254970850 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 357031261137514828, guid: ae1f817e8c0099c4499456bdcfb51efe, type: 3}
+  m_PrefabInstance: {fileID: 8183628793254970849}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &8183628793254970851
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8183628793254970850}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 40d3b3616ccf6e44aa155cfe681ee082, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PortalSpireChanger
+  Portal1: {fileID: 0}
+  Portal2: {fileID: 0}
+  Portal3: {fileID: 0}
+  Portal4: {fileID: 0}
+  TestPortalSprite: {fileID: 0}
+--- !u!114 &8183628793254970852
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8183628793254970850}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0c4dca8b085b6d544bd1033f889dc070, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PortalSprite
+  _Sprite: {fileID: 6328827168713128093, guid: 6438d792f4334e74bb610fd429ef1caa, type: 3}
+  sharded1: {fileID: 1138020688, guid: 6438d792f4334e74bb610fd429ef1caa, type: 3}
+  sharded2: {fileID: -1139316071, guid: 6438d792f4334e74bb610fd429ef1caa, type: 3}
+  sharded3: {fileID: -1658872056, guid: 6438d792f4334e74bb610fd429ef1caa, type: 3}
+  sharded4: {fileID: -1061159617, guid: 6438d792f4334e74bb610fd429ef1caa, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

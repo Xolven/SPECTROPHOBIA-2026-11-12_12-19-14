@@ -45,7 +45,7 @@ public class PlatformerMovement : MonoBehaviour
     [SerializeField] private TrailRenderer trailrenderer;
     [SerializeField] private LayerMask WallLeft;
     [Header("Testing, should be 0 unless testing")]
-    [SerializeField] private int ShardCount;
+    public int ShardCount;
     private bool Staired;
     private Vector2 Mover;
     [Header("Testing, when animation is implimented, put at 1.8")]
@@ -152,7 +152,7 @@ public class PlatformerMovement : MonoBehaviour
         {
             if (ShardCount >= 4)
             {
-              SceneManager.LoadScene("");
+              SceneManager.LoadScene("Win");
                 // get winning scene here
             }
         }
@@ -323,6 +323,7 @@ public class PlatformerMovement : MonoBehaviour
         rb2d.linearVelocity = new Vector2(direction * dashingPower, 0f);
         trailrenderer.emitting = true;
         yield return new WaitForSeconds(dashingTime);
+        _Movement = 0f;
         trailrenderer.emitting = false;
         rb2d.gravityScale = originalGravity;
         isDashing = false;
