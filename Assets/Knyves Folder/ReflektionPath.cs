@@ -17,7 +17,7 @@ public class ReflektionPath : MonoBehaviour
     }
     [SerializeField] private LayerMask stair;
     public State currentState;
-    private GameObject player;
+    public GameObject player;
     public float Maxdistance;
     public float distanceToGoal;
     public LayerMask blockinglayer;
@@ -121,6 +121,7 @@ public class ReflektionPath : MonoBehaviour
             if (_TestNoKill == false)
             {
                 Anim.SetBool("DIE", true);
+                Destroy(player);
                 StartCoroutine(DeathTimer());
             }
             else if (_TestNoKill == true)
