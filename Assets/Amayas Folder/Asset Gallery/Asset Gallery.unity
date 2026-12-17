@@ -136,7 +136,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &275469474
 RectTransform:
   m_ObjectHideFlags: 0
@@ -146,8 +146,13 @@ RectTransform:
   m_GameObject: {fileID: 275469473}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
+<<<<<<< HEAD
   m_LocalScale: {x: 0.85, y: 0.85, z: 0.85}
   m_ConstrainProportionsScale: 1
+=======
+  m_LocalScale: {x: 0.8409, y: 0.8409, z: 0.8409}
+  m_ConstrainProportionsScale: 0
+>>>>>>> 2a62e5903b68eaf649919a184e5c728f1a7ed31d
   m_Children: []
   m_Father: {fileID: 673250853}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -176,7 +181,11 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
+<<<<<<< HEAD
   m_Sprite: {fileID: 5935385699896537041, guid: 65245a932a0cf4e45b1c165fecff749d, type: 3}
+=======
+  m_Sprite: {fileID: 21300000, guid: 65245a932a0cf4e45b1c165fecff749d, type: 3}
+>>>>>>> 2a62e5903b68eaf649919a184e5c728f1a7ed31d
   m_Type: 0
   m_PreserveAspect: 1
   m_FillCenter: 1
@@ -341,14 +350,23 @@ RectTransform:
   m_GameObject: {fileID: 508664940}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
+<<<<<<< HEAD
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 1
+=======
+  m_LocalScale: {x: 0.86742, y: 0.86728454, z: 0.86742}
+  m_ConstrainProportionsScale: 0
+>>>>>>> 2a62e5903b68eaf649919a184e5c728f1a7ed31d
   m_Children: []
   m_Father: {fileID: 673250853}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
+<<<<<<< HEAD
   m_AnchoredPosition: {x: 37, y: -33}
+=======
+  m_AnchoredPosition: {x: 57, y: -26}
+>>>>>>> 2a62e5903b68eaf649919a184e5c728f1a7ed31d
   m_SizeDelta: {x: 950, y: 454.56}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &508664942
@@ -949,7 +967,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1232077553
 RectTransform:
   m_ObjectHideFlags: 0

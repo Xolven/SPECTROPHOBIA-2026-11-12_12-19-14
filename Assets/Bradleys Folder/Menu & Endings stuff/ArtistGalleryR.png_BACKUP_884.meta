@@ -1,0 +1,265 @@
+fileFormatVersion: 2
+guid: 65245a932a0cf4e45b1c165fecff749d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5935385699896537041
+    second: ArtistGalleryR_0
+  - first:
+      213: 7586343670610656445
+    second: ArtistGalleryR_1
+  - first:
+      213: -3765289443241823806
+    second: ArtistGalleryR_2
+  - first:
+      213: 5155798898072977678
+    second: ArtistGalleryR_3
+  - first:
+      213: 1370212306737251252
+    second: ArtistGalleryR_4
+  - first:
+      213: 6170529509654996754
+    second: ArtistGalleryR_5
+  - first:
+      213: 4623992426371227786
+    second: ArtistGalleryR_6
+  - first:
+      213: 150872767568111906
+    second: ArtistGalleryR_7
+  - first:
+      213: -6678861819490823124
+    second: ArtistGalleryR_8
+  - first:
+      213: 6383419443879517660
+    second: ArtistGalleryR_9
+  - first:
+      213: 5043036002849989248
+    second: ArtistGalleryR_10
+  - first:
+      213: 5311721680835256120
+    second: ArtistGalleryR_11
+  - first:
+      213: 8064335606125134452
+    second: ArtistGalleryR_12
+  - first:
+      213: 9045429566290322165
+    second: ArtistGalleryR_13
+  - first:
+      213: 1731215476321744420
+    second: ArtistGalleryR_14
+  - first:
+      213: 6969638881370110164
+    second: ArtistGalleryR_15
+  - first:
+      213: -2321877761082576965
+    second: ArtistGalleryR_16
+  - first:
+      213: 2968298774492307432
+    second: ArtistGalleryR_17
+  - first:
+      213: 424701485611556166
+    second: ArtistGalleryR_18
+  - first:
+      213: -7979296474180804019
+    second: ArtistGalleryR_19
+  - first:
+      213: 6176430307227047189
+    second: ArtistGalleryR_20
+  - first:
+      213: -550367715888614878
+    second: ArtistGalleryR_21
+  - first:
+      213: -4781873938231066144
+    second: ArtistGalleryR_22
+  - first:
+      213: -1581587656264381304
+    second: ArtistGalleryR_23
+  - first:
+      213: -8506394093778587240
+    second: ArtistGalleryR_24
+  - first:
+      213: 8720986425647340568
+    second: ArtistGalleryR_25
+  - first:
+      213: -7894279773098659771
+    second: ArtistGalleryR_26
+  - first:
+      213: 785246873607537453
+    second: ArtistGalleryR_27
+  - first:
+      213: 9133698258654665343
+    second: ArtistGalleryR_28
+  - first:
+      213: -3366619468281172678
+    second: ArtistGalleryR_29
+  - first:
+      213: 2678644614486203244
+    second: ArtistGalleryR_30
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ArtistGalleryR_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 3840
+        height: 2160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1df2447d8d9be5250800000000000000
+      internalID: 5935385699896537041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+<<<<<<< HEAD
+    spriteID: 926986c0ed95c4b4aad6c426133100fc
+=======
+    spriteID: 5e97eb03825dee720800000000000000
+>>>>>>> 2a62e5903b68eaf649919a184e5c728f1a7ed31d
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":3840.0,"y":2160.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      ArtistGalleryR_0: 5935385699896537041
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -27,6 +27,7 @@ public class PlatformerMovement : MonoBehaviour
     [SerializeField] private float WallJumpSpeed;
     [SerializeField] private float WallJumpTime;
     [SerializeField] private float JumpSHeight;
+    [SerializeField] private float _Shardjumphieght;
     [HideInInspector] public Rigidbody2D rb2d;
     private float _Movement;
     private BoxCollider2D coll;
@@ -44,6 +45,7 @@ public class PlatformerMovement : MonoBehaviour
     [SerializeField] private LayerMask jumpableGround;
     [SerializeField] private TrailRenderer trailrenderer;
     [SerializeField] private LayerMask WallLeft;
+    [SerializeField] private LayerMask BadGuy;
     [Header("Testing, should be 0 unless testing")]
     public int ShardCount;
     private bool Staired;
@@ -67,13 +69,29 @@ public class PlatformerMovement : MonoBehaviour
     {
         rb2d = GetComponent<Rigidbody2D>();
         coll = GetComponent<BoxCollider2D>();
-        
     }
 
     private void Start()
     {
         WallJumping = false;
         Staired = false;
+    }
+    // touching enemy?
+    private bool EnemyTouchableLeft()
+    {
+        return Physics2D.BoxCast(coll.bounds.center, coll.bounds.size, 0f, Vector2.left, .1f, BadGuy);
+    }
+    private bool EnemyTouchableRight()
+    {
+        return Physics2D.BoxCast(coll.bounds.center, coll.bounds.size, 0f, Vector2.right, .1f, BadGuy);
+    }
+    private bool EnemyTouchableUp()
+    {
+        return Physics2D.BoxCast(coll.bounds.center, coll.bounds.size, 0f, Vector2.up, .1f, BadGuy);
+    }
+    private bool EnemyTouchableDown()
+    {
+        return Physics2D.BoxCast(coll.bounds.center, coll.bounds.size, 0f, Vector2.down, .1f, BadGuy);
     }
     // move
     void Update()
@@ -96,6 +114,10 @@ public class PlatformerMovement : MonoBehaviour
         {
 
             animator.SetBool("isfalling", true);
+            if (EnemyTouchableLeft() || EnemyTouchableRight() || EnemyTouchableUp() || EnemyTouchableDown())
+            {
+                Destroy(gameObject);
+            }
         }
     }
 
@@ -111,52 +133,67 @@ public class PlatformerMovement : MonoBehaviour
 
                 if(Mover.x > 0 || Mover.x < 0)
                 {
+                    if (sprite != null)
+                    {
                     animator.SetBool("isrunning", true);
-
-
+                    }
                 }
                 else
                 {
-                    animator.SetBool("isrunning", false);
-
-
+                    if (sprite != null)
+                    {
+                        animator.SetBool("isrunning", false);
+                    }
                 }
-
-                animator.SetBool("isdownstairs", false);
-
-                animator.SetBool("isupstairs", false);
-
+                if (sprite != null)
+                {
+                    animator.SetBool("isdownstairs", false);
+                }
+                if (sprite != null)
+                {
+                    animator.SetBool("isupstairs", false);
+                }
             }
             else
             {
                 StairWalk();
-
-                animator.SetBool("isrunning", false);
-            }
+                if (sprite != null)
+                {
+                    animator.SetBool("isrunning", false);
+                }
+                }
             // tracking direction
             if (_Movement < 0)
             {
+                Debug.Log("pls");
                 direction = -1;
-
+                if (sprite!=null)
+                {
                 sprite.flipX = true;
+                }
             }
             else if (_Movement > 0)
             {
                 direction = 1;
-
-                sprite.flipX = false;
+                if (sprite != null)
+                {
+                    sprite.flipX = false;
+                }
             }
-
             if (IsGrounded())
             {
-                animator.SetBool("isfalling", false);
-                
+                if (sprite != null)
+                {
+                    animator.SetBool("isfalling", false);
+                }
             }
             else
             {
-                animator.SetBool("isfalling", true);
-
-            }
+                if (sprite != null)
+                {
+                    animator.SetBool("isfalling", true);
+                }
+                }
         }
     }
     private void NormalWalk()
@@ -164,7 +201,6 @@ public class PlatformerMovement : MonoBehaviour
         if (ShardCount <= 0)
         {
             _Movement = Mover.x * movespeed;
-
         }
         else if (ShardCount >= 1)
         {
@@ -229,7 +265,6 @@ public class PlatformerMovement : MonoBehaviour
                 Staired = false;
                 rb2d.gravityScale = 3;
             }
-
         }
     }
     // on stairs moving
@@ -239,8 +274,6 @@ public class PlatformerMovement : MonoBehaviour
         {
             rb2d.linearVelocity = Mover * _StairWalkNoshards;
             _Movement = Mover.x * movespeed;
-
-
         }
         else if (ShardCount >= 1)
         {
@@ -249,16 +282,26 @@ public class PlatformerMovement : MonoBehaviour
         }
      if(Mover.y > 0)
         {
-
-            animator.SetBool("isupstairs", true);
-
-            animator.SetBool("isdownstairs", false);
-        }
+            if (sprite != null)
+            {
+                animator.SetBool("isupstairs", true);
+            }
+            if (sprite != null)
+            {
+                animator.SetBool("isdownstairs", false);
+            }
+            }
      
      else if (Mover.y < 0)
         {
-            animator.SetBool("isdownstairs", true);
-            animator.SetBool("isupstairs", false);
+            if (sprite != null)
+            {
+                animator.SetBool("isdownstairs", true);
+            }
+            if (sprite != null)
+            {
+                animator.SetBool("isupstairs", false);
+            }
         }
 
     }
@@ -268,9 +311,6 @@ public class PlatformerMovement : MonoBehaviour
         
         if (ctx.performed == false || isDashing == true || _Cutscene == true)
             return;
-        
-       
-
         if (IsGrounded() || (Staired == true))
         {
             StartCoroutine(Jump());
@@ -306,7 +346,7 @@ public class PlatformerMovement : MonoBehaviour
         {
             soundscreeept.Instance?.pjump();
 
-            rb2d.linearVelocityY = jumpHeight * 2;
+            rb2d.linearVelocityY = _Shardjumphieght;
             yield return new WaitForSeconds(0.25f);
             Debug.Log("Waited");
             if (Staired == true)
@@ -322,7 +362,7 @@ public class PlatformerMovement : MonoBehaviour
         JumpS = false;
         soundscreeept.Instance?.pjump();
     }
-    
+
     //Wall Jump
     public IEnumerator WallJump()
     {
@@ -349,15 +389,12 @@ public class PlatformerMovement : MonoBehaviour
             WallJumping = false;
         }
     }
-
     //Regular Jump
     public bool IsGrounded()
 
         {
             return Physics2D.BoxCast(coll.bounds.center, coll.bounds.size, 0f, Vector2.down, .1f, jumpableGround);
         }
-
-
     // wall jump pt 2
     private bool LeftCling()
     {
@@ -367,10 +404,7 @@ public class PlatformerMovement : MonoBehaviour
     {
         return Physics2D.BoxCast(coll.bounds.center, coll.bounds.size, 0f, Vector2.right, .1f, WallLeft);
     }
-
-
     // Dash
-
     public void Dasher(InputAction.CallbackContext ctx)
     {
         if (canDash == true && (ShardCount >= 3) && Staired == false && _Cutscene == false)
@@ -395,3 +429,5 @@ public class PlatformerMovement : MonoBehaviour
         canDash = true;
     }
 }
+// fix direction variable
+// kill the player

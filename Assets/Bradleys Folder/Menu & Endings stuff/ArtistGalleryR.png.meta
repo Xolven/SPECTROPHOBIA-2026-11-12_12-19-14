@@ -136,7 +136,7 @@ TextureImporter:
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
-  spriteMode: 2
+  spriteMode: 1
   spriteExtrude: 1
   spriteMeshType: 1
   alignment: 0
@@ -241,7 +241,11 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
+<<<<<<< HEAD
     spriteID: 926986c0ed95c4b4aad6c426133100fc
+=======
+    spriteID: 5e97eb03825dee720800000000000000
+>>>>>>> 2a62e5903b68eaf649919a184e5c728f1a7ed31d
     internalID: 0
     vertices: []
     indices: 

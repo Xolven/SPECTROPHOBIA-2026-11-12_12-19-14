@@ -857,7 +857,7 @@ Canvas:
   m_AdditionalShaderChannelsFlag: 0
   m_UpdateRectTransformForStandalone: 0
   m_SortingLayerID: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 100
   m_TargetDisplay: 0
 --- !u!224 &1016581354
 RectTransform:
@@ -1966,6 +1966,10 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7138058128220784276, guid: 88df71601a8189b49ae1a98520aac3f6, type: 3}
+      propertyPath: BadGuy.m_Bits
+      value: 64
+      objectReference: {fileID: 0}
+    - target: {fileID: 7138058128220784276, guid: 88df71601a8189b49ae1a98520aac3f6, type: 3}
       propertyPath: FootstepTimer
       value: 0.792
       objectReference: {fileID: 0}
@@ -2125,11 +2129,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 639103184214762847, guid: 5e0ec50ed5c309547966aa4e59a63c4c, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: -265.67
+      value: -265
       objectReference: {fileID: 0}
     - target: {fileID: 639103184214762847, guid: 5e0ec50ed5c309547966aa4e59a63c4c, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 168.5
+      value: 168
       objectReference: {fileID: 0}
     - target: {fileID: 639103184214762847, guid: 5e0ec50ed5c309547966aa4e59a63c4c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
