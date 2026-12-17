@@ -10,8 +10,8 @@ public class Shards : MonoBehaviour
         if (collision.gameObject.layer == LayerMask.NameToLayer("Player"))
         {
             Destroy(gameObject);
-
-            soundscreeept.Instance.pcol();
+                soundscreeept.Instance?.pcol();
+           
         }
     }
 }
