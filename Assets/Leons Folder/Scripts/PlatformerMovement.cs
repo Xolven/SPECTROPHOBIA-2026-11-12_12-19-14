@@ -27,6 +27,7 @@ public class PlatformerMovement : MonoBehaviour
     [SerializeField] private float WallJumpSpeed;
     [SerializeField] private float WallJumpTime;
     [SerializeField] private float JumpSHeight;
+    [SerializeField] private float _Shardjumphieght;
     [HideInInspector] public Rigidbody2D rb2d;
     private float _Movement;
     private BoxCollider2D coll;
@@ -132,44 +133,67 @@ public class PlatformerMovement : MonoBehaviour
 
                 if(Mover.x > 0 || Mover.x < 0)
                 {
+                    if (sprite != null)
+                    {
                     animator.SetBool("isrunning", true);
+                    }
                 }
                 else
                 {
-                    animator.SetBool("isrunning", false);
+                    if (sprite != null)
+                    {
+                        animator.SetBool("isrunning", false);
+                    }
                 }
-
-                animator.SetBool("isdownstairs", false);
-
-                animator.SetBool("isupstairs", false);
+                if (sprite != null)
+                {
+                    animator.SetBool("isdownstairs", false);
+                }
+                if (sprite != null)
+                {
+                    animator.SetBool("isupstairs", false);
+                }
             }
             else
             {
                 StairWalk();
-                animator.SetBool("isrunning", false);
-            }
+                if (sprite != null)
+                {
+                    animator.SetBool("isrunning", false);
+                }
+                }
             // tracking direction
             if (_Movement < 0)
             {
+                Debug.Log("pls");
                 direction = -1;
-
+                if (sprite!=null)
+                {
                 sprite.flipX = true;
+                }
             }
             else if (_Movement > 0)
             {
                 direction = 1;
-
-                sprite.flipX = false;
+                if (sprite != null)
+                {
+                    sprite.flipX = false;
+                }
             }
             if (IsGrounded())
             {
-                animator.SetBool("isfalling", false);
-                
+                if (sprite != null)
+                {
+                    animator.SetBool("isfalling", false);
+                }
             }
             else
             {
-                animator.SetBool("isfalling", true);
-            }
+                if (sprite != null)
+                {
+                    animator.SetBool("isfalling", true);
+                }
+                }
         }
     }
     private void NormalWalk()
@@ -241,7 +265,6 @@ public class PlatformerMovement : MonoBehaviour
                 Staired = false;
                 rb2d.gravityScale = 3;
             }
-
         }
     }
     // on stairs moving
@@ -259,16 +282,26 @@ public class PlatformerMovement : MonoBehaviour
         }
      if(Mover.y > 0)
         {
-
-            animator.SetBool("isupstairs", true);
-
-            animator.SetBool("isdownstairs", false);
-        }
+            if (sprite != null)
+            {
+                animator.SetBool("isupstairs", true);
+            }
+            if (sprite != null)
+            {
+                animator.SetBool("isdownstairs", false);
+            }
+            }
      
      else if (Mover.y < 0)
         {
-            animator.SetBool("isdownstairs", true);
-            animator.SetBool("isupstairs", false);
+            if (sprite != null)
+            {
+                animator.SetBool("isdownstairs", true);
+            }
+            if (sprite != null)
+            {
+                animator.SetBool("isupstairs", false);
+            }
         }
 
     }
@@ -313,7 +346,7 @@ public class PlatformerMovement : MonoBehaviour
         {
             soundscreeept.Instance?.pjump();
 
-            rb2d.linearVelocityY = jumpHeight * 2;
+            rb2d.linearVelocityY = _Shardjumphieght;
             yield return new WaitForSeconds(0.25f);
             Debug.Log("Waited");
             if (Staired == true)
