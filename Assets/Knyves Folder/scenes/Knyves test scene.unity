@@ -4495,6 +4495,10 @@ PrefabInstance:
       value: Reflektion
       objectReference: {fileID: 0}
     - target: {fileID: 549903357145387453, guid: 1e8d72bfc2623eb49badad8d06a31380, type: 3}
+      propertyPath: player
+      value: 
+      objectReference: {fileID: 1401279712}
+    - target: {fileID: 549903357145387453, guid: 1e8d72bfc2623eb49badad8d06a31380, type: 3}
       propertyPath: _TestNoKill
       value: 0
       objectReference: {fileID: 0}
