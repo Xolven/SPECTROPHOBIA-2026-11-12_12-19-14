@@ -15,7 +15,7 @@ EditorBuildSettings:
     path: Assets/Amayas Folder/Amayas.unity
     guid: a825c1e273d682544aa3c8231fee85cb
   - enabled: 1
-    path: Assets/Knyves Folder/scenes/death.unity
+    path: Assets/knyves Folder/scenes/death.unity
     guid: d7f182723ea76dc40a75451a358b8160
   - enabled: 1
     path: Assets/Leons Folder/Scenes/Win.unity
