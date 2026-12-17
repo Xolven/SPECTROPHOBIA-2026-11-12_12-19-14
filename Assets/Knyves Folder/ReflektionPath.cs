@@ -100,7 +100,7 @@ public class ReflektionPath : MonoBehaviour
         Rb = GetComponent<Rigidbody2D>();
         coll = GetComponent<Collider2D>();
 
-        //player = GameObject.FindGameObjectWithTag("Player");
+        player = GameObject.FindGameObjectWithTag("Player");
         
         CurrentWanderPos = wandwe[Random.Range(0, wandwe.Length)];
         AI.destination = CurrentWanderPos.transform.position;
