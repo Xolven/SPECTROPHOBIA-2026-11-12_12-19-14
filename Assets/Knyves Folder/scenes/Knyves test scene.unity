@@ -315,11 +315,6 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 4d5aecb2604c96b41b1288bf7f0d026c, type: 3}
---- !u!4 &69899276 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 1345113470588504097, guid: 88df71601a8189b49ae1a98520aac3f6, type: 3}
-  m_PrefabInstance: {fileID: 1761763358}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &141300096
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -716,6 +711,11 @@ PrefabInstance:
 GameObject:
   m_CorrespondingSourceObject: {fileID: 4925942654134675569, guid: f51531282ef640c489bb4cd775c2ba25, type: 3}
   m_PrefabInstance: {fileID: 3660214258886957424}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &366404530 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 333509498739796671, guid: 1e8d72bfc2623eb49badad8d06a31380, type: 3}
+  m_PrefabInstance: {fileID: 4395268365621529060}
   m_PrefabAsset: {fileID: 0}
 --- !u!1 &447685383
 GameObject:
@@ -1653,6 +1653,7 @@ GameObject:
   - component: {fileID: 927149560}
   - component: {fileID: 927149559}
   - component: {fileID: 927149562}
+  - component: {fileID: 927149563}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -1728,11 +1729,11 @@ Transform:
   m_GameObject: {fileID: 927149558}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -0.08, y: 2.5015001, z: -10}
+  m_LocalPosition: {x: -0.08, y: 6.0015, z: -10}
   m_LocalScale: {x: 1, y: 0.85, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 69899276}
+  m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &927149562
 MonoBehaviour:
@@ -1778,6 +1779,21 @@ MonoBehaviour:
     m_VarianceClampScale: 0.9
     m_ContrastAdaptiveSharpening: 0
   m_Version: 2
+--- !u!114 &927149563
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 927149558}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6c75a2dd3e0839e4bb116ff075e1ff27, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Camera
+  target: {fileID: 1401279712}
+  speed: 5
+  offset: {x: 0, y: 0, z: -1}
 --- !u!1 &1026386567
 GameObject:
   m_ObjectHideFlags: 0
@@ -3117,6 +3133,11 @@ Transform:
   m_Children: []
   m_Father: {fileID: 837842831}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1401279712 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1005894903020459287, guid: 88df71601a8189b49ae1a98520aac3f6, type: 3}
+  m_PrefabInstance: {fileID: 1761763358}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1453318963
 GameObject:
   m_ObjectHideFlags: 0
@@ -4083,10 +4104,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
-    m_AddedGameObjects:
-    - targetCorrespondingSourceObject: {fileID: 1345113470588504097, guid: 88df71601a8189b49ae1a98520aac3f6, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 927149561}
+    m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 88df71601a8189b49ae1a98520aac3f6, type: 3}
 --- !u!1 &1862532098
@@ -4434,11 +4452,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 300094894969332479, guid: 1e8d72bfc2623eb49badad8d06a31380, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 114.8
+      value: 16.67
       objectReference: {fileID: 0}
     - target: {fileID: 300094894969332479, guid: 1e8d72bfc2623eb49badad8d06a31380, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0
+      value: 4.98
       objectReference: {fileID: 0}
     - target: {fileID: 300094894969332479, guid: 1e8d72bfc2623eb49badad8d06a31380, type: 3}
       propertyPath: m_LocalPosition.z
@@ -4480,6 +4498,10 @@ PrefabInstance:
       propertyPath: _TestNoKill
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 549903357145387453, guid: 1e8d72bfc2623eb49badad8d06a31380, type: 3}
+      propertyPath: _Refelection
+      value: 
+      objectReference: {fileID: 366404530}
     - target: {fileID: 549903357145387453, guid: 1e8d72bfc2623eb49badad8d06a31380, type: 3}
       propertyPath: _DeathAnimTime
       value: 0.75
@@ -4673,5 +4695,6 @@ SceneRoots:
   - {fileID: 1192938080}
   - {fileID: 141300096}
   - {fileID: 53903742}
-  - {fileID: 1761763358}
   - {fileID: 837842831}
+  - {fileID: 927149561}
+  - {fileID: 1761763358}

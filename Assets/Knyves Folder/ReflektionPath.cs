@@ -41,7 +41,8 @@ public class ReflektionPath : MonoBehaviour
     [SerializeField] private LayerMask _PlayerKiller;
    [SerializeField] private bool _TestNoKill;
     private SpriteRenderer Rend;
-    private void Wander()
+    [SerializeField] private GameObject _Refelection;
+     private void Wander()
     {
 
         if (Vector2.Distance(transform.position, CurrentWanderPos.transform.position) < distanceToGoal)
@@ -121,6 +122,7 @@ public class ReflektionPath : MonoBehaviour
             if (_TestNoKill == false)
             {
                 Anim.SetBool("DIE", true);
+                FindAnyObjectByType<Camera>().target = _Refelection;
                 Destroy(player);
                 StartCoroutine(DeathTimer());
             }
