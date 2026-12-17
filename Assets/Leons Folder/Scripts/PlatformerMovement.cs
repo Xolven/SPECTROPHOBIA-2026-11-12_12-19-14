@@ -396,3 +396,5 @@ public class PlatformerMovement : MonoBehaviour
         canDash = true;
     }
 }
+// fix direction variable
+// kill the player
