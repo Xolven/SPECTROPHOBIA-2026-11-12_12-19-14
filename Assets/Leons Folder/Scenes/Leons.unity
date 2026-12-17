@@ -1963,7 +1963,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7138058128220784276, guid: 88df71601a8189b49ae1a98520aac3f6, type: 3}
       propertyPath: jumpHeight
-      value: 4
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 7138058128220784276, guid: 88df71601a8189b49ae1a98520aac3f6, type: 3}
       propertyPath: dashingTime
@@ -1971,7 +1971,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7138058128220784276, guid: 88df71601a8189b49ae1a98520aac3f6, type: 3}
       propertyPath: dashingPower
-      value: 1
+      value: 20
       objectReference: {fileID: 0}
     - target: {fileID: 7138058128220784276, guid: 88df71601a8189b49ae1a98520aac3f6, type: 3}
       propertyPath: BadGuy.m_Bits
@@ -1983,7 +1983,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7138058128220784276, guid: 88df71601a8189b49ae1a98520aac3f6, type: 3}
       propertyPath: WallJumpSpeed
-      value: 5
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 7138058128220784276, guid: 88df71601a8189b49ae1a98520aac3f6, type: 3}
       propertyPath: TestTest.m_Bits

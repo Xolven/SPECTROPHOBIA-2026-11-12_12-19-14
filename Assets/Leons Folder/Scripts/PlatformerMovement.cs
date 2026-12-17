@@ -121,6 +121,7 @@ public class PlatformerMovement : MonoBehaviour
         }
         if (EnemyTouchableLeft() || EnemyTouchableRight() || EnemyTouchableUp() || EnemyTouchableDown())
         {
+            Debug.Log("Kill");
             Destroy(gameObject);
         }
     }
