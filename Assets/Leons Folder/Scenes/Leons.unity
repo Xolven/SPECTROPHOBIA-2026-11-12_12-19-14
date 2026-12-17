@@ -1954,8 +1954,16 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7138058128220784276, guid: 88df71601a8189b49ae1a98520aac3f6, type: 3}
+      propertyPath: movespeed
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7138058128220784276, guid: 88df71601a8189b49ae1a98520aac3f6, type: 3}
       propertyPath: _Shardwalk
       value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 7138058128220784276, guid: 88df71601a8189b49ae1a98520aac3f6, type: 3}
+      propertyPath: jumpHeight
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 7138058128220784276, guid: 88df71601a8189b49ae1a98520aac3f6, type: 3}
       propertyPath: dashingTime
@@ -1984,6 +1992,10 @@ PrefabInstance:
     - target: {fileID: 7138058128220784276, guid: 88df71601a8189b49ae1a98520aac3f6, type: 3}
       propertyPath: _ShardboostPower
       value: 1.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7138058128220784276, guid: 88df71601a8189b49ae1a98520aac3f6, type: 3}
+      propertyPath: _Shardjumphieght
+      value: 7
       objectReference: {fileID: 0}
     - target: {fileID: 7138058128220784276, guid: 88df71601a8189b49ae1a98520aac3f6, type: 3}
       propertyPath: _StairWalkShards

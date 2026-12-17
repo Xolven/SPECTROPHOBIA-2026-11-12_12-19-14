@@ -97,7 +97,6 @@ public class PlatformerMovement : MonoBehaviour
     void Update()
     {
         IsGrounded();
-
         if (isDashing == true || WallJumping == true || Staired == true || _Cutscene == true)
             return;
         {
@@ -108,19 +107,23 @@ public class PlatformerMovement : MonoBehaviour
             JumpS = true;
             WallReadyLeft = true;
             WallReadyRight = true;
-            animator.SetBool("isfalling", false);
+            if (sprite != null)
+            {
+                animator.SetBool("isfalling", false);
+            }
         }
         else
         {
-
-            animator.SetBool("isfalling", true);
-            if (EnemyTouchableLeft() || EnemyTouchableRight() || EnemyTouchableUp() || EnemyTouchableDown())
+            if (sprite != null)
             {
-                Destroy(gameObject);
+                animator.SetBool("isfalling", true);
             }
         }
+        if (EnemyTouchableLeft() || EnemyTouchableRight() || EnemyTouchableUp() || EnemyTouchableDown())
+        {
+            Destroy(gameObject);
+        }
     }
-
     //walk
     public void Move(InputAction.CallbackContext ctx)
     {
@@ -130,7 +133,6 @@ public class PlatformerMovement : MonoBehaviour
             if (Staired == false)
             {
                 NormalWalk();
-
                 if(Mover.x > 0 || Mover.x < 0)
                 {
                     if (sprite != null)
@@ -165,7 +167,6 @@ public class PlatformerMovement : MonoBehaviour
             // tracking direction
             if (_Movement < 0)
             {
-                Debug.Log("pls");
                 direction = -1;
                 if (sprite!=null)
                 {
@@ -336,7 +337,6 @@ public class PlatformerMovement : MonoBehaviour
 
             rb2d.linearVelocityY = jumpHeight;
             yield return new WaitForSeconds(0.25f);
-            Debug.Log("Waited");
             if (Staired == true)
             {
                 rb2d.linearVelocityY = 0f;
@@ -348,7 +348,6 @@ public class PlatformerMovement : MonoBehaviour
 
             rb2d.linearVelocityY = _Shardjumphieght;
             yield return new WaitForSeconds(0.25f);
-            Debug.Log("Waited");
             if (Staired == true)
             {
                 rb2d.linearVelocityY = 0f;
